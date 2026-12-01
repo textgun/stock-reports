@@ -164,11 +164,11 @@
     "company": "슈프리마",
     "sector": "반도체",
     "updated": "2026-12-01",
-    "score": 70,
+    "score": 69,
     "breakdown": {
       "strength": 19,
       "weakness": 18,
-      "opportunity": 14,
+      "opportunity": 13,
       "threat": 19
     },
     "sector_max": {
@@ -195,7 +195,7 @@
     },
     "reality_hope": {
       "reality_score": 37,
-      "hope_score": 34,
+      "hope_score": 33,
       "quadrant": "현실·기대 모두 강함  🟢🟢"
     },
     "extra": {
@@ -10225,11 +10225,11 @@
     "company": "HD현대일렉트릭",
     "sector": "전기장비/전력",
     "updated": "2026-12-01",
-    "score": 58,
+    "score": 60,
     "breakdown": {
       "strength": 25,
       "weakness": 14,
-      "opportunity": 8,
+      "opportunity": 10,
       "threat": 11
     },
     "sector_max": {
@@ -10252,11 +10252,11 @@
       "base_month": "202610",
       "status": null,
       "trade_score": 10,
-      "correction_pts": 0
+      "correction_pts": 1
     },
     "reality_hope": {
       "reality_score": 39,
-      "hope_score": 21,
+      "hope_score": 23,
       "quadrant": "현실 강함  🟢"
     },
     "extra": {
