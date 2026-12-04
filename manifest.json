@@ -10078,5 +10078,23 @@
     "reality_score": 44,
     "hope_score": 29,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-05",
+    "filename": "003000_부광약품/2026-12-05_부광약품_003000.html",
+    "company": "부광약품",
+    "ticker": "003000",
+    "score": 53,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 17/18)",
+    "breakdown": {
+      "strength": 11,
+      "weakness": 6,
+      "opportunity": 21,
+      "threat": 15
+    },
+    "reality_score": 24,
+    "hope_score": 28,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
