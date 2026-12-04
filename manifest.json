@@ -11410,5 +11410,23 @@
     "reality_score": 33,
     "hope_score": 23,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-05",
+    "filename": "012450_한화에어로스페이스/2026-12-05_한화에어로스페이스_012450.html",
+    "company": "한화에어로스페이스",
+    "ticker": "012450",
+    "score": 35,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 11/28)",
+    "breakdown": {
+      "strength": 10,
+      "weakness": 1,
+      "opportunity": 7,
+      "threat": 17
+    },
+    "reality_score": 14,
+    "hope_score": 22,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
