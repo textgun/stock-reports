@@ -9970,5 +9970,23 @@
     "reality_score": 24,
     "hope_score": 26,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-04",
+    "filename": "000500_가온전선/2026-12-04_가온전선_000500.html",
+    "company": "가온전선",
+    "ticker": "000500",
+    "score": 56,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 27/30)",
+    "breakdown": {
+      "strength": 19,
+      "weakness": 8,
+      "opportunity": 19,
+      "threat": 10
+    },
+    "reality_score": 25,
+    "hope_score": 31,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
