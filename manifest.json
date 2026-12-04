@@ -11248,5 +11248,23 @@
     "reality_score": 15,
     "hope_score": 19,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2026-12-05",
+    "filename": "011200_HMM/2026-12-05_HMM_011200.html",
+    "company": "HMM",
+    "ticker": "011200",
+    "score": 70,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 15,
+      "opportunity": 14,
+      "threat": 16
+    },
+    "reality_score": 40,
+    "hope_score": 29,
+    "quadrant": "현실 강함  🟢"
   }
 ]
