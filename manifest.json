@@ -10006,5 +10006,23 @@
     "reality_score": 32,
     "hope_score": 38,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-05",
+    "filename": "002350_넥센타이어/2026-12-05_넥센타이어_002350.html",
+    "company": "넥센타이어",
+    "ticker": "002350",
+    "score": 50,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 27/32)",
+    "breakdown": {
+      "strength": 0,
+      "weakness": 27,
+      "opportunity": 8,
+      "threat": 15
+    },
+    "reality_score": 27,
+    "hope_score": 23,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
