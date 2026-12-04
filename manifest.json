@@ -13264,5 +13264,23 @@
     "reality_score": 24,
     "hope_score": 30,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-05",
+    "filename": "066130_하츠/2026-12-05_하츠_066130.html",
+    "company": "하츠",
+    "ticker": "066130",
+    "score": 40,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 15/30)",
+    "breakdown": {
+      "strength": 8,
+      "weakness": 7,
+      "opportunity": 5,
+      "threat": 20
+    },
+    "reality_score": 18,
+    "hope_score": 22,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
