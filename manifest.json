@@ -9844,5 +9844,23 @@
     "reality_score": 33,
     "hope_score": 28,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-05",
+    "filename": "000880_한화/2026-12-05_한화_000880.html",
+    "company": "한화",
+    "ticker": "000880",
+    "score": 32,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 8/26)",
+    "breakdown": {
+      "strength": 4,
+      "weakness": 4,
+      "opportunity": 5,
+      "threat": 19
+    },
+    "reality_score": 12,
+    "hope_score": 22,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
