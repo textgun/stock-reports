@@ -10888,5 +10888,23 @@
     "reality_score": 49,
     "hope_score": 19,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-05",
+    "filename": "007690_국도화학/2026-12-05_국도화학_007690.html",
+    "company": "국도화학",
+    "ticker": "007690",
+    "score": 43,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 14/30)",
+    "breakdown": {
+      "strength": 4,
+      "weakness": 10,
+      "opportunity": 10,
+      "threat": 19
+    },
+    "reality_score": 17,
+    "hope_score": 26,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
