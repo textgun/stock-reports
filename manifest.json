@@ -9808,5 +9808,23 @@
     "reality_score": 37,
     "hope_score": 20,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-05",
+    "filename": "000720_현대건설/2026-12-05_현대건설_000720.html",
+    "company": "현대건설",
+    "ticker": "000720",
+    "score": 52,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 25/30)",
+    "breakdown": {
+      "strength": 6,
+      "weakness": 19,
+      "opportunity": 11,
+      "threat": 16
+    },
+    "reality_score": 26,
+    "hope_score": 26,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
