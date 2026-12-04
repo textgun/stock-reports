@@ -9682,5 +9682,23 @@
     "reality_score": 20,
     "hope_score": 27,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-05",
+    "filename": "000210_DL/2026-12-05_DL_000210.html",
+    "company": "DL",
+    "ticker": "000210",
+    "score": 61,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 15,
+      "weakness": 16,
+      "opportunity": 11,
+      "threat": 19
+    },
+    "reality_score": 33,
+    "hope_score": 27,
+    "quadrant": "현실 강함  🟢"
   }
 ]
