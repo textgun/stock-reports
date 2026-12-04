@@ -13660,5 +13660,23 @@
     "reality_score": 47,
     "hope_score": 35,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-05",
+    "filename": "079160_CJ CGV/2026-12-05_CJ CGV_079160.html",
+    "company": "CJ CGV",
+    "ticker": "079160",
+    "score": 54,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 26/30)",
+    "breakdown": {
+      "strength": 14,
+      "weakness": 12,
+      "opportunity": 16,
+      "threat": 12
+    },
+    "reality_score": 24,
+    "hope_score": 31,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
