@@ -10258,5 +10258,23 @@
     "reality_score": 31,
     "hope_score": 26,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-05",
+    "filename": "003850_보령/2026-12-05_보령_003850.html",
+    "company": "보령",
+    "ticker": "003850",
+    "score": 58,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 11/18)",
+    "breakdown": {
+      "strength": 9,
+      "weakness": 2,
+      "opportunity": 21,
+      "threat": 26
+    },
+    "reality_score": 23,
+    "hope_score": 31,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
