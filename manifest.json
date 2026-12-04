@@ -10672,5 +10672,23 @@
     "reality_score": 45,
     "hope_score": 24,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-05",
+    "filename": "006040_동원산업/2026-12-05_동원산업_006040.html",
+    "company": "동원산업",
+    "ticker": "006040",
+    "score": 55,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 28/30)",
+    "breakdown": {
+      "strength": 14,
+      "weakness": 14,
+      "opportunity": 13,
+      "threat": 14
+    },
+    "reality_score": 30,
+    "hope_score": 24,
+    "quadrant": "현실 강함  🟢"
   }
 ]
