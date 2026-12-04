@@ -11716,5 +11716,23 @@
     "reality_score": 31,
     "hope_score": 28,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-05",
+    "filename": "018670_SK가스/2026-12-05_SK가스_018670.html",
+    "company": "SK가스",
+    "ticker": "018670",
+    "score": 55,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 28/30)",
+    "breakdown": {
+      "strength": 12,
+      "weakness": 16,
+      "opportunity": 13,
+      "threat": 14
+    },
+    "reality_score": 30,
+    "hope_score": 24,
+    "quadrant": "현실 강함  🟢"
   }
 ]
