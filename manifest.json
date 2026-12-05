@@ -17224,5 +17224,23 @@
     "reality_score": 43,
     "hope_score": 30,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-05",
+    "filename": "399720_가온칩스/2026-12-05_가온칩스_399720.html",
+    "company": "가온칩스",
+    "ticker": "399720",
+    "score": 33,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 19/30)",
+    "breakdown": {
+      "strength": 14,
+      "weakness": 5,
+      "opportunity": 9,
+      "threat": 5
+    },
+    "reality_score": 18,
+    "hope_score": 14,
+    "quadrant": "현실·기대 약함  🔴"
   }
 ]
