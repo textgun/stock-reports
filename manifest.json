@@ -15874,5 +15874,23 @@
     "reality_score": 43,
     "hope_score": 12,
     "quadrant": "현실 강함 / 기대 약함  🟡"
+  },
+  {
+    "date": "2026-12-05",
+    "filename": "241560_두산밥캣/2026-12-05_두산밥캣_241560.html",
+    "company": "두산밥캣",
+    "ticker": "241560",
+    "score": 52,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 23/30)",
+    "breakdown": {
+      "strength": 14,
+      "weakness": 9,
+      "opportunity": 10,
+      "threat": 19
+    },
+    "reality_score": 25,
+    "hope_score": 28,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
