@@ -16198,5 +16198,23 @@
     "reality_score": 30,
     "hope_score": 12,
     "quadrant": "현실 강함 / 기대 약함  🟡"
+  },
+  {
+    "date": "2026-12-05",
+    "filename": "272450_진에어/2026-12-05_진에어_272450.html",
+    "company": "진에어",
+    "ticker": "272450",
+    "score": 63,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 17/30)",
+    "breakdown": {
+      "strength": 8,
+      "weakness": 9,
+      "opportunity": 21,
+      "threat": 25
+    },
+    "reality_score": 20,
+    "hope_score": 46,
+    "quadrant": "기대 중심 (현실 약함)  🟠"
   }
 ]
