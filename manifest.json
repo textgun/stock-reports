@@ -16918,5 +16918,23 @@
     "reality_score": 15,
     "hope_score": 12,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2026-12-05",
+    "filename": "352820_하이브/2026-12-05_하이브_352820.html",
+    "company": "하이브",
+    "ticker": "352820",
+    "score": 54,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 29/30)",
+    "breakdown": {
+      "strength": 16,
+      "weakness": 13,
+      "opportunity": 10,
+      "threat": 15
+    },
+    "reality_score": 27,
+    "hope_score": 27,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
