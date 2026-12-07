@@ -22294,5 +22294,26 @@
     "hope_pts": 22,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "204320_HL만도/2026-12-07_HL만도_204320.html",
+    "company": "HL만도",
+    "ticker": "204320",
+    "score": 38,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 17/32)",
+    "breakdown": {
+      "strength": 2,
+      "weakness": 15,
+      "opportunity": 7,
+      "threat": 14
+    },
+    "reality_score": 18,
+    "hope_score": 21,
+    "reality_pts": 21,
+    "hope_pts": 17,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
