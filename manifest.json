@@ -21727,5 +21727,26 @@
     "hope_pts": 17,
     "residual_pts": 0,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "138040_메리츠금융지주/2026-12-07_메리츠금융지주_138040.html",
+    "company": "메리츠금융지주",
+    "ticker": "138040",
+    "score": 64,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 24,
+      "weakness": 18,
+      "opportunity": 12,
+      "threat": 10
+    },
+    "reality_score": 44,
+    "hope_score": 18,
+    "reality_pts": 47,
+    "hope_pts": 17,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
