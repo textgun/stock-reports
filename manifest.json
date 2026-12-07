@@ -18619,5 +18619,26 @@
     "hope_pts": 27,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "023160_태광/2026-12-07_태광_023160.html",
+    "company": "태광",
+    "ticker": "023160",
+    "score": 59,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 29/30)",
+    "breakdown": {
+      "strength": 11,
+      "weakness": 18,
+      "opportunity": 16,
+      "threat": 14
+    },
+    "reality_score": 31,
+    "hope_score": 28,
+    "reality_pts": 33,
+    "hope_pts": 26,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
