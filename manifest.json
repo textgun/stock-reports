@@ -15388,27 +15388,6 @@
   },
   {
     "date": "2026-12-07",
-    "filename": "005930_삼성전자/2026-12-07_삼성전자_005930.html",
-    "company": "삼성전자",
-    "ticker": "005930",
-    "score": 68,
-    "rating": "BUY",
-    "rating_label": "매수 ★★",
-    "breakdown": {
-      "strength": 25,
-      "weakness": 21,
-      "opportunity": 7,
-      "threat": 15
-    },
-    "reality_score": 46,
-    "hope_score": 24,
-    "reality_pts": 46,
-    "hope_pts": 22,
-    "residual_pts": 0,
-    "quadrant": "현실 강함  🟢"
-  },
-  {
-    "date": "2026-12-07",
     "filename": "028260_삼성물산/2026-12-07_삼성물산_028260.html",
     "company": "삼성물산",
     "ticker": "028260",
@@ -17359,5 +17338,26 @@
     "hope_pts": 28,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "005930_삼성전자/2026-12-07_삼성전자_005930.html",
+    "company": "삼성전자",
+    "ticker": "005930",
+    "score": 68,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 21,
+      "opportunity": 7,
+      "threat": 15
+    },
+    "reality_score": 46,
+    "hope_score": 24,
+    "reality_pts": 46,
+    "hope_pts": 22,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
