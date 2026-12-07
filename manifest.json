@@ -15220,27 +15220,6 @@
   },
   {
     "date": "2026-12-07",
-    "filename": "207940_삼성바이오로직스/2026-12-07_삼성바이오로직스_207940.html",
-    "company": "삼성바이오로직스",
-    "ticker": "207940",
-    "score": 57,
-    "rating": "HOLD",
-    "rating_label": "보유 ★",
-    "breakdown": {
-      "strength": 18,
-      "weakness": 7,
-      "opportunity": 20,
-      "threat": 12
-    },
-    "reality_score": 42,
-    "hope_score": 25,
-    "reality_pts": 25,
-    "hope_pts": 32,
-    "residual_pts": 0,
-    "quadrant": "현실 강함  🟢"
-  },
-  {
-    "date": "2026-12-07",
     "filename": "252990_샘씨엔에스/2026-12-07_샘씨엔에스_252990.html",
     "company": "샘씨엔에스",
     "ticker": "252990",
@@ -22336,5 +22315,26 @@
     "hope_pts": 30,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "207940_삼성바이오로직스/2026-12-07_삼성바이오로직스_207940.html",
+    "company": "삼성바이오로직스",
+    "ticker": "207940",
+    "score": 57,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 18,
+      "weakness": 7,
+      "opportunity": 20,
+      "threat": 12
+    },
+    "reality_score": 42,
+    "hope_score": 25,
+    "reality_pts": 25,
+    "hope_pts": 32,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
