@@ -22651,5 +22651,26 @@
     "hope_pts": 22,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "234690_녹십자웰빙/2026-12-08_녹십자웰빙_234690.html",
+    "company": "녹십자웰빙",
+    "ticker": "234690",
+    "score": 53,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 12/18)",
+    "breakdown": {
+      "strength": 9,
+      "weakness": 3,
+      "opportunity": 27,
+      "threat": 14
+    },
+    "reality_score": 25,
+    "hope_score": 27,
+    "reality_pts": 18,
+    "hope_pts": 35,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
