@@ -17548,5 +17548,26 @@
     "hope_pts": 19,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "007070_GS리테일/2026-12-07_GS리테일_007070.html",
+    "company": "GS리테일",
+    "ticker": "007070",
+    "score": 52,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 25/30)",
+    "breakdown": {
+      "strength": 6,
+      "weakness": 19,
+      "opportunity": 13,
+      "threat": 14
+    },
+    "reality_score": 27,
+    "hope_score": 24,
+    "reality_pts": 30,
+    "hope_pts": 22,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
