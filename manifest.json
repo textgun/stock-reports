@@ -24793,5 +24793,26 @@
     "hope_pts": 10,
     "residual_pts": 0,
     "quadrant": "현실 강함 / 기대 약함  🟡"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "487570_HS효성/2026-12-08_HS효성_487570.html",
+    "company": "HS효성",
+    "ticker": "487570",
+    "score": 51,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 20,
+      "weakness": 6,
+      "opportunity": 9,
+      "threat": 16
+    },
+    "reality_score": 28,
+    "hope_score": 22,
+    "reality_pts": 31,
+    "hope_pts": 20,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
