@@ -18325,5 +18325,26 @@
     "hope_pts": 28,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "014830_유니드/2026-12-07_유니드_014830.html",
+    "company": "유니드",
+    "ticker": "014830",
+    "score": 54,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 24/30)",
+    "breakdown": {
+      "strength": 7,
+      "weakness": 17,
+      "opportunity": 8,
+      "threat": 22
+    },
+    "reality_score": 27,
+    "hope_score": 27,
+    "reality_pts": 30,
+    "hope_pts": 24,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
