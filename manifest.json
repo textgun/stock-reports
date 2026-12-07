@@ -15430,27 +15430,6 @@
   },
   {
     "date": "2026-12-07",
-    "filename": "041510_에스엠/2026-12-07_에스엠_041510.html",
-    "company": "에스엠",
-    "ticker": "041510",
-    "score": 49,
-    "rating": "AVOID",
-    "rating_label": "회피 ✗ (재무 필터 미통과 24/30)",
-    "breakdown": {
-      "strength": 14,
-      "weakness": 10,
-      "opportunity": 11,
-      "threat": 14
-    },
-    "reality_score": 25,
-    "hope_score": 24,
-    "reality_pts": 27,
-    "hope_pts": 22,
-    "residual_pts": 0,
-    "quadrant": "현실·기대 중립  🔵"
-  },
-  {
-    "date": "2026-12-07",
     "filename": "041830_인바디/2026-12-07_인바디_041830.html",
     "company": "인바디",
     "ticker": "041830",
@@ -19352,6 +19331,27 @@
     "hope_score": 23,
     "reality_pts": 32,
     "hope_pts": 21,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "041510_에스엠/2026-12-07_에스엠_041510.html",
+    "company": "에스엠",
+    "ticker": "041510",
+    "score": 49,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 24/30)",
+    "breakdown": {
+      "strength": 14,
+      "weakness": 10,
+      "opportunity": 11,
+      "threat": 14
+    },
+    "reality_score": 25,
+    "hope_score": 24,
+    "reality_pts": 27,
+    "hope_pts": 22,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
   }
