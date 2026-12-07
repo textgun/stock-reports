@@ -17863,5 +17863,26 @@
     "hope_pts": 17,
     "residual_pts": 0,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "010060_OCI홀딩스/2026-12-07_OCI홀딩스_010060.html",
+    "company": "OCI홀딩스",
+    "ticker": "010060",
+    "score": 36,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 19/30)",
+    "breakdown": {
+      "strength": 12,
+      "weakness": 7,
+      "opportunity": 11,
+      "threat": 6
+    },
+    "reality_score": 21,
+    "hope_score": 14,
+    "reality_pts": 24,
+    "hope_pts": 12,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 약함  🔴"
   }
 ]
