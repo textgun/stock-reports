@@ -15262,27 +15262,6 @@
   },
   {
     "date": "2026-12-07",
-    "filename": "103140_풍산/2026-12-07_풍산_103140.html",
-    "company": "풍산",
-    "ticker": "103140",
-    "score": 61,
-    "rating": "HOLD",
-    "rating_label": "보유 ★",
-    "breakdown": {
-      "strength": 14,
-      "weakness": 18,
-      "opportunity": 12,
-      "threat": 17
-    },
-    "reality_score": 34,
-    "hope_score": 27,
-    "reality_pts": 37,
-    "hope_pts": 24,
-    "residual_pts": 0,
-    "quadrant": "현실 강함  🟢"
-  },
-  {
-    "date": "2026-12-07",
     "filename": "121600_나노신소재/2026-12-07_나노신소재_121600.html",
     "company": "나노신소재",
     "ticker": "121600",
@@ -21181,5 +21160,26 @@
     "hope_pts": 19,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "103140_풍산/2026-12-07_풍산_103140.html",
+    "company": "풍산",
+    "ticker": "103140",
+    "score": 61,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 14,
+      "weakness": 18,
+      "opportunity": 12,
+      "threat": 17
+    },
+    "reality_score": 34,
+    "hope_score": 27,
+    "reality_pts": 37,
+    "hope_pts": 24,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
