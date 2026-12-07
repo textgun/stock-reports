@@ -18577,5 +18577,26 @@
     "hope_pts": 19,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "021240_코웨이/2026-12-07_코웨이_021240.html",
+    "company": "코웨이",
+    "ticker": "021240",
+    "score": 75,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 21,
+      "weakness": 25,
+      "opportunity": 12,
+      "threat": 17
+    },
+    "reality_score": 46,
+    "hope_score": 27,
+    "reality_pts": 51,
+    "hope_pts": 24,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
