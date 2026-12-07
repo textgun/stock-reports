@@ -16090,5 +16090,26 @@
     "reality_score": 24,
     "hope_score": 26,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "005930_삼성전자/2026-12-07_삼성전자_005930.html",
+    "company": "삼성전자",
+    "ticker": "005930",
+    "score": 68,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 21,
+      "opportunity": 7,
+      "threat": 15
+    },
+    "reality_score": 46,
+    "hope_score": 24,
+    "reality_pts": 46,
+    "hope_pts": 22,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
