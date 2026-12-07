@@ -24100,5 +24100,26 @@
     "hope_pts": 20,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "361610_SK아이이테크놀로지/2026-12-08_SK아이이테크놀로지_361610.html",
+    "company": "SK아이이테크놀로지",
+    "ticker": "361610",
+    "score": 19,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 3/30)",
+    "breakdown": {
+      "strength": 2,
+      "weakness": 1,
+      "opportunity": 8,
+      "threat": 8
+    },
+    "reality_score": 3,
+    "hope_score": 17,
+    "reality_pts": 3,
+    "hope_pts": 16,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 불량  ⚫"
   }
 ]
