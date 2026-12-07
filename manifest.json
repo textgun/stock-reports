@@ -16456,5 +16456,26 @@
     "hope_pts": 24,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "000880_한화/2026-12-07_한화_000880.html",
+    "company": "한화",
+    "ticker": "000880",
+    "score": 30,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 8/26)",
+    "breakdown": {
+      "strength": 4,
+      "weakness": 4,
+      "opportunity": 6,
+      "threat": 16
+    },
+    "reality_score": 12,
+    "hope_score": 19,
+    "reality_pts": 13,
+    "hope_pts": 17,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 불량  ⚫"
   }
 ]
