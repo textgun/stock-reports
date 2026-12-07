@@ -16309,5 +16309,26 @@
     "hope_pts": 26,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "000150_두산/2026-12-07_두산_000150.html",
+    "company": "두산",
+    "ticker": "000150",
+    "score": 48,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 19/26)",
+    "breakdown": {
+      "strength": 13,
+      "weakness": 6,
+      "opportunity": 6,
+      "threat": 23
+    },
+    "reality_score": 21,
+    "hope_score": 28,
+    "reality_pts": 23,
+    "hope_pts": 25,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
