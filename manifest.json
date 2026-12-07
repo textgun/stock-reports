@@ -17170,5 +17170,26 @@
     "hope_pts": 19,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "005300_롯데칠성음료/2026-12-07_롯데칠성음료_005300.html",
+    "company": "롯데칠성음료",
+    "ticker": "005300",
+    "score": 57,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 24/30)",
+    "breakdown": {
+      "strength": 5,
+      "weakness": 19,
+      "opportunity": 16,
+      "threat": 17
+    },
+    "reality_score": 26,
+    "hope_score": 31,
+    "reality_pts": 29,
+    "hope_pts": 28,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
