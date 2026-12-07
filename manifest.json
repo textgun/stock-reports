@@ -18136,5 +18136,26 @@
     "hope_pts": 16,
     "residual_pts": 0,
     "quadrant": "현실·기대 불량  ⚫"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "011930_신성이엔지/2026-12-07_신성이엔지_011930.html",
+    "company": "신성이엔지",
+    "ticker": "011930",
+    "score": 49,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 27/30)",
+    "breakdown": {
+      "strength": 2,
+      "weakness": 25,
+      "opportunity": 5,
+      "threat": 17
+    },
+    "reality_score": 29,
+    "hope_score": 19,
+    "reality_pts": 32,
+    "hope_pts": 17,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 약함  🔴"
   }
 ]
