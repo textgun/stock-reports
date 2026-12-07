@@ -17233,5 +17233,26 @@
     "hope_pts": 11,
     "residual_pts": 0,
     "quadrant": "현실 강함 / 기대 약함  🟡"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "005430_한국공항/2026-12-07_한국공항_005430.html",
+    "company": "한국공항",
+    "ticker": "005430",
+    "score": 78,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 19,
+      "weakness": 22,
+      "opportunity": 17,
+      "threat": 20
+    },
+    "reality_score": 42,
+    "hope_score": 36,
+    "reality_pts": 46,
+    "hope_pts": 32,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
