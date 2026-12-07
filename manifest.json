@@ -24646,5 +24646,26 @@
     "hope_pts": 16,
     "residual_pts": 0,
     "quadrant": "현실·기대 불량  ⚫"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "458870_씨어스/2026-12-08_씨어스_458870.html",
+    "company": "씨어스",
+    "ticker": "458870",
+    "score": 54,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 24/30)",
+    "breakdown": {
+      "strength": 10,
+      "weakness": 14,
+      "opportunity": 10,
+      "threat": 20
+    },
+    "reality_score": 25,
+    "hope_score": 30,
+    "reality_pts": 27,
+    "hope_pts": 27,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
