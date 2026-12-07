@@ -23722,5 +23722,26 @@
     "hope_pts": 24,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "317450_명인제약/2026-12-08_명인제약_317450.html",
+    "company": "명인제약",
+    "ticker": "317450",
+    "score": 63,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 17,
+      "weakness": 10,
+      "opportunity": 14,
+      "threat": 22
+    },
+    "reality_score": 46,
+    "hope_score": 23,
+    "reality_pts": 33,
+    "hope_pts": 30,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
