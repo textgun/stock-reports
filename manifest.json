@@ -16708,5 +16708,26 @@
     "hope_pts": 32,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "002900_TYM/2026-12-07_TYM_002900.html",
+    "company": "TYM",
+    "ticker": "002900",
+    "score": 74,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 18,
+      "opportunity": 13,
+      "threat": 18
+    },
+    "reality_score": 44,
+    "hope_score": 29,
+    "reality_pts": 47,
+    "hope_pts": 27,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
