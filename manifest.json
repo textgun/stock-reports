@@ -15346,27 +15346,6 @@
   },
   {
     "date": "2026-12-07",
-    "filename": "055550_신한지주/2026-12-07_신한지주_055550.html",
-    "company": "신한지주",
-    "ticker": "055550",
-    "score": 61,
-    "rating": "HOLD",
-    "rating_label": "보유 ★",
-    "breakdown": {
-      "strength": 19,
-      "weakness": 15,
-      "opportunity": 12,
-      "threat": 15
-    },
-    "reality_score": 35,
-    "hope_score": 25,
-    "reality_pts": 38,
-    "hope_pts": 23,
-    "residual_pts": 0,
-    "quadrant": "현실 강함  🟢"
-  },
-  {
-    "date": "2026-12-07",
     "filename": "267260_HD현대일렉트릭/2026-12-07_HD현대일렉트릭_267260.html",
     "company": "HD현대일렉트릭",
     "ticker": "267260",
@@ -19774,5 +19753,26 @@
     "hope_pts": 35,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "055550_신한지주/2026-12-07_신한지주_055550.html",
+    "company": "신한지주",
+    "ticker": "055550",
+    "score": 61,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 19,
+      "weakness": 15,
+      "opportunity": 12,
+      "threat": 15
+    },
+    "reality_score": 35,
+    "hope_score": 25,
+    "reality_pts": 38,
+    "hope_pts": 23,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
