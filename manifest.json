@@ -21265,5 +21265,26 @@
     "hope_pts": 26,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "112040_위메이드/2026-12-07_위메이드_112040.html",
+    "company": "위메이드",
+    "ticker": "112040",
+    "score": 37,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 19/30)",
+    "breakdown": {
+      "strength": 12,
+      "weakness": 7,
+      "opportunity": 7,
+      "threat": 11
+    },
+    "reality_score": 17,
+    "hope_score": 20,
+    "reality_pts": 19,
+    "hope_pts": 18,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
