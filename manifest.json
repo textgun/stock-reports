@@ -21979,5 +21979,26 @@
     "hope_pts": 10,
     "residual_pts": 0,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "161890_한국콜마/2026-12-07_한국콜마_161890.html",
+    "company": "한국콜마",
+    "ticker": "161890",
+    "score": 64,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 16,
+      "weakness": 17,
+      "opportunity": 10,
+      "threat": 21
+    },
+    "reality_score": 34,
+    "hope_score": 30,
+    "reality_pts": 37,
+    "hope_pts": 27,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
