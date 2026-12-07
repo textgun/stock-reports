@@ -18346,5 +18346,26 @@
     "hope_pts": 24,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "015360_INVENI/2026-12-07_INVENI_015360.html",
+    "company": "INVENI",
+    "ticker": "015360",
+    "score": 36,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 14/30)",
+    "breakdown": {
+      "strength": 2,
+      "weakness": 12,
+      "opportunity": 5,
+      "threat": 17
+    },
+    "reality_score": 17,
+    "hope_score": 19,
+    "reality_pts": 19,
+    "hope_pts": 17,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 약함  🔴"
   }
 ]
