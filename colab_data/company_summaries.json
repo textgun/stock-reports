@@ -44,23 +44,23 @@
       "exec_count": 9
     },
     "valuation": {
-      "per": 6.0,
+      "per": 5.85,
       "per_txt": "저평가",
-      "pbr": 2.05,
+      "pbr": 2.0,
       "pbr_txt": "저평가",
-      "psr": 1.88,
+      "psr": 1.83,
       "psr_txt": "적정",
       "peg": 0.01,
       "peg_txt": "저평가(성장대비)",
       "tgt": 456000.0,
-      "upside": 138.9,
+      "upside": 144.6,
       "consensus_n": 5,
       "roe": 34.79
     },
     "valuation_engine": {
-      "fair_value": 119512.0,
+      "fair_value": 119598.0,
       "band_low": 49049.0,
-      "band_high": 223743.0,
+      "band_high": 223663.0,
       "confidence": "LOW",
       "method_spread": 2.182,
       "position_scale": 0.5,
@@ -70,11 +70,11 @@
         "방법 간 편차 2.182배"
       ],
       "zone": "FAIR",
-      "gap_pct": 59.7,
+      "gap_pct": 55.9,
       "quality_gate_passed": true,
       "action_label": "보유 (신규 매수 없음)",
       "srim_mid": 77561.33624367951,
-      "per_band_mid": 119512.0,
+      "per_band_mid": 119598.0,
       "pbr_roe_fair_value": 169235.0,
       "nav_sotp_mid": null
     }
