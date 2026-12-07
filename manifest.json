@@ -21685,5 +21685,26 @@
     "hope_pts": 14,
     "residual_pts": 0,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "137400_피엔티/2026-12-07_피엔티_137400.html",
+    "company": "피엔티",
+    "ticker": "137400",
+    "score": 35,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 14/30)",
+    "breakdown": {
+      "strength": 4,
+      "weakness": 10,
+      "opportunity": 7,
+      "threat": 14
+    },
+    "reality_score": 17,
+    "hope_score": 18,
+    "reality_pts": 18,
+    "hope_pts": 17,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 약함  🔴"
   }
 ]
