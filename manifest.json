@@ -21223,5 +21223,26 @@
     "hope_pts": 26,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "108320_LX세미콘/2026-12-07_LX세미콘_108320.html",
+    "company": "LX세미콘",
+    "ticker": "108320",
+    "score": 52,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 24/30)",
+    "breakdown": {
+      "strength": 4,
+      "weakness": 20,
+      "opportunity": 6,
+      "threat": 22
+    },
+    "reality_score": 26,
+    "hope_score": 26,
+    "reality_pts": 29,
+    "hope_pts": 23,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
