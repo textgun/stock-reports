@@ -22273,5 +22273,26 @@
     "hope_pts": 27,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "204270_제이앤티씨/2026-12-07_제이앤티씨_204270.html",
+    "company": "제이앤티씨",
+    "ticker": "204270",
+    "score": 29,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 7/30)",
+    "breakdown": {
+      "strength": 0,
+      "weakness": 7,
+      "opportunity": 13,
+      "threat": 9
+    },
+    "reality_score": 6,
+    "hope_score": 24,
+    "reality_pts": 7,
+    "hope_pts": 22,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
