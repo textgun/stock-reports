@@ -23323,5 +23323,26 @@
     "hope_pts": 28,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "285130_SK케미칼/2026-12-08_SK케미칼_285130.html",
+    "company": "SK케미칼",
+    "ticker": "285130",
+    "score": 58,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 26/30)",
+    "breakdown": {
+      "strength": 11,
+      "weakness": 15,
+      "opportunity": 13,
+      "threat": 19
+    },
+    "reality_score": 29,
+    "hope_score": 30,
+    "reality_pts": 32,
+    "hope_pts": 26,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
