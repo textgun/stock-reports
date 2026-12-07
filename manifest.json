@@ -18157,5 +18157,26 @@
     "hope_pts": 17,
     "residual_pts": 0,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "012030_DB/2026-12-07_DB_012030.html",
+    "company": "DB",
+    "ticker": "012030",
+    "score": 56,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 21/22)",
+    "breakdown": {
+      "strength": 13,
+      "weakness": 8,
+      "opportunity": 18,
+      "threat": 17
+    },
+    "reality_score": 32,
+    "hope_score": 25,
+    "reality_pts": 26,
+    "hope_pts": 30,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
