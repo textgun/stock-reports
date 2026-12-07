@@ -23512,5 +23512,26 @@
     "hope_pts": 22,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "302440_SK바이오사이언스/2026-12-08_SK바이오사이언스_302440.html",
+    "company": "SK바이오사이언스",
+    "ticker": "302440",
+    "score": 50,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 14/18)",
+    "breakdown": {
+      "strength": 7,
+      "weakness": 7,
+      "opportunity": 17,
+      "threat": 19
+    },
+    "reality_score": 21,
+    "hope_score": 27,
+    "reality_pts": 15,
+    "hope_pts": 35,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
