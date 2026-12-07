@@ -17527,5 +17527,26 @@
     "hope_pts": 16,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "006800_미래에셋증권/2026-12-07_미래에셋증권_006800.html",
+    "company": "미래에셋증권",
+    "ticker": "006800",
+    "score": 49,
+    "rating": "WATCH",
+    "rating_label": "관찰",
+    "breakdown": {
+      "strength": 13,
+      "weakness": 13,
+      "opportunity": 7,
+      "threat": 16
+    },
+    "reality_score": 28,
+    "hope_score": 21,
+    "reality_pts": 30,
+    "hope_pts": 19,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
