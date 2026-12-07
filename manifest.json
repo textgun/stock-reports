@@ -19543,5 +19543,26 @@
     "hope_pts": 25,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "050890_쏠리드/2026-12-07_쏠리드_050890.html",
+    "company": "쏠리드",
+    "ticker": "050890",
+    "score": 55,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 25/30)",
+    "breakdown": {
+      "strength": 17,
+      "weakness": 8,
+      "opportunity": 9,
+      "threat": 21
+    },
+    "reality_score": 26,
+    "hope_score": 29,
+    "reality_pts": 29,
+    "hope_pts": 26,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
