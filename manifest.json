@@ -16540,5 +16540,26 @@
     "hope_pts": 31,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "001430_세아베스틸지주/2026-12-07_세아베스틸지주_001430.html",
+    "company": "세아베스틸지주",
+    "ticker": "001430",
+    "score": 38,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 14/30)",
+    "breakdown": {
+      "strength": 2,
+      "weakness": 12,
+      "opportunity": 6,
+      "threat": 18
+    },
+    "reality_score": 16,
+    "hope_score": 22,
+    "reality_pts": 18,
+    "hope_pts": 20,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
