@@ -23680,5 +23680,26 @@
     "hope_pts": 25,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "316140_우리금융지주/2026-12-08_우리금융지주_316140.html",
+    "company": "우리금융지주",
+    "ticker": "316140",
+    "score": 73,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 24,
+      "weakness": 18,
+      "opportunity": 12,
+      "threat": 19
+    },
+    "reality_score": 43,
+    "hope_score": 29,
+    "reality_pts": 46,
+    "hope_pts": 27,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
