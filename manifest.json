@@ -21349,5 +21349,26 @@
     "hope_pts": 28,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "115180_큐리언트/2026-12-07_큐리언트_115180.html",
+    "company": "큐리언트",
+    "ticker": "115180",
+    "score": 28,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 9/18)",
+    "breakdown": {
+      "strength": 0,
+      "weakness": 9,
+      "opportunity": 18,
+      "threat": 1
+    },
+    "reality_score": 12,
+    "hope_score": 15,
+    "reality_pts": 9,
+    "hope_pts": 19,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 불량  ⚫"
   }
 ]
