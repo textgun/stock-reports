@@ -23701,5 +23701,26 @@
     "hope_pts": 27,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "317400_자이에스앤디/2026-12-08_자이에스앤디_317400.html",
+    "company": "자이에스앤디",
+    "ticker": "317400",
+    "score": 50,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 21/30)",
+    "breakdown": {
+      "strength": 2,
+      "weakness": 19,
+      "opportunity": 12,
+      "threat": 17
+    },
+    "reality_score": 24,
+    "hope_score": 27,
+    "reality_pts": 26,
+    "hope_pts": 24,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
