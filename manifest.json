@@ -15493,27 +15493,6 @@
   },
   {
     "date": "2026-12-07",
-    "filename": "095340_ISC/2026-12-07_ISC_095340.html",
-    "company": "ISC",
-    "ticker": "095340",
-    "score": 65,
-    "rating": "BUY",
-    "rating_label": "매수 ★★",
-    "breakdown": {
-      "strength": 24,
-      "weakness": 17,
-      "opportunity": 6,
-      "threat": 18
-    },
-    "reality_score": 41,
-    "hope_score": 26,
-    "reality_pts": 41,
-    "hope_pts": 23,
-    "residual_pts": 1,
-    "quadrant": "현실 강함  🟢"
-  },
-  {
-    "date": "2026-12-07",
     "filename": "216050_인크로스/2026-12-07_인크로스_216050.html",
     "company": "인크로스",
     "ticker": "216050",
@@ -20928,6 +20907,27 @@
     "reality_pts": 46,
     "hope_pts": 16,
     "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "095340_ISC/2026-12-07_ISC_095340.html",
+    "company": "ISC",
+    "ticker": "095340",
+    "score": 65,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 24,
+      "weakness": 17,
+      "opportunity": 6,
+      "threat": 18
+    },
+    "reality_score": 41,
+    "hope_score": 26,
+    "reality_pts": 41,
+    "hope_pts": 23,
+    "residual_pts": 1,
     "quadrant": "현실 강함  🟢"
   }
 ]
