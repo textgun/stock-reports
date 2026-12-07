@@ -15094,27 +15094,6 @@
   },
   {
     "date": "2026-12-07",
-    "filename": "058470_리노공업/2026-12-07_리노공업_058470.html",
-    "company": "리노공업",
-    "ticker": "058470",
-    "score": 62,
-    "rating": "HOLD",
-    "rating_label": "보유 ★",
-    "breakdown": {
-      "strength": 24,
-      "weakness": 19,
-      "opportunity": 10,
-      "threat": 9
-    },
-    "reality_score": 42,
-    "hope_score": 18,
-    "reality_pts": 46,
-    "hope_pts": 16,
-    "residual_pts": 0,
-    "quadrant": "현실 강함  🟢"
-  },
-  {
-    "date": "2026-12-07",
     "filename": "440110_파두/2026-12-07_파두_440110.html",
     "company": "파두",
     "ticker": "440110",
@@ -19795,5 +19774,26 @@
     "hope_pts": 29,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "058470_리노공업/2026-12-07_리노공업_058470.html",
+    "company": "리노공업",
+    "ticker": "058470",
+    "score": 62,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 24,
+      "weakness": 19,
+      "opportunity": 10,
+      "threat": 9
+    },
+    "reality_score": 42,
+    "hope_score": 18,
+    "reality_pts": 46,
+    "hope_pts": 16,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
