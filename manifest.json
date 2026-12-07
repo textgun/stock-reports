@@ -16393,5 +16393,26 @@
     "hope_pts": 25,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "000640_동아제약/2026-12-07_동아제약_000640.html",
+    "company": "동아제약",
+    "ticker": "000640",
+    "score": 69,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 16/18)",
+    "breakdown": {
+      "strength": 9,
+      "weakness": 7,
+      "opportunity": 21,
+      "threat": 32
+    },
+    "reality_score": 31,
+    "hope_score": 37,
+    "reality_pts": 22,
+    "hope_pts": 47,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
