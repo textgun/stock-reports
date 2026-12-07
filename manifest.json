@@ -22147,5 +22147,26 @@
     "hope_pts": 25,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "194370_제이에스코퍼레이션/2026-12-07_제이에스코퍼레이션_194370.html",
+    "company": "제이에스코퍼레이션",
+    "ticker": "194370",
+    "score": 62,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 29/30)",
+    "breakdown": {
+      "strength": 18,
+      "weakness": 11,
+      "opportunity": 16,
+      "threat": 17
+    },
+    "reality_score": 31,
+    "hope_score": 31,
+    "reality_pts": 34,
+    "hope_pts": 28,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
