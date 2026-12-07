@@ -22819,5 +22819,26 @@
     "hope_pts": 28,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "243070_휴온스/2026-12-08_휴온스_243070.html",
+    "company": "휴온스",
+    "ticker": "243070",
+    "score": 39,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 9/18)",
+    "breakdown": {
+      "strength": 3,
+      "weakness": 6,
+      "opportunity": 8,
+      "threat": 22
+    },
+    "reality_score": 21,
+    "hope_score": 19,
+    "reality_pts": 15,
+    "hope_pts": 24,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 약함  🔴"
   }
 ]
