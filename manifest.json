@@ -20593,5 +20593,26 @@
     "hope_pts": 25,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "086450_동국제약/2026-12-07_동국제약_086450.html",
+    "company": "동국제약",
+    "ticker": "086450",
+    "score": 73,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 17/18)",
+    "breakdown": {
+      "strength": 9,
+      "weakness": 8,
+      "opportunity": 29,
+      "threat": 27
+    },
+    "reality_score": 31,
+    "hope_score": 40,
+    "reality_pts": 22,
+    "hope_pts": 51,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
