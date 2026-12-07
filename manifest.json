@@ -16750,5 +16750,26 @@
     "hope_pts": 36,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "003030_세아제강지주/2026-12-07_세아제강지주_003030.html",
+    "company": "세아제강지주",
+    "ticker": "003030",
+    "score": 53,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 20/30)",
+    "breakdown": {
+      "strength": 11,
+      "weakness": 9,
+      "opportunity": 13,
+      "threat": 20
+    },
+    "reality_score": 23,
+    "hope_score": 31,
+    "reality_pts": 25,
+    "hope_pts": 28,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
