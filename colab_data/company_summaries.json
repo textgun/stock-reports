@@ -2,7 +2,7 @@
   "005930": {
     "company": "삼성전자",
     "sector": "반도체",
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "score": 68,
     "breakdown": {
       "strength": 25,
@@ -34,7 +34,7 @@
     },
     "reality_hope": {
       "reality_score": 46,
-      "hope_score": 27,
+      "hope_score": 24,
       "quadrant": "현실 강함  🟢"
     },
     "extra": {
@@ -163,7 +163,7 @@
   "236200": {
     "company": "슈프리마",
     "sector": "반도체",
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "score": 70,
     "breakdown": {
       "strength": 19,
@@ -243,7 +243,7 @@
   "402340": {
     "company": "SK스퀘어",
     "sector": "반도체",
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "score": 77,
     "breakdown": {
       "strength": 24,
@@ -275,7 +275,7 @@
     },
     "reality_hope": {
       "reality_score": 49,
-      "hope_score": 24,
+      "hope_score": 26,
       "quadrant": "현실 강함  🟢"
     },
     "extra": {
@@ -325,12 +325,12 @@
   "039030": {
     "company": "이오테크닉스",
     "sector": "반도체",
-    "updated": "2026-12-05",
-    "score": 48,
+    "updated": "2026-12-07",
+    "score": 47,
     "breakdown": {
       "strength": 25,
       "weakness": 9,
-      "opportunity": 7,
+      "opportunity": 6,
       "threat": 7
     },
     "sector_max": {
@@ -357,8 +357,8 @@
     },
     "reality_hope": {
       "reality_score": 32,
-      "hope_score": 18,
-      "quadrant": "현실 강함  🟢"
+      "hope_score": 13,
+      "quadrant": "현실 강함 / 기대 약함  🟡"
     },
     "extra": {
       "employees": null,
@@ -405,13 +405,13 @@
   "058470": {
     "company": "리노공업",
     "sector": "반도체",
-    "updated": "2026-12-05",
-    "score": 60,
+    "updated": "2026-12-07",
+    "score": 62,
     "breakdown": {
       "strength": 24,
       "weakness": 19,
       "opportunity": 10,
-      "threat": 7
+      "threat": 9
     },
     "sector_max": {
       "strength": 25,
@@ -436,7 +436,7 @@
       "correction_pts": 0
     },
     "reality_hope": {
-      "reality_score": 40,
+      "reality_score": 42,
       "hope_score": 18,
       "quadrant": "현실 강함  🟢"
     },
@@ -485,12 +485,12 @@
   "440110": {
     "company": "파두",
     "sector": "반도체",
-    "updated": "2026-12-05",
-    "score": 50,
+    "updated": "2026-12-07",
+    "score": 51,
     "breakdown": {
       "strength": 17,
       "weakness": 12,
-      "opportunity": 7,
+      "opportunity": 8,
       "threat": 14
     },
     "sector_max": {
@@ -517,7 +517,7 @@
     },
     "reality_hope": {
       "reality_score": 30,
-      "hope_score": 22,
+      "hope_score": 20,
       "quadrant": "현실 강함  🟢"
     },
     "extra": {
@@ -566,10 +566,10 @@
   "071050": {
     "company": "한국금융지주",
     "sector": "금융",
-    "updated": "2026-12-05",
-    "score": 68,
+    "updated": "2026-12-07",
+    "score": 70,
     "breakdown": {
-      "strength": 24,
+      "strength": 26,
       "weakness": 18,
       "opportunity": 7,
       "threat": 19
@@ -584,8 +584,8 @@
       "qoq_trend": "flat",
       "yoy_pct": -64.6,
       "rev_yoy_pct": null,
-      "momentum_score": 4.5,
-      "correction_pts": -3
+      "momentum_score": 3.0,
+      "correction_pts": -1
     },
     "trade": {
       "export_yoy": null,
@@ -597,8 +597,8 @@
       "correction_pts": 0
     },
     "reality_hope": {
-      "reality_score": 43,
-      "hope_score": 22,
+      "reality_score": 45,
+      "hope_score": 25,
       "quadrant": "현실 강함  🟢"
     },
     "extra": {
@@ -647,10 +647,10 @@
   "079550": {
     "company": "LIG디펜스앤에어로스페이스",
     "sector": "방산",
-    "updated": "2026-12-05",
-    "score": 55,
+    "updated": "2026-12-07",
+    "score": 56,
     "breakdown": {
-      "strength": 7,
+      "strength": 8,
       "weakness": 20,
       "opportunity": 11,
       "threat": 17
@@ -665,8 +665,8 @@
       "qoq_trend": "declining",
       "yoy_pct": -24.6,
       "rev_yoy_pct": 2.1,
-      "momentum_score": 3.0,
-      "correction_pts": -4
+      "momentum_score": 1.5,
+      "correction_pts": -3
     },
     "trade": {
       "export_yoy": null,
@@ -678,8 +678,8 @@
       "correction_pts": 0
     },
     "reality_hope": {
-      "reality_score": 27,
-      "hope_score": 23,
+      "reality_score": 28,
+      "hope_score": 28,
       "quadrant": "현실·기대 중립  🔵"
     },
     "extra": {
@@ -808,7 +808,7 @@
   "055550": {
     "company": "신한지주",
     "sector": "금융",
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "score": 62,
     "breakdown": {
       "strength": 19,
@@ -840,7 +840,7 @@
     },
     "reality_hope": {
       "reality_score": 35,
-      "hope_score": 24,
+      "hope_score": 26,
       "quadrant": "현실 강함  🟢"
     },
     "extra": {
@@ -970,7 +970,7 @@
   "086790": {
     "company": "하나금융지주",
     "sector": "금융",
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "score": 71,
     "breakdown": {
       "strength": 22,
@@ -1002,7 +1002,7 @@
     },
     "reality_hope": {
       "reality_score": 41,
-      "hope_score": 28,
+      "hope_score": 29,
       "quadrant": "현실 강함  🟢"
     },
     "extra": {
@@ -1051,7 +1051,7 @@
   "105560": {
     "company": "KB금융",
     "sector": "금융",
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "score": 69,
     "breakdown": {
       "strength": 24,
@@ -1083,7 +1083,7 @@
     },
     "reality_hope": {
       "reality_score": 40,
-      "hope_score": 23,
+      "hope_score": 28,
       "quadrant": "현실 강함  🟢"
     },
     "extra": {
@@ -1295,7 +1295,7 @@
   "068270": {
     "company": "셀트리온",
     "sector": "바이오",
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "score": 67,
     "breakdown": {
       "strength": 18,
@@ -1327,7 +1327,7 @@
     },
     "reality_hope": {
       "reality_score": 37,
-      "hope_score": 34,
+      "hope_score": 35,
       "quadrant": "현실·기대 모두 강함  🟢🟢"
     },
     "extra": {
@@ -1375,7 +1375,7 @@
   "207940": {
     "company": "삼성바이오로직스",
     "sector": "바이오",
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "score": 54,
     "breakdown": {
       "strength": 18,
@@ -1606,13 +1606,13 @@
   "278470": {
     "company": "에이피알",
     "sector": "기타",
-    "updated": "2026-12-05",
-    "score": 56,
+    "updated": "2026-12-07",
+    "score": 57,
     "breakdown": {
       "strength": 25,
       "weakness": 13,
       "opportunity": 6,
-      "threat": 12
+      "threat": 13
     },
     "sector_max": {
       "strength": 25,
@@ -1637,7 +1637,7 @@
       "correction_pts": 0
     },
     "reality_hope": {
-      "reality_score": 37,
+      "reality_score": 38,
       "hope_score": 17,
       "quadrant": "현실 강함  🟢"
     },
@@ -1687,7 +1687,7 @@
   "267250": {
     "company": "HD현대",
     "sector": "조선",
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "score": 66,
     "breakdown": {
       "strength": 18,
@@ -1719,7 +1719,7 @@
     },
     "reality_hope": {
       "reality_score": 48,
-      "hope_score": 19,
+      "hope_score": 21,
       "quadrant": "현실 강함  🟢"
     },
     "extra": {
@@ -1767,12 +1767,12 @@
   "000810": {
     "company": "삼성화재해상보험",
     "sector": "금융",
-    "updated": "2026-12-05",
-    "score": 61,
+    "updated": "2026-12-07",
+    "score": 59,
     "breakdown": {
       "strength": 13,
       "weakness": 18,
-      "opportunity": 12,
+      "opportunity": 10,
       "threat": 18
     },
     "sector_max": {
@@ -1848,7 +1848,7 @@
   "003550": {
     "company": "LG",
     "sector": "지주사",
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "score": 59,
     "breakdown": {
       "strength": 11,
@@ -1880,7 +1880,7 @@
     },
     "reality_hope": {
       "reality_score": 34,
-      "hope_score": 23,
+      "hope_score": 25,
       "quadrant": "현실 강함  🟢"
     },
     "extra": {
@@ -2457,7 +2457,7 @@
   "319660": {
     "company": "피에스케이",
     "sector": "반도체",
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "score": 66,
     "breakdown": {
       "strength": 25,
@@ -2489,7 +2489,7 @@
     },
     "reality_hope": {
       "reality_score": 45,
-      "hope_score": 22,
+      "hope_score": 18,
       "quadrant": "현실 강함  🟢"
     },
     "extra": {
@@ -2764,7 +2764,7 @@
   "047050": {
     "company": "포스코인터내셔널",
     "sector": "기타",
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "score": 57,
     "breakdown": {
       "strength": 11,
@@ -3966,12 +3966,12 @@
   "263750": {
     "company": "펄어비스",
     "sector": "기타",
-    "updated": "2026-12-05",
-    "score": 57,
+    "updated": "2026-12-07",
+    "score": 59,
     "breakdown": {
       "strength": 25,
       "weakness": 15,
-      "opportunity": 5,
+      "opportunity": 7,
       "threat": 12
     },
     "sector_max": {
@@ -5711,12 +5711,12 @@
   "214450": {
     "company": "파마리서치",
     "sector": "기타",
-    "updated": "2026-12-05",
-    "score": 75,
+    "updated": "2026-12-07",
+    "score": 77,
     "breakdown": {
       "strength": 25,
       "weakness": 17,
-      "opportunity": 12,
+      "opportunity": 14,
       "threat": 21
     },
     "sector_max": {
@@ -5729,7 +5729,7 @@
       "qoq_trend": "flat",
       "yoy_pct": 1.2,
       "rev_yoy_pct": 26.7,
-      "momentum_score": 6.5,
+      "momentum_score": 5.0,
       "correction_pts": 0
     },
     "trade": {
@@ -5743,7 +5743,7 @@
     },
     "reality_hope": {
       "reality_score": 42,
-      "hope_score": 31,
+      "hope_score": 34,
       "quadrant": "현실·기대 모두 강함  🟢🟢"
     },
     "extra": {
@@ -6837,7 +6837,7 @@
   "000270": {
     "company": "기아",
     "sector": "자동차",
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "score": 68,
     "breakdown": {
       "strength": 19,
@@ -10224,7 +10224,7 @@
   "267260": {
     "company": "HD현대일렉트릭",
     "sector": "전기장비/전력",
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "score": 62,
     "breakdown": {
       "strength": 25,
@@ -11581,7 +11581,7 @@
   "028260": {
     "company": "삼성물산",
     "sector": "내수/유통",
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "score": 65,
     "breakdown": {
       "strength": 19,
@@ -11613,7 +11613,7 @@
     },
     "reality_hope": {
       "reality_score": 38,
-      "hope_score": 27,
+      "hope_score": 25,
       "quadrant": "현실 강함  🟢"
     },
     "extra": {
@@ -11659,7 +11659,7 @@
   "017670": {
     "company": "SK텔레콤",
     "sector": "플랫폼",
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "score": 52,
     "breakdown": {
       "strength": 12,
@@ -11690,8 +11690,8 @@
       "correction_pts": 0
     },
     "reality_hope": {
-      "reality_score": 37,
-      "hope_score": 17,
+      "reality_score": 33,
+      "hope_score": 20,
       "quadrant": "현실 강함  🟢"
     },
     "extra": {
