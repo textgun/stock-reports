@@ -17338,5 +17338,26 @@
     "hope_pts": 25,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "005830_DB손해보험/2026-12-07_DB손해보험_005830.html",
+    "company": "DB손해보험",
+    "ticker": "005830",
+    "score": 74,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 22,
+      "weakness": 20,
+      "opportunity": 17,
+      "threat": 15
+    },
+    "reality_score": 43,
+    "hope_score": 30,
+    "reality_pts": 46,
+    "hope_pts": 28,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
