@@ -20425,5 +20425,26 @@
     "hope_pts": 38,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "080220_제주반도체/2026-12-07_제주반도체_080220.html",
+    "company": "제주반도체",
+    "ticker": "080220",
+    "score": 52,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 15,
+      "opportunity": 5,
+      "threat": 7
+    },
+    "reality_score": 41,
+    "hope_score": 8,
+    "reality_pts": 45,
+    "hope_pts": 7,
+    "residual_pts": 0,
+    "quadrant": "현실 강함 / 기대 약함  🟡"
   }
 ]
