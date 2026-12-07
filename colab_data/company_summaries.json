@@ -164,11 +164,11 @@
     "company": "슈프리마",
     "sector": "반도체",
     "updated": "2026-12-07",
-    "score": 70,
+    "score": 68,
     "breakdown": {
       "strength": 19,
       "weakness": 18,
-      "opportunity": 14,
+      "opportunity": 12,
       "threat": 19
     },
     "sector_max": {
@@ -205,16 +205,16 @@
       "exec_count": 10
     },
     "valuation": {
-      "per": 14.75,
+      "per": 15.09,
       "per_txt": "적정",
-      "pbr": 1.49,
+      "pbr": 1.52,
       "pbr_txt": "고평가 주의",
-      "psr": 2.83,
+      "psr": 2.89,
       "psr_txt": "적정",
       "peg": null,
       "peg_txt": "",
       "tgt": 68500.0,
-      "upside": 12.7,
+      "upside": 10.1,
       "consensus_n": 2,
       "roe": 10.48
     },
@@ -223,19 +223,19 @@
       "band_low": 33958.0,
       "band_high": 207171.0,
       "confidence": "LOW",
-      "method_spread": 5.528,
+      "method_spread": 5.525,
       "position_scale": 0.5,
       "buy_signal_allowed": false,
       "sell_signal_allowed": false,
       "confidence_reasons": [
-        "방법 간 편차 5.528배"
+        "방법 간 편차 5.525배"
       ],
       "zone": "ACCUMULATE",
-      "gap_pct": -46.2,
+      "gap_pct": -45.0,
       "quality_gate_passed": true,
       "action_label": "⚠️ 신뢰도 LOW · 방법 간 편차 5.5배 — 매수 보류 (ACCUMULATE 참고용, 기준 3.0배 초과)",
       "srim_mid": 113081.17160833931,
-      "per_band_mid": 37478.0,
+      "per_band_mid": 37500.0,
       "pbr_roe_fair_value": 207171.0,
       "nav_sotp_mid": null
     }
