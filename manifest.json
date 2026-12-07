@@ -22756,5 +22756,26 @@
     "hope_pts": 28,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "240810_원익IPS/2026-12-08_원익IPS_240810.html",
+    "company": "원익IPS",
+    "ticker": "240810",
+    "score": 60,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 18,
+      "opportunity": 10,
+      "threat": 7
+    },
+    "reality_score": 43,
+    "hope_score": 14,
+    "reality_pts": 47,
+    "hope_pts": 13,
+    "residual_pts": 0,
+    "quadrant": "현실 강함 / 기대 약함  🟡"
   }
 ]
