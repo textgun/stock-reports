@@ -15031,27 +15031,6 @@
   },
   {
     "date": "2026-12-07",
-    "filename": "062040_산일전기/2026-12-07_산일전기_062040.html",
-    "company": "산일전기",
-    "ticker": "062040",
-    "score": 66,
-    "rating": "BUY",
-    "rating_label": "매수 ★★",
-    "breakdown": {
-      "strength": 26,
-      "weakness": 20,
-      "opportunity": 7,
-      "threat": 13
-    },
-    "reality_score": 46,
-    "hope_score": 21,
-    "reality_pts": 46,
-    "hope_pts": 19,
-    "residual_pts": 1,
-    "quadrant": "현실 강함  🟢"
-  },
-  {
-    "date": "2026-12-07",
     "filename": "236200_슈프리마/2026-12-07_슈프리마_236200.html",
     "company": "슈프리마",
     "ticker": "236200",
@@ -19879,5 +19858,26 @@
     "hope_pts": 19,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "062040_산일전기/2026-12-07_산일전기_062040.html",
+    "company": "산일전기",
+    "ticker": "062040",
+    "score": 66,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 26,
+      "weakness": 20,
+      "opportunity": 7,
+      "threat": 13
+    },
+    "reality_score": 46,
+    "hope_score": 21,
+    "reality_pts": 46,
+    "hope_pts": 19,
+    "residual_pts": 1,
+    "quadrant": "현실 강함  🟢"
   }
 ]
