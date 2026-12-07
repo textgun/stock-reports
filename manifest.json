@@ -15577,27 +15577,6 @@
   },
   {
     "date": "2026-12-07",
-    "filename": "000500_가온전선/2026-12-07_가온전선_000500.html",
-    "company": "가온전선",
-    "ticker": "000500",
-    "score": 52,
-    "rating": "AVOID",
-    "rating_label": "회피 ✗ (재무 필터 미통과 27/30)",
-    "breakdown": {
-      "strength": 19,
-      "weakness": 8,
-      "opportunity": 15,
-      "threat": 10
-    },
-    "reality_score": 25,
-    "hope_score": 27,
-    "reality_pts": 27,
-    "hope_pts": 25,
-    "residual_pts": 0,
-    "quadrant": "현실·기대 중립  🔵"
-  },
-  {
-    "date": "2026-12-07",
     "filename": "008770_호텔신라/2026-12-07_호텔신라_008770.html",
     "company": "호텔신라",
     "ticker": "008770",
@@ -16393,5 +16372,26 @@
     "hope_pts": 20,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "000500_가온전선/2026-12-07_가온전선_000500.html",
+    "company": "가온전선",
+    "ticker": "000500",
+    "score": 52,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 27/30)",
+    "breakdown": {
+      "strength": 19,
+      "weakness": 8,
+      "opportunity": 15,
+      "threat": 10
+    },
+    "reality_score": 25,
+    "hope_score": 27,
+    "reality_pts": 27,
+    "hope_pts": 25,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
