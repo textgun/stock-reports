@@ -21937,5 +21937,26 @@
     "hope_pts": 7,
     "residual_pts": 0,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "161390_한국타이어앤테크놀로지/2026-12-07_한국타이어앤테크놀로지_161390.html",
+    "company": "한국타이어앤테크놀로지",
+    "ticker": "161390",
+    "score": 50,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 25/32)",
+    "breakdown": {
+      "strength": 17,
+      "weakness": 8,
+      "opportunity": 8,
+      "threat": 17
+    },
+    "reality_score": 25,
+    "hope_score": 26,
+    "reality_pts": 29,
+    "hope_pts": 21,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
