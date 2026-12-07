@@ -18493,5 +18493,26 @@
     "hope_pts": 35,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "018670_SK가스/2026-12-07_SK가스_018670.html",
+    "company": "SK가스",
+    "ticker": "018670",
+    "score": 55,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 28/30)",
+    "breakdown": {
+      "strength": 12,
+      "weakness": 16,
+      "opportunity": 13,
+      "threat": 14
+    },
+    "reality_score": 30,
+    "hope_score": 24,
+    "reality_pts": 33,
+    "hope_pts": 22,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
