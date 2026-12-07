@@ -19606,5 +19606,26 @@
     "hope_pts": 20,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "051900_LG생활건강/2026-12-07_LG생활건강_051900.html",
+    "company": "LG생활건강",
+    "ticker": "051900",
+    "score": 59,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 29/30)",
+    "breakdown": {
+      "strength": 6,
+      "weakness": 23,
+      "opportunity": 15,
+      "threat": 15
+    },
+    "reality_score": 29,
+    "hope_score": 30,
+    "reality_pts": 32,
+    "hope_pts": 27,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
