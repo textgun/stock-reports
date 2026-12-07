@@ -19522,5 +19522,26 @@
     "hope_pts": 17,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "050110_캠시스/2026-12-07_캠시스_050110.html",
+    "company": "캠시스",
+    "ticker": "050110",
+    "score": 54,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 24/30)",
+    "breakdown": {
+      "strength": 15,
+      "weakness": 9,
+      "opportunity": 13,
+      "threat": 17
+    },
+    "reality_score": 26,
+    "hope_score": 28,
+    "reality_pts": 29,
+    "hope_pts": 25,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
