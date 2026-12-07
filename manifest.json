@@ -22042,5 +22042,26 @@
     "hope_pts": 21,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "181710_NHN/2026-12-07_NHN_181710.html",
+    "company": "NHN",
+    "ticker": "181710",
+    "score": 75,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 14,
+      "weakness": 15,
+      "opportunity": 30,
+      "threat": 16
+    },
+    "reality_score": 41,
+    "hope_score": 35,
+    "reality_pts": 33,
+    "hope_pts": 42,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
