@@ -19795,5 +19795,26 @@
     "hope_pts": 16,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "058610_에스피지/2026-12-07_에스피지_058610.html",
+    "company": "에스피지",
+    "ticker": "058610",
+    "score": 33,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 14/30)",
+    "breakdown": {
+      "strength": 0,
+      "weakness": 14,
+      "opportunity": 10,
+      "threat": 9
+    },
+    "reality_score": 13,
+    "hope_score": 21,
+    "reality_pts": 14,
+    "hope_pts": 19,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
