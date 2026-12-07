@@ -20572,5 +20572,26 @@
     "hope_pts": 17,
     "residual_pts": 0,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "086280_현대글로비스/2026-12-07_현대글로비스_086280.html",
+    "company": "현대글로비스",
+    "ticker": "086280",
+    "score": 75,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 20,
+      "weakness": 25,
+      "opportunity": 16,
+      "threat": 14
+    },
+    "reality_score": 45,
+    "hope_score": 28,
+    "reality_pts": 50,
+    "hope_pts": 25,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
