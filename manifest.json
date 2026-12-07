@@ -21958,5 +21958,26 @@
     "hope_pts": 21,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "161580_필옵틱스/2026-12-07_필옵틱스_161580.html",
+    "company": "필옵틱스",
+    "ticker": "161580",
+    "score": 26,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 16/30)",
+    "breakdown": {
+      "strength": 6,
+      "weakness": 10,
+      "opportunity": 2,
+      "threat": 8
+    },
+    "reality_score": 15,
+    "hope_score": 11,
+    "reality_pts": 16,
+    "hope_pts": 10,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 약함  🔴"
   }
 ]
