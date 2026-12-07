@@ -17002,5 +17002,26 @@
     "hope_pts": 23,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "004310_현대약품/2026-12-07_현대약품_004310.html",
+    "company": "현대약품",
+    "ticker": "004310",
+    "score": 44,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 9/18)",
+    "breakdown": {
+      "strength": 4,
+      "weakness": 5,
+      "opportunity": 23,
+      "threat": 12
+    },
+    "reality_score": 12,
+    "hope_score": 27,
+    "reality_pts": 9,
+    "hope_pts": 35,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
