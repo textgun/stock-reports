@@ -21496,5 +21496,26 @@
     "hope_pts": 23,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "122870_와이지엔터테인먼트/2026-12-07_와이지엔터테인먼트_122870.html",
+    "company": "와이지엔터테인먼트",
+    "ticker": "122870",
+    "score": 52,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 17/30)",
+    "breakdown": {
+      "strength": 8,
+      "weakness": 9,
+      "opportunity": 15,
+      "threat": 20
+    },
+    "reality_score": 18,
+    "hope_score": 36,
+    "reality_pts": 20,
+    "hope_pts": 32,
+    "residual_pts": 0,
+    "quadrant": "기대 중심 (현실 약함)  🟠"
   }
 ]
