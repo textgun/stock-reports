@@ -18010,5 +18010,26 @@
     "hope_pts": 20,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "011200_HMM/2026-12-07_HMM_011200.html",
+    "company": "HMM",
+    "ticker": "011200",
+    "score": 71,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 15,
+      "opportunity": 15,
+      "threat": 16
+    },
+    "reality_score": 40,
+    "hope_score": 30,
+    "reality_pts": 44,
+    "hope_pts": 27,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
