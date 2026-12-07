@@ -23659,5 +23659,26 @@
     "hope_pts": 20,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "315640_딥노이드/2026-12-08_딥노이드_315640.html",
+    "company": "딥노이드",
+    "ticker": "315640",
+    "score": 28,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 3/22)",
+    "breakdown": {
+      "strength": 0,
+      "weakness": 3,
+      "opportunity": 10,
+      "threat": 15
+    },
+    "reality_score": 4,
+    "hope_score": 21,
+    "reality_pts": 3,
+    "hope_pts": 25,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
