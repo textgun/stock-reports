@@ -16783,5 +16783,26 @@
     "hope_pts": 33,
     "residual_pts": 0,
     "quadrant": "기대 중심 (현실 약함)  🟠"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "089030_테크윙/2026-12-07_테크윙_089030.html",
+    "company": "테크윙",
+    "ticker": "089030",
+    "score": 42,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 29/30)",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 4,
+      "opportunity": 2,
+      "threat": 11
+    },
+    "reality_score": 26,
+    "hope_score": 14,
+    "reality_pts": 29,
+    "hope_pts": 13,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 약함  🔴"
   }
 ]
