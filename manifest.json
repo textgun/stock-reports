@@ -15787,27 +15787,6 @@
   },
   {
     "date": "2026-12-07",
-    "filename": "030000_제일기획/2026-12-07_제일기획_030000.html",
-    "company": "제일기획",
-    "ticker": "030000",
-    "score": 53,
-    "rating": "HOLD",
-    "rating_label": "보유 ★",
-    "breakdown": {
-      "strength": 11,
-      "weakness": 19,
-      "opportunity": 10,
-      "threat": 13
-    },
-    "reality_score": 31,
-    "hope_score": 21,
-    "reality_pts": 34,
-    "hope_pts": 19,
-    "residual_pts": 0,
-    "quadrant": "현실 강함  🟢"
-  },
-  {
-    "date": "2026-12-07",
     "filename": "043260_성호전자/2026-12-07_성호전자_043260.html",
     "company": "성호전자",
     "ticker": "043260",
@@ -18724,5 +18703,26 @@
     "hope_pts": 25,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-07",
+    "filename": "030000_제일기획/2026-12-07_제일기획_030000.html",
+    "company": "제일기획",
+    "ticker": "030000",
+    "score": 53,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 11,
+      "weakness": 19,
+      "opportunity": 10,
+      "threat": 13
+    },
+    "reality_score": 31,
+    "hope_score": 21,
+    "reality_pts": 34,
+    "hope_pts": 19,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
