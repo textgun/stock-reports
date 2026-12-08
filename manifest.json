@@ -16237,27 +16237,6 @@
   },
   {
     "date": "2026-12-08",
-    "filename": "319660_피에스케이/2026-12-08_피에스케이_319660.html",
-    "company": "피에스케이",
-    "ticker": "319660",
-    "score": 66,
-    "rating": "BUY",
-    "rating_label": "매수 ★★",
-    "breakdown": {
-      "strength": 25,
-      "weakness": 21,
-      "opportunity": 10,
-      "threat": 10
-    },
-    "reality_score": 45,
-    "hope_score": 18,
-    "reality_pts": 50,
-    "hope_pts": 16,
-    "residual_pts": 0,
-    "quadrant": "현실 강함  🟢"
-  },
-  {
-    "date": "2026-12-08",
     "filename": "322000_HD현대에너지솔루션/2026-12-08_HD현대에너지솔루션_322000.html",
     "company": "HD현대에너지솔루션",
     "ticker": "322000",
@@ -17576,6 +17555,27 @@
     "hope_score": 27,
     "reality_pts": 37,
     "hope_pts": 24,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "319660_피에스케이/2026-12-08_피에스케이_319660.html",
+    "company": "피에스케이",
+    "ticker": "319660",
+    "score": 65,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 21,
+      "opportunity": 9,
+      "threat": 10
+    },
+    "reality_score": 45,
+    "hope_score": 17,
+    "reality_pts": 50,
+    "hope_pts": 15,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
   }
