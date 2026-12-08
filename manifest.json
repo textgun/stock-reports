@@ -15649,27 +15649,6 @@
   },
   {
     "date": "2026-12-08",
-    "filename": "279570_케이뱅크/2026-12-08_케이뱅크_279570.html",
-    "company": "케이뱅크",
-    "ticker": "279570",
-    "score": 57,
-    "rating": "HOLD",
-    "rating_label": "보유 ★",
-    "breakdown": {
-      "strength": 16,
-      "weakness": 15,
-      "opportunity": 12,
-      "threat": 14
-    },
-    "reality_score": 32,
-    "hope_score": 24,
-    "reality_pts": 35,
-    "hope_pts": 22,
-    "residual_pts": 0,
-    "quadrant": "현실 강함  🟢"
-  },
-  {
-    "date": "2026-12-08",
     "filename": "280360_롯데웰푸드/2026-12-08_롯데웰푸드_280360.html",
     "company": "롯데웰푸드",
     "ticker": "280360",
@@ -18017,6 +17996,27 @@
     "hope_score": 27,
     "reality_pts": 47,
     "hope_pts": 24,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "279570_케이뱅크/2026-12-08_케이뱅크_279570.html",
+    "company": "케이뱅크",
+    "ticker": "279570",
+    "score": 57,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 16,
+      "weakness": 15,
+      "opportunity": 12,
+      "threat": 14
+    },
+    "reality_score": 32,
+    "hope_score": 24,
+    "reality_pts": 35,
+    "hope_pts": 22,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
   }
