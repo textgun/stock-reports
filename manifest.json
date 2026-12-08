@@ -15796,27 +15796,6 @@
   },
   {
     "date": "2026-12-08",
-    "filename": "298020_효성티앤씨/2026-12-08_효성티앤씨_298020.html",
-    "company": "효성티앤씨",
-    "ticker": "298020",
-    "score": 57,
-    "rating": "AVOID",
-    "rating_label": "회피 ✗ (재무 필터 미통과 26/30)",
-    "breakdown": {
-      "strength": 12,
-      "weakness": 14,
-      "opportunity": 9,
-      "threat": 22
-    },
-    "reality_score": 28,
-    "hope_score": 29,
-    "reality_pts": 31,
-    "hope_pts": 26,
-    "residual_pts": 0,
-    "quadrant": "현실·기대 중립  🔵"
-  },
-  {
-    "date": "2026-12-08",
     "filename": "298040_효성중공업/2026-12-08_효성중공업_298040.html",
     "company": "효성중공업",
     "ticker": "298040",
@@ -18019,5 +17998,26 @@
     "hope_pts": 29,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "298020_효성티앤씨/2026-12-08_효성티앤씨_298020.html",
+    "company": "효성티앤씨",
+    "ticker": "298020",
+    "score": 55,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 26/30)",
+    "breakdown": {
+      "strength": 12,
+      "weakness": 14,
+      "opportunity": 9,
+      "threat": 20
+    },
+    "reality_score": 28,
+    "hope_score": 27,
+    "reality_pts": 31,
+    "hope_pts": 24,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
