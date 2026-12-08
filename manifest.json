@@ -15439,27 +15439,6 @@
   },
   {
     "date": "2026-12-08",
-    "filename": "252990_샘씨엔에스/2026-12-08_샘씨엔에스_252990.html",
-    "company": "샘씨엔에스",
-    "ticker": "252990",
-    "score": 71,
-    "rating": "BUY",
-    "rating_label": "매수 ★★",
-    "breakdown": {
-      "strength": 25,
-      "weakness": 18,
-      "opportunity": 12,
-      "threat": 16
-    },
-    "reality_score": 43,
-    "hope_score": 27,
-    "reality_pts": 47,
-    "hope_pts": 24,
-    "residual_pts": 0,
-    "quadrant": "현실 강함  🟢"
-  },
-  {
-    "date": "2026-12-08",
     "filename": "253450_스튜디오드래곤/2026-12-08_스튜디오드래곤_253450.html",
     "company": "스튜디오드래곤",
     "ticker": "253450",
@@ -18019,5 +17998,26 @@
     "hope_pts": 27,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "252990_샘씨엔에스/2026-12-08_샘씨엔에스_252990.html",
+    "company": "샘씨엔에스",
+    "ticker": "252990",
+    "score": 71,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 18,
+      "opportunity": 12,
+      "threat": 16
+    },
+    "reality_score": 43,
+    "hope_score": 27,
+    "reality_pts": 47,
+    "hope_pts": 24,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
