@@ -15229,27 +15229,6 @@
   },
   {
     "date": "2026-12-08",
-    "filename": "236200_슈프리마/2026-12-08_슈프리마_236200.html",
-    "company": "슈프리마",
-    "ticker": "236200",
-    "score": 69,
-    "rating": "BUY",
-    "rating_label": "매수 ★★",
-    "breakdown": {
-      "strength": 19,
-      "weakness": 18,
-      "opportunity": 16,
-      "threat": 16
-    },
-    "reality_score": 37,
-    "hope_score": 33,
-    "reality_pts": 37,
-    "hope_pts": 30,
-    "residual_pts": 2,
-    "quadrant": "현실·기대 모두 강함  🟢🟢"
-  },
-  {
-    "date": "2026-12-08",
     "filename": "237690_에스티팜/2026-12-08_에스티팜_237690.html",
     "company": "에스티팜",
     "ticker": "237690",
@@ -17452,5 +17431,26 @@
     "hope_pts": 19,
     "residual_pts": 1,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "236200_슈프리마/2026-12-08_슈프리마_236200.html",
+    "company": "슈프리마",
+    "ticker": "236200",
+    "score": 70,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 19,
+      "weakness": 18,
+      "opportunity": 19,
+      "threat": 14
+    },
+    "reality_score": 37,
+    "hope_score": 34,
+    "reality_pts": 37,
+    "hope_pts": 31,
+    "residual_pts": 2,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
