@@ -15523,27 +15523,6 @@
   },
   {
     "date": "2026-12-08",
-    "filename": "267260_HD현대일렉트릭/2026-12-08_HD현대일렉트릭_267260.html",
-    "company": "HD현대일렉트릭",
-    "ticker": "267260",
-    "score": 65,
-    "rating": "BUY",
-    "rating_label": "매수 ★★",
-    "breakdown": {
-      "strength": 25,
-      "weakness": 14,
-      "opportunity": 12,
-      "threat": 14
-    },
-    "reality_score": 39,
-    "hope_score": 27,
-    "reality_pts": 39,
-    "hope_pts": 25,
-    "residual_pts": 1,
-    "quadrant": "현실 강함  🟢"
-  },
-  {
-    "date": "2026-12-08",
     "filename": "267270_HD건설기계/2026-12-08_HD건설기계_267270.html",
     "company": "HD건설기계",
     "ticker": "267270",
@@ -17745,6 +17724,27 @@
     "reality_pts": 38,
     "hope_pts": 24,
     "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "267260_HD현대일렉트릭/2026-12-08_HD현대일렉트릭_267260.html",
+    "company": "HD현대일렉트릭",
+    "ticker": "267260",
+    "score": 63,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 14,
+      "opportunity": 10,
+      "threat": 14
+    },
+    "reality_score": 39,
+    "hope_score": 25,
+    "reality_pts": 39,
+    "hope_pts": 23,
+    "residual_pts": 1,
     "quadrant": "현실 강함  🟢"
   }
 ]
