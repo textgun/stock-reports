@@ -16489,27 +16489,6 @@
   },
   {
     "date": "2026-12-08",
-    "filename": "377300_카카오페이/2026-12-08_카카오페이_377300.html",
-    "company": "카카오페이",
-    "ticker": "377300",
-    "score": 54,
-    "rating": "HOLD",
-    "rating_label": "보유 ★",
-    "breakdown": {
-      "strength": 11,
-      "weakness": 15,
-      "opportunity": 13,
-      "threat": 15
-    },
-    "reality_score": 32,
-    "hope_score": 23,
-    "reality_pts": 26,
-    "hope_pts": 28,
-    "residual_pts": 0,
-    "quadrant": "현실 강함  🟢"
-  },
-  {
-    "date": "2026-12-08",
     "filename": "377740_바이오노트/2026-12-08_바이오노트_377740.html",
     "company": "바이오노트",
     "ticker": "377740",
@@ -18019,5 +17998,26 @@
     "hope_pts": 22,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "377300_카카오페이/2026-12-08_카카오페이_377300.html",
+    "company": "카카오페이",
+    "ticker": "377300",
+    "score": 51,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 11,
+      "weakness": 15,
+      "opportunity": 13,
+      "threat": 12
+    },
+    "reality_score": 32,
+    "hope_score": 21,
+    "reality_pts": 26,
+    "hope_pts": 25,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
