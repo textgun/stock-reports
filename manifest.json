@@ -14998,27 +14998,6 @@
   },
   {
     "date": "2026-12-08",
-    "filename": "214450_파마리서치/2026-12-08_파마리서치_214450.html",
-    "company": "파마리서치",
-    "ticker": "214450",
-    "score": 75,
-    "rating": "BUY",
-    "rating_label": "매수 ★★",
-    "breakdown": {
-      "strength": 25,
-      "weakness": 17,
-      "opportunity": 14,
-      "threat": 19
-    },
-    "reality_score": 42,
-    "hope_score": 32,
-    "reality_pts": 46,
-    "hope_pts": 29,
-    "residual_pts": 0,
-    "quadrant": "현실·기대 모두 강함  🟢🟢"
-  },
-  {
-    "date": "2026-12-08",
     "filename": "215200_메가스터디교육/2026-12-08_메가스터디교육_215200.html",
     "company": "메가스터디교육",
     "ticker": "215200",
@@ -17599,5 +17578,26 @@
     "hope_pts": 18,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "214450_파마리서치/2026-12-08_파마리서치_214450.html",
+    "company": "파마리서치",
+    "ticker": "214450",
+    "score": 75,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 17,
+      "opportunity": 17,
+      "threat": 16
+    },
+    "reality_score": 42,
+    "hope_score": 32,
+    "reality_pts": 46,
+    "hope_pts": 29,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
