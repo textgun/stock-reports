@@ -16909,27 +16909,6 @@
   },
   {
     "date": "2026-12-08",
-    "filename": "402340_SK스퀘어/2026-12-08_SK스퀘어_402340.html",
-    "company": "SK스퀘어",
-    "ticker": "402340",
-    "score": 77,
-    "rating": "BUY",
-    "rating_label": "매수 ★★",
-    "breakdown": {
-      "strength": 24,
-      "weakness": 25,
-      "opportunity": 8,
-      "threat": 20
-    },
-    "reality_score": 49,
-    "hope_score": 26,
-    "reality_pts": 54,
-    "hope_pts": 23,
-    "residual_pts": 0,
-    "quadrant": "현실 강함  🟢"
-  },
-  {
-    "date": "2026-12-08",
     "filename": "420770_기가비스/2026-12-08_기가비스_420770.html",
     "company": "기가비스",
     "ticker": "420770",
@@ -17452,5 +17431,26 @@
     "hope_pts": 31,
     "residual_pts": 2,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "402340_SK스퀘어/2026-12-08_SK스퀘어_402340.html",
+    "company": "SK스퀘어",
+    "ticker": "402340",
+    "score": 77,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 24,
+      "weakness": 25,
+      "opportunity": 8,
+      "threat": 20
+    },
+    "reality_score": 49,
+    "hope_score": 26,
+    "reality_pts": 54,
+    "hope_pts": 23,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
