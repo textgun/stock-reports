@@ -16300,27 +16300,6 @@
   },
   {
     "date": "2026-12-08",
-    "filename": "474610_RF시스템즈/2026-12-08_RF시스템즈_474610.html",
-    "company": "RF시스템즈",
-    "ticker": "474610",
-    "score": 70,
-    "rating": "BUY",
-    "rating_label": "매수 ★★",
-    "breakdown": {
-      "strength": 25,
-      "weakness": 15,
-      "opportunity": 10,
-      "threat": 20
-    },
-    "reality_score": 41,
-    "hope_score": 28,
-    "reality_pts": 45,
-    "hope_pts": 25,
-    "residual_pts": 0,
-    "quadrant": "현실 강함  🟢"
-  },
-  {
-    "date": "2026-12-08",
     "filename": "475150_SK이터닉스/2026-12-08_SK이터닉스_475150.html",
     "company": "SK이터닉스",
     "ticker": "475150",
@@ -17534,6 +17513,27 @@
     "hope_score": 22,
     "reality_pts": 50,
     "hope_pts": 20,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "474610_RF시스템즈/2026-12-08_RF시스템즈_474610.html",
+    "company": "RF시스템즈",
+    "ticker": "474610",
+    "score": 70,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 15,
+      "opportunity": 10,
+      "threat": 20
+    },
+    "reality_score": 41,
+    "hope_score": 28,
+    "reality_pts": 45,
+    "hope_pts": 25,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
   }
