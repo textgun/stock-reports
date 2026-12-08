@@ -15565,27 +15565,6 @@
   },
   {
     "date": "2026-12-08",
-    "filename": "267250_HD현대/2026-12-08_HD현대_267250.html",
-    "company": "HD현대",
-    "ticker": "267250",
-    "score": 68,
-    "rating": "BUY",
-    "rating_label": "매수 ★★",
-    "breakdown": {
-      "strength": 18,
-      "weakness": 17,
-      "opportunity": 9,
-      "threat": 24
-    },
-    "reality_score": 48,
-    "hope_score": 24,
-    "reality_pts": 40,
-    "hope_pts": 28,
-    "residual_pts": 0,
-    "quadrant": "현실 강함  🟢"
-  },
-  {
-    "date": "2026-12-08",
     "filename": "267260_HD현대일렉트릭/2026-12-08_HD현대일렉트릭_267260.html",
     "company": "HD현대일렉트릭",
     "ticker": "267260",
@@ -17534,6 +17513,27 @@
     "hope_score": 18,
     "reality_pts": 42,
     "hope_pts": 16,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-08",
+    "filename": "267250_HD현대/2026-12-08_HD현대_267250.html",
+    "company": "HD현대",
+    "ticker": "267250",
+    "score": 68,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 18,
+      "weakness": 17,
+      "opportunity": 9,
+      "threat": 24
+    },
+    "reality_score": 48,
+    "hope_score": 24,
+    "reality_pts": 40,
+    "hope_pts": 28,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
   }
