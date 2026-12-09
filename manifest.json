@@ -17536,5 +17536,26 @@
     "hope_pts": 41,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-09",
+    "filename": "090460_비에이치/2026-12-09_비에이치_090460.html",
+    "company": "비에이치",
+    "ticker": "090460",
+    "score": 49,
+    "rating": "WATCH",
+    "rating_label": "관찰",
+    "breakdown": {
+      "strength": 9,
+      "weakness": 21,
+      "opportunity": 10,
+      "threat": 9
+    },
+    "reality_score": 32,
+    "hope_score": 16,
+    "reality_pts": 35,
+    "hope_pts": 14,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
