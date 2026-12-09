@@ -18355,5 +18355,26 @@
     "hope_pts": 10,
     "residual_pts": 0,
     "quadrant": "현실 강함 / 기대 약함  🟡"
+  },
+  {
+    "date": "2026-12-09",
+    "filename": "489790_한화비전/2026-12-09_한화비전_489790.html",
+    "company": "한화비전",
+    "ticker": "489790",
+    "score": 62,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 24,
+      "weakness": 8,
+      "opportunity": 10,
+      "threat": 20
+    },
+    "reality_score": 34,
+    "hope_score": 28,
+    "reality_pts": 37,
+    "hope_pts": 25,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
