@@ -21043,5 +21043,26 @@
     "hope_pts": 35,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "051600_한전KPS/2026-12-12_한전KPS_051600.html",
+    "company": "한전KPS",
+    "ticker": "051600",
+    "score": 53,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 6,
+      "weakness": 24,
+      "opportunity": 12,
+      "threat": 11
+    },
+    "reality_score": 31,
+    "hope_score": 22,
+    "reality_pts": 33,
+    "hope_pts": 20,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
