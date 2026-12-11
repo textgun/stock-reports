@@ -25768,5 +25768,26 @@
     "hope_pts": 8,
     "residual_pts": 0,
     "quadrant": "현실·기대 불량  ⚫"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "344820_케이씨씨글라스/2026-12-12_케이씨씨글라스_344820.html",
+    "company": "케이씨씨글라스",
+    "ticker": "344820",
+    "score": 48,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 24/30)",
+    "breakdown": {
+      "strength": 6,
+      "weakness": 18,
+      "opportunity": 7,
+      "threat": 17
+    },
+    "reality_score": 26,
+    "hope_score": 21,
+    "reality_pts": 29,
+    "hope_pts": 19,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
