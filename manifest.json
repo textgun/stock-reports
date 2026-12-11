@@ -24361,5 +24361,26 @@
     "hope_pts": 10,
     "residual_pts": 0,
     "quadrant": "현실 강함 / 기대 약함  🟡"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "225570_넥슨게임즈/2026-12-12_넥슨게임즈_225570.html",
+    "company": "넥슨게임즈",
+    "ticker": "225570",
+    "score": 26,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 5/30)",
+    "breakdown": {
+      "strength": 0,
+      "weakness": 5,
+      "opportunity": 11,
+      "threat": 10
+    },
+    "reality_score": 5,
+    "hope_score": 22,
+    "reality_pts": 6,
+    "hope_pts": 20,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
