@@ -22471,5 +22471,26 @@
     "hope_pts": 29,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "089970_브이엠/2026-12-12_브이엠_089970.html",
+    "company": "브이엠",
+    "ticker": "089970",
+    "score": 50,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 8,
+      "opportunity": 5,
+      "threat": 12
+    },
+    "reality_score": 35,
+    "hope_score": 13,
+    "reality_pts": 38,
+    "hope_pts": 12,
+    "residual_pts": 0,
+    "quadrant": "현실 강함 / 기대 약함  🟡"
   }
 ]
