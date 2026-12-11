@@ -18754,5 +18754,26 @@
     "hope_pts": 24,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "006400_삼성SDI/2026-12-12_삼성SDI_006400.html",
+    "company": "삼성SDI",
+    "ticker": "006400",
+    "score": 53,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 13,
+      "weakness": 7,
+      "opportunity": 20,
+      "threat": 13
+    },
+    "reality_score": 29,
+    "hope_score": 23,
+    "reality_pts": 20,
+    "hope_pts": 27,
+    "residual_pts": 6,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
