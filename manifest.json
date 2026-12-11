@@ -19237,5 +19237,26 @@
     "hope_pts": 20,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "010140_삼성중공업/2026-12-12_삼성중공업_010140.html",
+    "company": "삼성중공업",
+    "ticker": "010140",
+    "score": 61,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 18,
+      "weakness": 11,
+      "opportunity": 14,
+      "threat": 18
+    },
+    "reality_score": 39,
+    "hope_score": 23,
+    "reality_pts": 29,
+    "hope_pts": 27,
+    "residual_pts": 5,
+    "quadrant": "현실 강함  🟢"
   }
 ]
