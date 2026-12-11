@@ -24025,5 +24025,26 @@
     "hope_pts": 25,
     "residual_pts": 3,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "200470_에이팩트/2026-12-12_에이팩트_200470.html",
+    "company": "에이팩트",
+    "ticker": "200470",
+    "score": 48,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 24/30)",
+    "breakdown": {
+      "strength": 17,
+      "weakness": 7,
+      "opportunity": 12,
+      "threat": 12
+    },
+    "reality_score": 26,
+    "hope_score": 21,
+    "reality_pts": 29,
+    "hope_pts": 19,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
