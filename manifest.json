@@ -25159,5 +25159,26 @@
     "hope_pts": 28,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "286940_롯데이노베이트/2026-12-12_롯데이노베이트_286940.html",
+    "company": "롯데이노베이트",
+    "ticker": "286940",
+    "score": 62,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 19/22)",
+    "breakdown": {
+      "strength": 6,
+      "weakness": 13,
+      "opportunity": 21,
+      "threat": 22
+    },
+    "reality_score": 30,
+    "hope_score": 32,
+    "reality_pts": 24,
+    "hope_pts": 38,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
