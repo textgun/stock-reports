@@ -22681,5 +22681,26 @@
     "hope_pts": 24,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "096530_씨젠/2026-12-12_씨젠_096530.html",
+    "company": "씨젠",
+    "ticker": "096530",
+    "score": 66,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 16/18)",
+    "breakdown": {
+      "strength": 10,
+      "weakness": 6,
+      "opportunity": 24,
+      "threat": 26
+    },
+    "reality_score": 28,
+    "hope_score": 36,
+    "reality_pts": 20,
+    "hope_pts": 46,
+    "residual_pts": 0,
+    "quadrant": "기대 중심 (현실 약함)  🟠"
   }
 ]
