@@ -22408,5 +22408,26 @@
     "hope_pts": 4,
     "residual_pts": 0,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "089600_KT나스미디어/2026-12-12_KT나스미디어_089600.html",
+    "company": "KT나스미디어",
+    "ticker": "089600",
+    "score": 59,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 28/30)",
+    "breakdown": {
+      "strength": 16,
+      "weakness": 12,
+      "opportunity": 14,
+      "threat": 17
+    },
+    "reality_score": 30,
+    "hope_score": 29,
+    "reality_pts": 33,
+    "hope_pts": 26,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
