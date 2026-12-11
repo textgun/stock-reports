@@ -17893,5 +17893,26 @@
     "hope_pts": 19,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "002780_진흥기업/2026-12-12_진흥기업_002780.html",
+    "company": "진흥기업",
+    "ticker": "002780",
+    "score": 46,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 26/30)",
+    "breakdown": {
+      "strength": 7,
+      "weakness": 19,
+      "opportunity": 3,
+      "threat": 17
+    },
+    "reality_score": 28,
+    "hope_score": 17,
+    "reality_pts": 31,
+    "hope_pts": 15,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 약함  🔴"
   }
 ]
