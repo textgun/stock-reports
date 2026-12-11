@@ -23584,5 +23584,26 @@
     "hope_pts": 20,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "139480_이마트/2026-12-12_이마트_139480.html",
+    "company": "이마트",
+    "ticker": "139480",
+    "score": 50,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 17/30)",
+    "breakdown": {
+      "strength": 2,
+      "weakness": 15,
+      "opportunity": 10,
+      "threat": 23
+    },
+    "reality_score": 18,
+    "hope_score": 33,
+    "reality_pts": 20,
+    "hope_pts": 30,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
