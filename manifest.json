@@ -21337,5 +21337,26 @@
     "hope_pts": 34,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "060370_LS마린솔루션/2026-12-12_LS마린솔루션_060370.html",
+    "company": "LS마린솔루션",
+    "ticker": "060370",
+    "score": 40,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 28/30)",
+    "breakdown": {
+      "strength": 13,
+      "weakness": 15,
+      "opportunity": 5,
+      "threat": 7
+    },
+    "reality_score": 26,
+    "hope_score": 12,
+    "reality_pts": 29,
+    "hope_pts": 11,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 약함  🔴"
   }
 ]
