@@ -24424,5 +24424,26 @@
     "hope_pts": 16,
     "residual_pts": 0,
     "quadrant": "현실·기대 불량  ⚫"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "229640_LS에코에너지/2026-12-12_LS에코에너지_229640.html",
+    "company": "LS에코에너지",
+    "ticker": "229640",
+    "score": 60,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 21,
+      "weakness": 13,
+      "opportunity": 15,
+      "threat": 11
+    },
+    "reality_score": 34,
+    "hope_score": 25,
+    "reality_pts": 37,
+    "hope_pts": 23,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
