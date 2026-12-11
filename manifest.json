@@ -17452,5 +17452,26 @@
     "hope_pts": 28,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "000120_CJ대한통운/2026-12-12_CJ대한통운_000120.html",
+    "company": "CJ대한통운",
+    "ticker": "000120",
+    "score": 50,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 19/30)",
+    "breakdown": {
+      "strength": 4,
+      "weakness": 15,
+      "opportunity": 14,
+      "threat": 17
+    },
+    "reality_score": 22,
+    "hope_score": 29,
+    "reality_pts": 24,
+    "hope_pts": 26,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
