@@ -2,7 +2,7 @@
   "date": "2026-12-11",
   "year": 2026,
   "quarter": 3,
-  "generated_at": "2026-12-11T15:16:06.892843",
+  "generated_at": "2026-12-11T15:17:20.021034",
   "config": {
     "buy_threshold": 65,
     "max_positions": 3,
@@ -12,7 +12,7 @@
     "stop_loss": -0.05,
     "market_halt_pct": -2.0
   },
-  "market_change_pct": -5.22,
+  "market_change_pct": -5.26,
   "market_halted": true,
   "vix_level": 20.73,
   "vix_halted": false,
@@ -59,10 +59,10 @@
       "quadrant": "현실 강함  🟢",
       "position_pct": 10.0,
       "amount_krw": 3000000,
-      "rsi": 54.76,
-      "rsi_label": "중립 (54.8)",
+      "rsi": 55.15,
+      "rsi_label": "중립 (55.1)",
       "adr_signal": "skip",
-      "adr_desc": "하락 (-4.80%) — 필터 미적용",
+      "adr_desc": "하락 (-4.48%) — 필터 미적용",
       "adr_factor": 0.5,
       "momentum_3m": -15.01,
       "momentum_6m": -39.39,
@@ -81,7 +81,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:51.504819",
+      "generated_at": "2026-12-11T15:17:05.311785",
       "consecutive_drops": 0,
       "market_downgraded": true,
       "sector_leader": true
@@ -115,10 +115,10 @@
       "quadrant": "현실 강함  🟢",
       "position_pct": 11.67,
       "amount_krw": 3501000,
-      "rsi": 43.18,
-      "rsi_label": "중립 (43.2)",
+      "rsi": 43.02,
+      "rsi_label": "중립 (43.0)",
       "adr_signal": "skip",
-      "adr_desc": "하락 (-7.97%) — 필터 미적용",
+      "adr_desc": "하락 (-8.24%) — 필터 미적용",
       "adr_factor": 0.5,
       "momentum_3m": -31.1,
       "momentum_6m": -51.24,
@@ -137,7 +137,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:17.536486",
+      "generated_at": "2026-12-11T15:16:32.014786",
       "consecutive_drops": 0,
       "market_downgraded": true
     },
@@ -168,10 +168,10 @@
       "quadrant": "현실 강함  🟢",
       "position_pct": 11.3,
       "amount_krw": 3390000,
-      "rsi": 34.03,
-      "rsi_label": "중립 (34.0)",
+      "rsi": 34.46,
+      "rsi_label": "중립 (34.5)",
       "adr_signal": "skip",
-      "adr_desc": "하락 (-5.18%) — 필터 미적용",
+      "adr_desc": "하락 (-4.78%) — 필터 미적용",
       "adr_factor": 0.5,
       "momentum_3m": -29.28,
       "momentum_6m": -20.43,
@@ -190,7 +190,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:43.853894",
+      "generated_at": "2026-12-11T15:16:58.087043",
       "consecutive_drops": 1,
       "market_downgraded": true
     },
@@ -243,7 +243,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:32.205303",
+      "generated_at": "2026-12-11T15:16:46.687793",
       "consecutive_drops": 0,
       "market_downgraded": true
     },
@@ -296,7 +296,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:15.435015",
+      "generated_at": "2026-12-11T15:16:29.422151",
       "consecutive_drops": 0,
       "market_downgraded": true
     },
@@ -327,10 +327,10 @@
       "quadrant": "현실 강함  🟢",
       "position_pct": 10.74,
       "amount_krw": 3222000,
-      "rsi": 47.07,
-      "rsi_label": "중립 (47.1)",
+      "rsi": 47.18,
+      "rsi_label": "중립 (47.2)",
       "adr_signal": "skip",
-      "adr_desc": "하락 (-0.76%) — 필터 미적용",
+      "adr_desc": "하락 (-0.71%) — 필터 미적용",
       "adr_factor": 0.5,
       "momentum_3m": -21.54,
       "momentum_6m": -42.15,
@@ -349,7 +349,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:46.441119",
+      "generated_at": "2026-12-11T15:17:00.451637",
       "consecutive_drops": 0,
       "market_downgraded": true
     },
@@ -380,10 +380,10 @@
       "quadrant": "현실 강함  🟢",
       "position_pct": 10.56,
       "amount_krw": 3168000,
-      "rsi": 50.61,
-      "rsi_label": "중립 (50.6)",
+      "rsi": 50.3,
+      "rsi_label": "중립 (50.3)",
       "adr_signal": "skip",
-      "adr_desc": "하락 (-5.89%) — 필터 미적용",
+      "adr_desc": "하락 (-6.15%) — 필터 미적용",
       "adr_factor": 0.5,
       "momentum_3m": -22.75,
       "momentum_6m": -40.87,
@@ -402,7 +402,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:25.972335",
+      "generated_at": "2026-12-11T15:16:40.306839",
       "consecutive_drops": 0,
       "market_downgraded": true
     },
@@ -455,7 +455,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:47.624644",
+      "generated_at": "2026-12-11T15:17:01.640121",
       "consecutive_drops": 1,
       "market_downgraded": true
     },
@@ -486,10 +486,10 @@
       "quadrant": "현실·기대 모두 강함  🟢🟢",
       "position_pct": 13.42,
       "amount_krw": 4026000,
-      "rsi": 55.0,
-      "rsi_label": "중립 (55.0)",
+      "rsi": 55.36,
+      "rsi_label": "중립 (55.4)",
       "adr_signal": "skip",
-      "adr_desc": "하락 (-2.14%) — 필터 미적용",
+      "adr_desc": "하락 (-2.03%) — 필터 미적용",
       "adr_factor": 0.647,
       "momentum_3m": 23.45,
       "momentum_6m": 24.86,
@@ -508,7 +508,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:45.119005",
+      "generated_at": "2026-12-11T15:16:59.241364",
       "consecutive_drops": 0,
       "market_downgraded": true
     },
@@ -539,10 +539,10 @@
       "quadrant": "현실 강함  🟢",
       "position_pct": 10.19,
       "amount_krw": 3057000,
-      "rsi": 40.14,
-      "rsi_label": "중립 (40.1)",
+      "rsi": 40.2,
+      "rsi_label": "중립 (40.2)",
       "adr_signal": "skip",
-      "adr_desc": "하락 (-4.02%) — 필터 미적용",
+      "adr_desc": "하락 (-3.90%) — 필터 미적용",
       "adr_factor": 0.5,
       "momentum_3m": -33.22,
       "momentum_6m": -54.01,
@@ -561,7 +561,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:38.533948",
+      "generated_at": "2026-12-11T15:16:52.796631",
       "consecutive_drops": 0,
       "market_downgraded": true
     },
@@ -614,7 +614,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:50.118893",
+      "generated_at": "2026-12-11T15:17:04.022387",
       "consecutive_drops": 0,
       "market_downgraded": true
     },
@@ -645,10 +645,10 @@
       "quadrant": "현실 강함  🟢",
       "position_pct": 10.0,
       "amount_krw": 3000000,
-      "rsi": 54.76,
-      "rsi_label": "중립 (54.8)",
+      "rsi": 55.15,
+      "rsi_label": "중립 (55.1)",
       "adr_signal": "skip",
-      "adr_desc": "하락 (-4.80%) — 필터 미적용",
+      "adr_desc": "하락 (-4.48%) — 필터 미적용",
       "adr_factor": 0.5,
       "momentum_3m": -15.01,
       "momentum_6m": -39.39,
@@ -667,7 +667,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:51.504819",
+      "generated_at": "2026-12-11T15:17:05.311785",
       "consecutive_drops": 0,
       "market_downgraded": true,
       "sector_leader": true
@@ -721,7 +721,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:48.887641",
+      "generated_at": "2026-12-11T15:17:02.792735",
       "consecutive_drops": 0
     },
     {
@@ -773,7 +773,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:21.728264",
+      "generated_at": "2026-12-11T15:16:36.224045",
       "consecutive_drops": 0
     },
     {
@@ -825,7 +825,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:34.408395",
+      "generated_at": "2026-12-11T15:16:48.762184",
       "consecutive_drops": 0
     },
     {
@@ -877,7 +877,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:52.844844",
+      "generated_at": "2026-12-11T15:17:06.452058",
       "consecutive_drops": 1
     },
     {
@@ -929,7 +929,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:39.682073",
+      "generated_at": "2026-12-11T15:16:53.987289",
       "consecutive_drops": 0,
       "deferral": true,
       "deferral_day": 1,
@@ -984,7 +984,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:30.158089",
+      "generated_at": "2026-12-11T15:16:44.674447",
       "consecutive_drops": 0
     },
     {
@@ -1036,7 +1036,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:36.466249",
+      "generated_at": "2026-12-11T15:16:50.795423",
       "consecutive_drops": 1
     },
     {
@@ -1088,7 +1088,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:54.237809",
+      "generated_at": "2026-12-11T15:17:07.605474",
       "consecutive_drops": 0
     },
     {
@@ -1140,7 +1140,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:55.426299",
+      "generated_at": "2026-12-11T15:17:08.936881",
       "consecutive_drops": 0
     },
     {
@@ -1192,7 +1192,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:41.775163",
+      "generated_at": "2026-12-11T15:16:55.996706",
       "consecutive_drops": 2
     },
     {
@@ -1244,7 +1244,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:56.640966",
+      "generated_at": "2026-12-11T15:17:10.219359",
       "consecutive_drops": 0
     },
     {
@@ -1296,7 +1296,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:28.052888",
+      "generated_at": "2026-12-11T15:16:42.404943",
       "consecutive_drops": 0
     },
     {
@@ -1348,7 +1348,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:23.899600",
+      "generated_at": "2026-12-11T15:16:38.247195",
       "consecutive_drops": 0,
       "deferral": true,
       "deferral_day": 1,
@@ -1403,7 +1403,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-11T15:15:19.618112",
+      "generated_at": "2026-12-11T15:16:34.199532",
       "consecutive_drops": 0
     }
   ],
@@ -1424,7 +1424,7 @@
       "rating": "BUY",
       "financial_ok": true,
       "zone": "ACCUMULATE",
-      "gap_pct": -31.0,
+      "gap_pct": -31.1,
       "accumulate_step": 1,
       "action_label": "1차 매수 존 (목표비중 33%까지) · ⚠️ 신뢰도 LOW(편차 1.6배) → 목표비중 50%로 축소 매수",
       "fair_value": 188789.0,
@@ -1441,7 +1441,7 @@
       "rsi": null,
       "momentum_3m": -32.77,
       "momentum_6m": -47.85,
-      "generated_at": "2026-12-11T15:16:05.769577"
+      "generated_at": "2026-12-11T15:17:18.926503"
     }
   ],
   "valuation_watchlist": [],
