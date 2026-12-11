@@ -25348,5 +25348,26 @@
     "hope_pts": 33,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "306200_세아제강/2026-12-12_세아제강_306200.html",
+    "company": "세아제강",
+    "ticker": "306200",
+    "score": 50,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 17/30)",
+    "breakdown": {
+      "strength": 12,
+      "weakness": 5,
+      "opportunity": 11,
+      "threat": 22
+    },
+    "reality_score": 20,
+    "hope_score": 31,
+    "reality_pts": 22,
+    "hope_pts": 28,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
