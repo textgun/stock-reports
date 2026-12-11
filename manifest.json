@@ -23605,5 +23605,26 @@
     "hope_pts": 30,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "140860_파크시스템스/2026-12-12_파크시스템스_140860.html",
+    "company": "파크시스템스",
+    "ticker": "140860",
+    "score": 64,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 22,
+      "weakness": 25,
+      "opportunity": 13,
+      "threat": 4
+    },
+    "reality_score": 45,
+    "hope_score": 16,
+    "reality_pts": 50,
+    "hope_pts": 14,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
