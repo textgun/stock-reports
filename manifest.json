@@ -25726,5 +25726,26 @@
     "hope_pts": 24,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "336260_두산퓨얼셀/2026-12-12_두산퓨얼셀_336260.html",
+    "company": "두산퓨얼셀",
+    "ticker": "336260",
+    "score": 14,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 3/30)",
+    "breakdown": {
+      "strength": 3,
+      "weakness": 0,
+      "opportunity": 4,
+      "threat": 7
+    },
+    "reality_score": 3,
+    "hope_score": 12,
+    "reality_pts": 3,
+    "hope_pts": 11,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 불량  ⚫"
   }
 ]
