@@ -24109,5 +24109,26 @@
     "hope_pts": 15,
     "residual_pts": 0,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "204620_글로벌텍스프리/2026-12-12_글로벌텍스프리_204620.html",
+    "company": "글로벌텍스프리",
+    "ticker": "204620",
+    "score": 75,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 21,
+      "weakness": 22,
+      "opportunity": 19,
+      "threat": 13
+    },
+    "reality_score": 43,
+    "hope_score": 31,
+    "reality_pts": 47,
+    "hope_pts": 28,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
