@@ -21106,5 +21106,26 @@
     "hope_pts": 25,
     "residual_pts": 1,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "052690_한전기술/2026-12-12_한전기술_052690.html",
+    "company": "한전기술",
+    "ticker": "052690",
+    "score": 51,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 12,
+      "weakness": 21,
+      "opportunity": 10,
+      "threat": 8
+    },
+    "reality_score": 31,
+    "hope_score": 20,
+    "reality_pts": 33,
+    "hope_pts": 18,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
