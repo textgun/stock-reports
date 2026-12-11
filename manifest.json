@@ -19069,5 +19069,26 @@
     "hope_pts": 35,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "009420_한올바이오파마/2026-12-12_한올바이오파마_009420.html",
+    "company": "한올바이오파마",
+    "ticker": "009420",
+    "score": 68,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 17/18)",
+    "breakdown": {
+      "strength": 8,
+      "weakness": 9,
+      "opportunity": 29,
+      "threat": 22
+    },
+    "reality_score": 24,
+    "hope_score": 40,
+    "reality_pts": 17,
+    "hope_pts": 51,
+    "residual_pts": 0,
+    "quadrant": "기대 중심 (현실 약함)  🟠"
   }
 ]
