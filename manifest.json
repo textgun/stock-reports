@@ -19405,5 +19405,26 @@
     "hope_pts": 24,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "011780_금호석유화학/2026-12-12_금호석유화학_011780.html",
+    "company": "금호석유화학",
+    "ticker": "011780",
+    "score": 48,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 17/30)",
+    "breakdown": {
+      "strength": 10,
+      "weakness": 7,
+      "opportunity": 6,
+      "threat": 25
+    },
+    "reality_score": 21,
+    "hope_score": 28,
+    "reality_pts": 23,
+    "hope_pts": 25,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
