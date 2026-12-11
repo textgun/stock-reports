@@ -17452,5 +17452,26 @@
     "hope_pts": 21,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-11",
+    "filename": "030000_제일기획/2026-12-11_제일기획_030000.html",
+    "company": "제일기획",
+    "ticker": "030000",
+    "score": 46,
+    "rating": "WATCH",
+    "rating_label": "관찰",
+    "breakdown": {
+      "strength": 11,
+      "weakness": 19,
+      "opportunity": 8,
+      "threat": 8
+    },
+    "reality_score": 31,
+    "hope_score": 13,
+    "reality_pts": 34,
+    "hope_pts": 12,
+    "residual_pts": 0,
+    "quadrant": "현실 강함 / 기대 약함  🟡"
   }
 ]
