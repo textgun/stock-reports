@@ -17578,5 +17578,26 @@
     "hope_pts": 21,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-11",
+    "filename": "306620_지아이에스/2026-12-11_지아이에스_306620.html",
+    "company": "지아이에스",
+    "ticker": "306620",
+    "score": 28,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 5/30)",
+    "breakdown": {
+      "strength": 4,
+      "weakness": 1,
+      "opportunity": 3,
+      "threat": 20
+    },
+    "reality_score": 9,
+    "hope_score": 20,
+    "reality_pts": 10,
+    "hope_pts": 18,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
