@@ -17851,5 +17851,26 @@
     "hope_pts": 21,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "002320_한진/2026-12-12_한진_002320.html",
+    "company": "한진",
+    "ticker": "002320",
+    "score": 71,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 6,
+      "weakness": 25,
+      "opportunity": 16,
+      "threat": 24
+    },
+    "reality_score": 32,
+    "hope_score": 40,
+    "reality_pts": 35,
+    "hope_pts": 36,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
