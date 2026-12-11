@@ -22009,5 +22009,26 @@
     "hope_pts": 25,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "079160_CJ CGV/2026-12-12_CJ CGV_079160.html",
+    "company": "CJ CGV",
+    "ticker": "079160",
+    "score": 55,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 24/30)",
+    "breakdown": {
+      "strength": 12,
+      "weakness": 12,
+      "opportunity": 16,
+      "threat": 15
+    },
+    "reality_score": 22,
+    "hope_score": 34,
+    "reality_pts": 24,
+    "hope_pts": 31,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
