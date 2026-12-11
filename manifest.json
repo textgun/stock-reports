@@ -17431,5 +17431,26 @@
     "hope_pts": 15,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "000100_유한양행/2026-12-12_유한양행_000100.html",
+    "company": "유한양행",
+    "ticker": "000100",
+    "score": 48,
+    "rating": "WATCH",
+    "rating_label": "관찰",
+    "breakdown": {
+      "strength": 12,
+      "weakness": 7,
+      "opportunity": 20,
+      "threat": 9
+    },
+    "reality_score": 28,
+    "hope_score": 22,
+    "reality_pts": 20,
+    "hope_pts": 28,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
