@@ -19657,5 +19657,26 @@
     "hope_pts": 21,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "014820_동원시스템즈/2026-12-12_동원시스템즈_014820.html",
+    "company": "동원시스템즈",
+    "ticker": "014820",
+    "score": 61,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 27/30)",
+    "breakdown": {
+      "strength": 13,
+      "weakness": 14,
+      "opportunity": 14,
+      "threat": 20
+    },
+    "reality_score": 29,
+    "hope_score": 32,
+    "reality_pts": 32,
+    "hope_pts": 29,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
