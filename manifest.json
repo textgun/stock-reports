@@ -17725,5 +17725,26 @@
     "hope_pts": 16,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "001120_LX인터내셔널/2026-12-12_LX인터내셔널_001120.html",
+    "company": "LX인터내셔널",
+    "ticker": "001120",
+    "score": 52,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 22/30)",
+    "breakdown": {
+      "strength": 12,
+      "weakness": 10,
+      "opportunity": 13,
+      "threat": 17
+    },
+    "reality_score": 25,
+    "hope_score": 28,
+    "reality_pts": 27,
+    "hope_pts": 25,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
