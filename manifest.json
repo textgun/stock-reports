@@ -18040,5 +18040,26 @@
     "hope_pts": 33,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "003230_삼양식품/2026-12-12_삼양식품_003230.html",
+    "company": "삼양식품",
+    "ticker": "003230",
+    "score": 66,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 21,
+      "opportunity": 15,
+      "threat": 5
+    },
+    "reality_score": 46,
+    "hope_score": 20,
+    "reality_pts": 46,
+    "hope_pts": 18,
+    "residual_pts": 2,
+    "quadrant": "현실 강함  🟢"
   }
 ]
