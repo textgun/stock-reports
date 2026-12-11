@@ -18733,5 +18733,26 @@
     "hope_pts": 14,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "006360_GS건설/2026-12-12_GS건설_006360.html",
+    "company": "GS건설",
+    "ticker": "006360",
+    "score": 45,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 16/30)",
+    "breakdown": {
+      "strength": 2,
+      "weakness": 14,
+      "opportunity": 18,
+      "threat": 11
+    },
+    "reality_score": 19,
+    "hope_score": 27,
+    "reality_pts": 21,
+    "hope_pts": 24,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
