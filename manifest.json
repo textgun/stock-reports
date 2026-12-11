@@ -17494,5 +17494,26 @@
     "hope_pts": 24,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "000210_DL/2026-12-12_DL_000210.html",
+    "company": "DL",
+    "ticker": "000210",
+    "score": 64,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 15,
+      "weakness": 16,
+      "opportunity": 11,
+      "threat": 22
+    },
+    "reality_score": 33,
+    "hope_score": 31,
+    "reality_pts": 37,
+    "hope_pts": 27,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
