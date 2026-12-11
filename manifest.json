@@ -19048,5 +19048,26 @@
     "hope_pts": 21,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "009290_광동제약/2026-12-12_광동제약_009290.html",
+    "company": "광동제약",
+    "ticker": "009290",
+    "score": 47,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 12/18)",
+    "breakdown": {
+      "strength": 6,
+      "weakness": 6,
+      "opportunity": 20,
+      "threat": 15
+    },
+    "reality_score": 17,
+    "hope_score": 27,
+    "reality_pts": 12,
+    "hope_pts": 35,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
