@@ -20035,5 +20035,26 @@
     "hope_pts": 20,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "024110_기업은행/2026-12-12_기업은행_024110.html",
+    "company": "기업은행",
+    "ticker": "024110",
+    "score": 60,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 20,
+      "weakness": 15,
+      "opportunity": 10,
+      "threat": 15
+    },
+    "reality_score": 36,
+    "hope_score": 23,
+    "reality_pts": 39,
+    "hope_pts": 21,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
