@@ -23878,5 +23878,26 @@
     "hope_pts": 17,
     "residual_pts": 0,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "186230_그린플러스/2026-12-12_그린플러스_186230.html",
+    "company": "그린플러스",
+    "ticker": "186230",
+    "score": 44,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 18/30)",
+    "breakdown": {
+      "strength": 2,
+      "weakness": 16,
+      "opportunity": 9,
+      "threat": 17
+    },
+    "reality_score": 21,
+    "hope_score": 23,
+    "reality_pts": 23,
+    "hope_pts": 21,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
