@@ -20770,5 +20770,26 @@
     "hope_pts": 27,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "042000_카페24/2026-12-12_카페24_042000.html",
+    "company": "카페24",
+    "ticker": "042000",
+    "score": 65,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 21/22)",
+    "breakdown": {
+      "strength": 10,
+      "weakness": 11,
+      "opportunity": 34,
+      "threat": 10
+    },
+    "reality_score": 30,
+    "hope_score": 34,
+    "reality_pts": 24,
+    "hope_pts": 41,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
