@@ -25264,5 +25264,26 @@
     "hope_pts": 21,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "298040_효성중공업/2026-12-12_효성중공업_298040.html",
+    "company": "효성중공업",
+    "ticker": "298040",
+    "score": 55,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 28/30)",
+    "breakdown": {
+      "strength": 20,
+      "weakness": 8,
+      "opportunity": 11,
+      "threat": 16
+    },
+    "reality_score": 29,
+    "hope_score": 26,
+    "reality_pts": 31,
+    "hope_pts": 24,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
