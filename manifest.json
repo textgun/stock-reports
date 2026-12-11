@@ -22534,5 +22534,26 @@
     "hope_pts": 13,
     "residual_pts": 0,
     "quadrant": "현실 강함 / 기대 약함  🟡"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "092190_서울바이오시스/2026-12-12_서울바이오시스_092190.html",
+    "company": "서울바이오시스",
+    "ticker": "092190",
+    "score": 46,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 24/30)",
+    "breakdown": {
+      "strength": 19,
+      "weakness": 5,
+      "opportunity": 5,
+      "threat": 17
+    },
+    "reality_score": 26,
+    "hope_score": 19,
+    "reality_pts": 29,
+    "hope_pts": 17,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 약함  🔴"
   }
 ]
