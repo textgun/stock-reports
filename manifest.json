@@ -25201,5 +25201,26 @@
     "hope_pts": 15,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "293490_카카오게임즈/2026-12-12_카카오게임즈_293490.html",
+    "company": "카카오게임즈",
+    "ticker": "293490",
+    "score": 43,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 12/30)",
+    "breakdown": {
+      "strength": 0,
+      "weakness": 12,
+      "opportunity": 16,
+      "threat": 15
+    },
+    "reality_score": 14,
+    "hope_score": 31,
+    "reality_pts": 15,
+    "hope_pts": 28,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
