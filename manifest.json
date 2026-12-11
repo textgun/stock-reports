@@ -26671,5 +26671,26 @@
     "hope_pts": 16,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "950140_잉글우드랩/2026-12-12_잉글우드랩_950140.html",
+    "company": "잉글우드랩",
+    "ticker": "950140",
+    "score": 51,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 23/30)",
+    "breakdown": {
+      "strength": 16,
+      "weakness": 7,
+      "opportunity": 6,
+      "threat": 22
+    },
+    "reality_score": 25,
+    "hope_score": 26,
+    "reality_pts": 28,
+    "hope_pts": 23,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
