@@ -20875,5 +20875,26 @@
     "hope_pts": 11,
     "residual_pts": 0,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "046970_우리로/2026-12-12_우리로_046970.html",
+    "company": "우리로",
+    "ticker": "046970",
+    "score": 54,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 16,
+      "weakness": 21,
+      "opportunity": 11,
+      "threat": 6
+    },
+    "reality_score": 34,
+    "hope_score": 19,
+    "reality_pts": 37,
+    "hope_pts": 17,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
