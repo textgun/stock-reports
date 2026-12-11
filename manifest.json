@@ -21694,5 +21694,26 @@
     "hope_pts": 24,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "068270_셀트리온/2026-12-12_셀트리온_068270.html",
+    "company": "셀트리온",
+    "ticker": "068270",
+    "score": 68,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 18,
+      "weakness": 4,
+      "opportunity": 24,
+      "threat": 22
+    },
+    "reality_score": 37,
+    "hope_score": 34,
+    "reality_pts": 22,
+    "hope_pts": 43,
+    "residual_pts": 3,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
