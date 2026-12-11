@@ -24928,5 +24928,26 @@
     "hope_pts": 18,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "272210_한화시스템/2026-12-12_한화시스템_272210.html",
+    "company": "한화시스템",
+    "ticker": "272210",
+    "score": 48,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 29/30)",
+    "breakdown": {
+      "strength": 10,
+      "weakness": 19,
+      "opportunity": 8,
+      "threat": 11
+    },
+    "reality_score": 26,
+    "hope_score": 21,
+    "reality_pts": 29,
+    "hope_pts": 19,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
