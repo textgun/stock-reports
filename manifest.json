@@ -24718,5 +24718,26 @@
     "hope_pts": 24,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-12",
+    "filename": "251970_펌텍코리아/2026-12-12_펌텍코리아_251970.html",
+    "company": "펌텍코리아",
+    "ticker": "251970",
+    "score": 79,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 22,
+      "opportunity": 13,
+      "threat": 19
+    },
+    "reality_score": 46,
+    "hope_score": 31,
+    "reality_pts": 51,
+    "hope_pts": 28,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
