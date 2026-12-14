@@ -17305,5 +17305,26 @@
     "hope_pts": 23,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-14",
+    "filename": "011210_현대위아/2026-12-14_현대위아_011210.html",
+    "company": "현대위아",
+    "ticker": "011210",
+    "score": 56,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 30/32)",
+    "breakdown": {
+      "strength": 9,
+      "weakness": 21,
+      "opportunity": 8,
+      "threat": 18
+    },
+    "reality_score": 29,
+    "hope_score": 27,
+    "reality_pts": 34,
+    "hope_pts": 22,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
