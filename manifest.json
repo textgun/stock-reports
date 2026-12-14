@@ -17326,5 +17326,26 @@
     "hope_pts": 22,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-14",
+    "filename": "042660_한화오션/2026-12-14_한화오션_042660.html",
+    "company": "한화오션",
+    "ticker": "042660",
+    "score": 48,
+    "rating": "WATCH",
+    "rating_label": "관찰",
+    "breakdown": {
+      "strength": 16,
+      "weakness": 8,
+      "opportunity": 7,
+      "threat": 17
+    },
+    "reality_score": 32,
+    "hope_score": 16,
+    "reality_pts": 24,
+    "hope_pts": 19,
+    "residual_pts": 5,
+    "quadrant": "현실 강함  🟢"
   }
 ]
