@@ -17389,5 +17389,26 @@
     "hope_pts": 22,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-14",
+    "filename": "066570_LG전자/2026-12-14_LG전자_066570.html",
+    "company": "LG전자",
+    "ticker": "066570",
+    "score": 52,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 21/30)",
+    "breakdown": {
+      "strength": 7,
+      "weakness": 14,
+      "opportunity": 9,
+      "threat": 22
+    },
+    "reality_score": 21,
+    "hope_score": 29,
+    "reality_pts": 21,
+    "hope_pts": 26,
+    "residual_pts": 5,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
