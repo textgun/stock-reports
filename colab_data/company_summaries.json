@@ -167,11 +167,11 @@
     "company": "슈프리마",
     "sector": "반도체",
     "updated": "2026-12-15",
-    "score": 68,
+    "score": 70,
     "breakdown": {
       "strength": 19,
       "weakness": 18,
-      "opportunity": 17,
+      "opportunity": 19,
       "threat": 14
     },
     "sector_max": {
@@ -194,13 +194,13 @@
       "base_month": "202611",
       "status": null,
       "trade_score": 7,
-      "correction_pts": 0
+      "correction_pts": 1
     },
     "reality_hope": {
       "reality_score": 37,
-      "hope_score": 32,
+      "hope_score": 34,
       "reality_pts": 37,
-      "hope_pts": 29,
+      "hope_pts": 31,
       "residual_pts": 2,
       "quadrant": "현실·기대 모두 강함  🟢🟢"
     },
@@ -335,11 +335,11 @@
     "company": "이오테크닉스",
     "sector": "반도체",
     "updated": "2026-12-15",
-    "score": 50,
+    "score": 53,
     "breakdown": {
       "strength": 25,
       "weakness": 9,
-      "opportunity": 9,
+      "opportunity": 12,
       "threat": 7
     },
     "sector_max": {
@@ -366,11 +366,11 @@
     },
     "reality_hope": {
       "reality_score": 34,
-      "hope_score": 14,
+      "hope_score": 18,
       "reality_pts": 37,
-      "hope_pts": 13,
+      "hope_pts": 16,
       "residual_pts": 0,
-      "quadrant": "현실 강함 / 기대 약함  🟡"
+      "quadrant": "현실 강함  🟢"
     },
     "extra": {
       "employees": null,
@@ -1412,11 +1412,11 @@
     "company": "삼성바이오로직스",
     "sector": "바이오",
     "updated": "2026-12-15",
-    "score": 66,
+    "score": 64,
     "breakdown": {
       "strength": 18,
       "weakness": 7,
-      "opportunity": 23,
+      "opportunity": 21,
       "threat": 18
     },
     "sector_max": {
@@ -1443,11 +1443,11 @@
     },
     "reality_hope": {
       "reality_score": 42,
-      "hope_score": 30,
+      "hope_score": 28,
       "reality_pts": 25,
-      "hope_pts": 38,
+      "hope_pts": 36,
       "residual_pts": 3,
-      "quadrant": "현실·기대 모두 강함  🟢🟢"
+      "quadrant": "현실 강함  🟢"
     },
     "extra": {
       "employees": null,
@@ -1897,11 +1897,11 @@
     "company": "LG",
     "sector": "지주사",
     "updated": "2026-12-15",
-    "score": 63,
+    "score": 64,
     "breakdown": {
       "strength": 13,
       "weakness": 22,
-      "opportunity": 8,
+      "opportunity": 9,
       "threat": 20
     },
     "sector_max": {
@@ -1928,9 +1928,9 @@
     },
     "reality_hope": {
       "reality_score": 35,
-      "hope_score": 27,
+      "hope_score": 28,
       "reality_pts": 39,
-      "hope_pts": 24,
+      "hope_pts": 25,
       "residual_pts": 0,
       "quadrant": "현실 강함  🟢"
     },
@@ -11651,12 +11651,12 @@
     "company": "삼성물산",
     "sector": "내수/유통",
     "updated": "2026-12-15",
-    "score": 65,
+    "score": 63,
     "breakdown": {
       "strength": 19,
       "weakness": 26,
-      "opportunity": 5,
-      "threat": 15
+      "opportunity": 4,
+      "threat": 14
     },
     "sector_max": {
       "strength": 32,
@@ -11682,9 +11682,9 @@
     },
     "reality_hope": {
       "reality_score": 38,
-      "hope_score": 24,
+      "hope_score": 21,
       "reality_pts": 48,
-      "hope_pts": 17,
+      "hope_pts": 15,
       "residual_pts": 0,
       "quadrant": "현실 강함  🟢"
     },
