@@ -17452,5 +17452,26 @@
     "hope_pts": 9,
     "residual_pts": 0,
     "quadrant": "현실 강함 / 기대 약함  🟡"
+  },
+  {
+    "date": "2026-12-15",
+    "filename": "039490_키움증권/2026-12-15_키움증권_039490.html",
+    "company": "키움증권",
+    "ticker": "039490",
+    "score": 63,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 23,
+      "weakness": 10,
+      "opportunity": 8,
+      "threat": 22
+    },
+    "reality_score": 34,
+    "hope_score": 28,
+    "reality_pts": 37,
+    "hope_pts": 26,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
