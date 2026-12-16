@@ -335,11 +335,11 @@
     "company": "이오테크닉스",
     "sector": "반도체",
     "updated": "2026-12-16",
-    "score": 51,
+    "score": 48,
     "breakdown": {
       "strength": 25,
       "weakness": 9,
-      "opportunity": 12,
+      "opportunity": 9,
       "threat": 5
     },
     "sector_max": {
@@ -366,11 +366,11 @@
     },
     "reality_hope": {
       "reality_score": 32,
-      "hope_score": 18,
+      "hope_score": 14,
       "reality_pts": 35,
-      "hope_pts": 16,
+      "hope_pts": 13,
       "residual_pts": 0,
-      "quadrant": "현실 강함  🟢"
+      "quadrant": "현실 강함 / 기대 약함  🟡"
     },
     "extra": {
       "employees": null,
@@ -1329,11 +1329,11 @@
     "company": "셀트리온",
     "sector": "바이오",
     "updated": "2026-12-16",
-    "score": 66,
+    "score": 64,
     "breakdown": {
       "strength": 18,
       "weakness": 4,
-      "opportunity": 26,
+      "opportunity": 24,
       "threat": 18
     },
     "sector_max": {
@@ -1360,9 +1360,9 @@
     },
     "reality_hope": {
       "reality_score": 37,
-      "hope_score": 32,
+      "hope_score": 30,
       "reality_pts": 22,
-      "hope_pts": 41,
+      "hope_pts": 39,
       "residual_pts": 3,
       "quadrant": "현실·기대 모두 강함  🟢🟢"
     },
@@ -1412,11 +1412,11 @@
     "company": "삼성바이오로직스",
     "sector": "바이오",
     "updated": "2026-12-16",
-    "score": 64,
+    "score": 61,
     "breakdown": {
       "strength": 18,
       "weakness": 7,
-      "opportunity": 21,
+      "opportunity": 18,
       "threat": 18
     },
     "sector_max": {
@@ -1443,9 +1443,9 @@
     },
     "reality_hope": {
       "reality_score": 42,
-      "hope_score": 28,
+      "hope_score": 26,
       "reality_pts": 25,
-      "hope_pts": 36,
+      "hope_pts": 33,
       "residual_pts": 3,
       "quadrant": "현실 강함  🟢"
     },
@@ -2819,11 +2819,11 @@
     "company": "포스코인터내셔널",
     "sector": "기타",
     "updated": "2026-12-16",
-    "score": 60,
+    "score": 59,
     "breakdown": {
       "strength": 11,
       "weakness": 15,
-      "opportunity": 12,
+      "opportunity": 11,
       "threat": 22
     },
     "sector_max": {
@@ -2850,9 +2850,9 @@
     },
     "reality_hope": {
       "reality_score": 28,
-      "hope_score": 32,
+      "hope_score": 31,
       "reality_pts": 31,
-      "hope_pts": 29,
+      "hope_pts": 28,
       "residual_pts": 0,
       "quadrant": "현실·기대 중립  🔵"
     },
@@ -4024,11 +4024,11 @@
     "company": "펄어비스",
     "sector": "기타",
     "updated": "2026-12-16",
-    "score": 57,
+    "score": 59,
     "breakdown": {
       "strength": 25,
       "weakness": 15,
-      "opportunity": 5,
+      "opportunity": 7,
       "threat": 12
     },
     "sector_max": {
@@ -4055,9 +4055,9 @@
     },
     "reality_hope": {
       "reality_score": 37,
-      "hope_score": 18,
+      "hope_score": 20,
       "reality_pts": 41,
-      "hope_pts": 16,
+      "hope_pts": 18,
       "residual_pts": 0,
       "quadrant": "현실 강함  🟢"
     },
