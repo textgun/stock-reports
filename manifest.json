@@ -17578,5 +17578,26 @@
     "hope_pts": 41,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-17",
+    "filename": "095340_ISC/2026-12-17_ISC_095340.html",
+    "company": "ISC",
+    "ticker": "095340",
+    "score": 58,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 24,
+      "weakness": 17,
+      "opportunity": 9,
+      "threat": 8
+    },
+    "reality_score": 41,
+    "hope_score": 18,
+    "reality_pts": 41,
+    "hope_pts": 16,
+    "residual_pts": 1,
+    "quadrant": "현실 강함  🟢"
   }
 ]
