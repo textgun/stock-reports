@@ -17326,5 +17326,26 @@
     "hope_pts": 27,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-17",
+    "filename": "005420_코스모화학/2026-12-17_코스모화학_005420.html",
+    "company": "코스모화학",
+    "ticker": "005420",
+    "score": 52,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 28/30)",
+    "breakdown": {
+      "strength": 4,
+      "weakness": 24,
+      "opportunity": 14,
+      "threat": 10
+    },
+    "reality_score": 30,
+    "hope_score": 20,
+    "reality_pts": 34,
+    "hope_pts": 18,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
