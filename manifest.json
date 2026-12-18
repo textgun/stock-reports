@@ -17410,5 +17410,26 @@
     "hope_pts": 22,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "000210_DL/2026-12-19_DL_000210.html",
+    "company": "DL",
+    "ticker": "000210",
+    "score": 67,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 15,
+      "weakness": 16,
+      "opportunity": 11,
+      "threat": 25
+    },
+    "reality_score": 33,
+    "hope_score": 34,
+    "reality_pts": 37,
+    "hope_pts": 30,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
