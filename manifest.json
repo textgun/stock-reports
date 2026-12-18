@@ -21568,5 +21568,26 @@
     "hope_pts": 22,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "064960_SNT모티브/2026-12-19_SNT모티브_064960.html",
+    "company": "SNT모티브",
+    "ticker": "064960",
+    "score": 51,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 24/32)",
+    "breakdown": {
+      "strength": 13,
+      "weakness": 11,
+      "opportunity": 10,
+      "threat": 17
+    },
+    "reality_score": 24,
+    "hope_score": 28,
+    "reality_pts": 28,
+    "hope_pts": 23,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
