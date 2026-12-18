@@ -19930,5 +19930,26 @@
     "hope_pts": 21,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "023530_롯데쇼핑/2026-12-19_롯데쇼핑_023530.html",
+    "company": "롯데쇼핑",
+    "ticker": "023530",
+    "score": 41,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 21/30)",
+    "breakdown": {
+      "strength": 7,
+      "weakness": 14,
+      "opportunity": 5,
+      "threat": 15
+    },
+    "reality_score": 24,
+    "hope_score": 17,
+    "reality_pts": 26,
+    "hope_pts": 15,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 약함  🔴"
   }
 ]
