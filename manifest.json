@@ -18229,5 +18229,26 @@
     "hope_pts": 25,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "004710_한솔테크닉스/2026-12-19_한솔테크닉스_004710.html",
+    "company": "한솔테크닉스",
+    "ticker": "004710",
+    "score": 48,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 25/30)",
+    "breakdown": {
+      "strength": 3,
+      "weakness": 22,
+      "opportunity": 6,
+      "threat": 17
+    },
+    "reality_score": 27,
+    "hope_score": 20,
+    "reality_pts": 30,
+    "hope_pts": 18,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
