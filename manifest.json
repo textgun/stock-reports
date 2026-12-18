@@ -17746,5 +17746,26 @@
     "hope_pts": 25,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "001740_SK네트웍스/2026-12-19_SK네트웍스_001740.html",
+    "company": "SK네트웍스",
+    "ticker": "001740",
+    "score": 33,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 7/26)",
+    "breakdown": {
+      "strength": 1,
+      "weakness": 6,
+      "opportunity": 6,
+      "threat": 20
+    },
+    "reality_score": 10,
+    "hope_score": 24,
+    "reality_pts": 11,
+    "hope_pts": 22,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
