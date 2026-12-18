@@ -20476,5 +20476,26 @@
     "hope_pts": 27,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "035760_CJ ENM/2026-12-19_CJ ENM_035760.html",
+    "company": "CJ ENM",
+    "ticker": "035760",
+    "score": 44,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 12/30)",
+    "breakdown": {
+      "strength": 3,
+      "weakness": 9,
+      "opportunity": 16,
+      "threat": 16
+    },
+    "reality_score": 15,
+    "hope_score": 31,
+    "reality_pts": 16,
+    "hope_pts": 28,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
