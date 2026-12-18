@@ -18880,5 +18880,26 @@
     "hope_pts": 16,
     "residual_pts": 0,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "008930_한미사이언스/2026-12-19_한미사이언스_008930.html",
+    "company": "한미사이언스",
+    "ticker": "008930",
+    "score": 70,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 12,
+      "weakness": 10,
+      "opportunity": 33,
+      "threat": 15
+    },
+    "reality_score": 31,
+    "hope_score": 38,
+    "reality_pts": 22,
+    "hope_pts": 48,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
