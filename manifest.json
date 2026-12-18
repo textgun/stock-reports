@@ -18775,5 +18775,26 @@
     "hope_pts": 22,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "007530_와이엠/2026-12-19_와이엠_007530.html",
+    "company": "와이엠",
+    "ticker": "007530",
+    "score": 39,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 14/32)",
+    "breakdown": {
+      "strength": 0,
+      "weakness": 14,
+      "opportunity": 6,
+      "threat": 19
+    },
+    "reality_score": 15,
+    "hope_score": 26,
+    "reality_pts": 18,
+    "hope_pts": 21,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
