@@ -21232,5 +21232,26 @@
     "hope_pts": 44,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "054450_텔레칩스/2026-12-19_텔레칩스_054450.html",
+    "company": "텔레칩스",
+    "ticker": "054450",
+    "score": 44,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 18/30)",
+    "breakdown": {
+      "strength": 4,
+      "weakness": 14,
+      "opportunity": 6,
+      "threat": 20
+    },
+    "reality_score": 21,
+    "hope_score": 23,
+    "reality_pts": 23,
+    "hope_pts": 21,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
