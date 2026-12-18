@@ -18607,5 +18607,26 @@
     "hope_pts": 20,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "006280_녹십자/2026-12-19_녹십자_006280.html",
+    "company": "녹십자",
+    "ticker": "006280",
+    "score": 50,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 14/18)",
+    "breakdown": {
+      "strength": 11,
+      "weakness": 3,
+      "opportunity": 17,
+      "threat": 19
+    },
+    "reality_score": 25,
+    "hope_score": 25,
+    "reality_pts": 18,
+    "hope_pts": 32,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
