@@ -18670,5 +18670,26 @@
     "hope_pts": 28,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "006400_삼성SDI/2026-12-19_삼성SDI_006400.html",
+    "company": "삼성SDI",
+    "ticker": "006400",
+    "score": 52,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 18/20)",
+    "breakdown": {
+      "strength": 11,
+      "weakness": 7,
+      "opportunity": 21,
+      "threat": 13
+    },
+    "reality_score": 26,
+    "hope_score": 24,
+    "reality_pts": 18,
+    "hope_pts": 28,
+    "residual_pts": 6,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
