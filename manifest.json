@@ -17725,5 +17725,26 @@
     "hope_pts": 15,
     "residual_pts": 0,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "001500_현대차증권/2026-12-19_현대차증권_001500.html",
+    "company": "현대차증권",
+    "ticker": "001500",
+    "score": 61,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 14,
+      "weakness": 18,
+      "opportunity": 11,
+      "threat": 18
+    },
+    "reality_score": 33,
+    "hope_score": 27,
+    "reality_pts": 36,
+    "hope_pts": 25,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
