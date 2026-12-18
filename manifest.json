@@ -17788,5 +17788,26 @@
     "hope_pts": 32,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "002350_넥센타이어/2026-12-19_넥센타이어_002350.html",
+    "company": "넥센타이어",
+    "ticker": "002350",
+    "score": 52,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 27/32)",
+    "breakdown": {
+      "strength": 0,
+      "weakness": 27,
+      "opportunity": 10,
+      "threat": 15
+    },
+    "reality_score": 26,
+    "hope_score": 26,
+    "reality_pts": 31,
+    "hope_pts": 21,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
