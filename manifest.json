@@ -19195,5 +19195,26 @@
     "hope_pts": 24,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "011070_LG이노텍/2026-12-19_LG이노텍_011070.html",
+    "company": "LG이노텍",
+    "ticker": "011070",
+    "score": 49,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 23/30)",
+    "breakdown": {
+      "strength": 8,
+      "weakness": 15,
+      "opportunity": 6,
+      "threat": 20
+    },
+    "reality_score": 25,
+    "hope_score": 23,
+    "reality_pts": 28,
+    "hope_pts": 21,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
