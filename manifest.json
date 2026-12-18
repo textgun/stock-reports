@@ -17620,5 +17620,26 @@
     "hope_pts": 19,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "000990_DB하이텍/2026-12-19_DB하이텍_000990.html",
+    "company": "DB하이텍",
+    "ticker": "000990",
+    "score": 64,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 24,
+      "weakness": 19,
+      "opportunity": 13,
+      "threat": 8
+    },
+    "reality_score": 44,
+    "hope_score": 18,
+    "reality_pts": 48,
+    "hope_pts": 16,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
