@@ -17977,5 +17977,26 @@
     "hope_pts": 16,
     "residual_pts": 2,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "003490_대한항공/2026-12-19_대한항공_003490.html",
+    "company": "대한항공",
+    "ticker": "003490",
+    "score": 50,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 17/30)",
+    "breakdown": {
+      "strength": 10,
+      "weakness": 7,
+      "opportunity": 13,
+      "threat": 20
+    },
+    "reality_score": 20,
+    "hope_score": 31,
+    "reality_pts": 22,
+    "hope_pts": 28,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
