@@ -17452,5 +17452,26 @@
     "hope_pts": 18,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "000250_삼천당제약/2026-12-19_삼천당제약_000250.html",
+    "company": "삼천당제약",
+    "ticker": "000250",
+    "score": 38,
+    "rating": "WATCH",
+    "rating_label": "관찰",
+    "breakdown": {
+      "strength": 9,
+      "weakness": 12,
+      "opportunity": 9,
+      "threat": 8
+    },
+    "reality_score": 29,
+    "hope_score": 13,
+    "reality_pts": 21,
+    "hope_pts": 17,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 약함  🔴"
   }
 ]
