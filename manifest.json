@@ -18292,5 +18292,26 @@
     "hope_pts": 18,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "005090_SGC에너지/2026-12-19_SGC에너지_005090.html",
+    "company": "SGC에너지",
+    "ticker": "005090",
+    "score": 44,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 16/30)",
+    "breakdown": {
+      "strength": 6,
+      "weakness": 10,
+      "opportunity": 10,
+      "threat": 18
+    },
+    "reality_score": 18,
+    "hope_score": 27,
+    "reality_pts": 20,
+    "hope_pts": 24,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
