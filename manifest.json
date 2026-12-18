@@ -20749,5 +20749,26 @@
     "hope_pts": 25,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "039570_HDC랩스/2026-12-19_HDC랩스_039570.html",
+    "company": "HDC랩스",
+    "ticker": "039570",
+    "score": 56,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 27/30)",
+    "breakdown": {
+      "strength": 8,
+      "weakness": 19,
+      "opportunity": 12,
+      "threat": 17
+    },
+    "reality_score": 29,
+    "hope_score": 27,
+    "reality_pts": 32,
+    "hope_pts": 24,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
