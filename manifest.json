@@ -18250,5 +18250,26 @@
     "hope_pts": 18,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "004800_효성/2026-12-19_효성_004800.html",
+    "company": "효성",
+    "ticker": "004800",
+    "score": 60,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 28,
+      "weakness": 7,
+      "opportunity": 7,
+      "threat": 18
+    },
+    "reality_score": 36,
+    "hope_score": 22,
+    "reality_pts": 40,
+    "hope_pts": 20,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
