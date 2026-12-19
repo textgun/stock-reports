@@ -24382,5 +24382,26 @@
     "hope_pts": 22,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "222800_심텍/2026-12-19_심텍_222800.html",
+    "company": "심텍",
+    "ticker": "222800",
+    "score": 62,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 15,
+      "weakness": 25,
+      "opportunity": 17,
+      "threat": 5
+    },
+    "reality_score": 40,
+    "hope_score": 20,
+    "reality_pts": 44,
+    "hope_pts": 18,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
