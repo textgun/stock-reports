@@ -22891,5 +22891,26 @@
     "hope_pts": 30,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "100840_SNT에너지/2026-12-19_SNT에너지_100840.html",
+    "company": "SNT에너지",
+    "ticker": "100840",
+    "score": 53,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 23/30)",
+    "breakdown": {
+      "strength": 18,
+      "weakness": 5,
+      "opportunity": 9,
+      "threat": 21
+    },
+    "reality_score": 26,
+    "hope_score": 27,
+    "reality_pts": 29,
+    "hope_pts": 24,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
