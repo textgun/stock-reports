@@ -24823,5 +24823,26 @@
     "hope_pts": 29,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "257720_실리콘투/2026-12-19_실리콘투_257720.html",
+    "company": "실리콘투",
+    "ticker": "257720",
+    "score": 49,
+    "rating": "WATCH",
+    "rating_label": "관찰",
+    "breakdown": {
+      "strength": 21,
+      "weakness": 9,
+      "opportunity": 8,
+      "threat": 11
+    },
+    "reality_score": 39,
+    "hope_score": 13,
+    "reality_pts": 35,
+    "hope_pts": 14,
+    "residual_pts": 0,
+    "quadrant": "현실 강함 / 기대 약함  🟡"
   }
 ]
