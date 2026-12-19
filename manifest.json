@@ -26020,5 +26020,26 @@
     "hope_pts": 23,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "376300_디어유/2026-12-19_디어유_376300.html",
+    "company": "디어유",
+    "ticker": "376300",
+    "score": 58,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 29/30)",
+    "breakdown": {
+      "strength": 17,
+      "weakness": 12,
+      "opportunity": 13,
+      "threat": 16
+    },
+    "reality_score": 30,
+    "hope_score": 28,
+    "reality_pts": 33,
+    "hope_pts": 25,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
