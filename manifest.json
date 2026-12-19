@@ -23668,5 +23668,26 @@
     "hope_pts": 10,
     "residual_pts": 0,
     "quadrant": "현실 강함 / 기대 약함  🟡"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "141080_리가켐바이오/2026-12-19_리가켐바이오_141080.html",
+    "company": "리가켐바이오",
+    "ticker": "141080",
+    "score": 38,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 3/18)",
+    "breakdown": {
+      "strength": 1,
+      "weakness": 2,
+      "opportunity": 9,
+      "threat": 26
+    },
+    "reality_score": 4,
+    "hope_score": 27,
+    "reality_pts": 3,
+    "hope_pts": 35,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
