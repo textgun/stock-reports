@@ -23500,5 +23500,26 @@
     "hope_pts": 19,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-19",
+    "filename": "131970_두산테스나/2026-12-19_두산테스나_131970.html",
+    "company": "두산테스나",
+    "ticker": "131970",
+    "score": 50,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 26/30)",
+    "breakdown": {
+      "strength": 10,
+      "weakness": 16,
+      "opportunity": 16,
+      "threat": 8
+    },
+    "reality_score": 27,
+    "hope_score": 22,
+    "reality_pts": 30,
+    "hope_pts": 20,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
