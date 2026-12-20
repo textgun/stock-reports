@@ -49,6 +49,10 @@ header.page .spacer { flex:1; }
 .kpi .val.up { color:var(--up-text); } .kpi .val.down { color:var(--down-text); }
 
 .card { background:var(--surface-1); border:1px solid var(--border); border-radius:12px; padding:16px 18px; }
+#ksBody .ksup { color:var(--up-text,#dc2626); }
+#ksBody .ksdn { color:var(--down-text,#2563eb); }
+#ksBody .card, #ksPick { overflow-x:auto; }
+#ksBody .sec-note { color:var(--ink-2); font-size:13px; line-height:1.6; }
 .view { display:none; } .view.on { display:block; }
 
 /* 히트맵 */
@@ -500,6 +504,7 @@ header.page h1 .sep{color:var(--ink-3);font-weight:400}
     <div class="card"><div id="epsHost"></div></div>
   </div>
 
+  <div class="view" id="view-ksig"><div id="ksBody" aria-live="polite"></div></div>
   <div class="view" id="view-bottom">
     <h2 class="sec">F&G시그널 <span style="font-weight:400;font-size:12px;color:var(--ink-3)">바닥권 공포·탐욕 지수(F&G) 스펙트럼으로 4구간 분류 — 행 클릭 → 종목 차트에서 F&G·주가 확인</span></h2>
     <div class="card">
@@ -870,7 +875,7 @@ const STOCK_PAGE = _q.has('code') && _q.get('layout') === 'page';   // 종목 �
 if (STOCK_PAGE) document.body.classList.add('stockpage');
 let MARKET = _q.get('market') === 'KOSDAQ' ? 'KOSDAQ' : 'KOSPI';
 let VIEW = ['perf','spectrum'].includes(_q.get('view')) ? 'heatmap'
-  : ['dashboard','heatmap','sector','rs','bottom','eps','valuation','screener'].includes(_q.get('view')) ? _q.get('view') : 'dashboard';
+  : ['dashboard','heatmap','sector','rs','bottom','ksig','eps','valuation','screener'].includes(_q.get('view')) ? _q.get('view') : 'dashboard';
 let HM_TF = 'chg';
 
 const TF = [
@@ -879,7 +884,7 @@ const TF = [
 ];
 const VIEWS = [
   {k:'dashboard', l:'대시보드'},
-  {k:'heatmap', l:'히트맵'}, {k:'sector', l:'업종지수'}, {k:'rs', l:'최근강세 상위'}, {k:'bottom', l:'F&G시그널'},
+  {k:'heatmap', l:'히트맵'}, {k:'sector', l:'업종지수'}, {k:'rs', l:'최근강세 상위'}, {k:'bottom', l:'F&G시그널'}, {k:'ksig', l:'기술분석'},
   {k:'eps', l:'EPS변동'}, {k:'valuation', l:'밸류에이션'}, {k:'screener', l:'스크리너'},
 ];
 
@@ -932,7 +937,7 @@ function hideTip(){ tip.style.display = 'none'; }
 /* ── 탭 ── */
 function renderTabs(){
   const mt = document.getElementById('marketTabs');
-  mt.style.display = (VIEW === 'dashboard' || VIEW === 'sector') ? 'none' : '';   // 대시보드는 내부 필터 칩, 업종지수는 시장 무관
+  mt.style.display = (VIEW === 'dashboard' || VIEW === 'sector' || VIEW === 'ksig') ? 'none' : '';   // 대시보드는 내부 필터 칩, 업종지수는 시장 무관
   mt.innerHTML = '';
   if (VIEW === 'heatmap'){                      // 업종 흐름 — 히트맵 탭 맨 앞 (hugusk 12-07 443f707)
     const b = document.createElement('button');
@@ -4148,6 +4153,102 @@ function drawSectorChart(r){
   renderSectorMembers(r);
 }
 
+/* 기술분석 · hugusk 2026-12-19
+   널리 알려진 규칙 9개(골든크로스·MACD·미너비니·터틀·거래량 돌파·볼린저 스퀴즈·코너스 RSI(2)·ConnorsRSI·20일 이격도)를
+   시총 상위 ~1,100종목 종가로 계산. 고가·저가 자료가 없어 돌파·이탈은 종가 기준 */
+let KS = null, KS_MODE = 'today', KS_SIDE = 'B', KS_RULE = 'all', KS_Q = '', KS_PICK = null, KS_MKT = 'ALL';
+const KS_CC = {trend:'#2563eb', break:'#d97706', rev:'#059669'};
+async function loadKs(){ try { const r = await fetch('ksignal.json', {cache:'no-cache'}); KS = r.ok ? await r.json() : false; } catch(e){ KS = false; } }
+function ksTag(ri){
+  const r = KS.rules[ri], c = KS_CC[r[2]];
+  return '<span style="display:inline-block;margin:1px 4px 1px 0;padding:1px 7px;border-radius:9px;font-size:11.5px;border:1px solid '+c+';color:'+c+'">'+esc(r[1])+'</span>';
+}
+function ksFit(code, ri){
+  const f = (KS.fit[code] || []).find(x => x[0] === ri);
+  return f ? f[1]+'번 중 '+f[2]+'번 수익 · 평균 <span class="'+(f[3] >= 0 ? 'ksup' : 'ksdn')+'">'+fmtPct1(f[3])+'</span>' : '<span style="color:var(--ink-3)">과거 거래 없음</span>';
+}
+function ksSide(code){
+  const st = KS.state[code] || '', b = (st.match(/B/g) || []).length, s = (st.match(/S/g) || []).length;
+  const lab = b > s ? ['매수우위', '#dc2626'] : s > b ? ['매도우위', '#2563eb'] : ['중립', 'var(--ink-3)'];
+  return {b, s, html:'<b style="color:'+lab[1]+'">'+lab[0]+'</b> <span style="color:var(--ink-3);font-size:11.5px">매수 '+b+' · 매도 '+s+'</span>'};
+}
+function renderKsig(){
+  const host = document.getElementById('ksBody');
+  if (KS === null){ host.innerHTML = '<div class="card">불러오는 중…</div>'; loadKs().then(() => VIEW === 'ksig' && renderKsig()); return; }
+  if (!KS){ host.innerHTML = '<div class="card">기술분석 자료를 불러오지 못했습니다. <button id="ksRetry">다시 시도</button></div>'; document.getElementById('ksRetry').onclick=()=>{ KS=null; renderKsig(); }; return; }
+  const day = d => d.slice(4,6)+'/'+d.slice(6), mode = (k, l) => '<span class="chip'+(KS_MODE === k ? ' on' : '')+'" data-ksm="'+k+'">'+l+'</span>';
+  const tag = KS.prov ? '<span class="fgtag prov">장중 잠정</span>' : '<span class="fgtag conf">종가 확정</span>';
+  let h = '<div class="chips" style="margin-bottom:10px">'+mode('today','오늘 신호')+mode('stat','2년 성적')+mode('find','종목 찾기')+'</div>';
+  const nd = KS.needle;
+  if (nd && nd.tb != null && nd.rv != null){
+    const g = nd.tb - nd.rv, who = Math.abs(g) < 0.3 ? '비슷했어요' : g > 0 ? '<b style="color:#2563eb">오르는 종목 따라가기(추세·돌파)</b>가 더 잘 맞았어요' : '<b style="color:#059669">빠진 종목 반등 노리기(눌림 반등)</b>가 더 잘 맞았어요';
+    h += '<div class="card" style="margin-bottom:12px;font-size:13px">최근 '+nd.days+'거래일에 끝난 거래 평균 — 추세·돌파 <b class="'+(nd.tb >= 0 ? 'ksup' : 'ksdn')+'">'+fmtPct(nd.tb)+'</b> ('+fmtInt(nd.ntb)+'번) vs 눌림 반등 <b class="'+(nd.rv >= 0 ? 'ksup' : 'ksdn')+'">'+fmtPct(nd.rv)+'</b> ('+fmtInt(nd.nrv)+'번) · '+who+'</div>';
+  }
+  if (KS_MODE === 'today'){
+    const ev = KS.today.filter(x => ((KS.meta[x[0]] || [])[1] === KS_MKT || KS_MKT === 'ALL') && x[2] === KS_SIDE && (KS_RULE === 'all' || String(x[1]) === KS_RULE));
+    const by = {};
+    ev.forEach(x => (by[x[0]] = by[x[0]] || []).push(x));
+    const rows = Object.entries(by).sort((a, b) => b[1].length - a[1].length || ((KS.meta[b[0]] || [])[3] || 0) - ((KS.meta[a[0]] || [])[3] || 0));
+    const nB = KS.today.filter(x => ((KS.meta[x[0]] || [])[1] === KS_MKT || KS_MKT === 'ALL') && x[2] === 'B').length, nS = KS.today.filter(x => ((KS.meta[x[0]] || [])[1] === KS_MKT || KS_MKT === 'ALL') && x[2] === 'S').length;
+    h += '<div class="card"><div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px">'
+      + '<b>'+day(KS.asof)+'</b>' + '<span class="chips" style="margin:0">'+[['ALL','전체'],['KOSPI','코스피'],['KOSDAQ','코스닥']].map(([k, l]) => '<span class="chip'+(KS_MKT === k ? ' on' : '')+'" data-ksk="'+k+'">'+l+'</span>').join('')+'</span>'
+      + '<span class="chips" style="margin:0"><span class="chip'+(KS_SIDE === 'B' ? ' on' : '')+'" data-kss="B">매수 신호 '+nB+'</span><span class="chip'+(KS_SIDE === 'S' ? ' on' : '')+'" data-kss="S">매도 신호 '+nS+'</span></span>'
+      + '<select id="ksRule" style="margin-left:auto"><option value="all">규칙 전체</option>'+KS.rules.map((r, i) => '<option value="'+i+'"'+(KS_RULE === String(i) ? ' selected' : '')+'>'+esc(r[1])+'</option>').join('')+'</select></div>';
+    if (!rows.length) h += '<div style="color:var(--ink-3);padding:10px 0">해당 신호가 없습니다.</div>';
+    else h += '<div style="overflow-x:auto"><table class="data" style="font-size:12.5px"><thead><tr><th class="l">종목</th><th class="l">규칙</th><th>기준가</th><th>등락</th><th class="l">'
+      + (KS_SIDE === 'B' ? '이 종목에서 그 규칙의 과거 2년' : '이번 거래 수익') + '</th><th class="l">9개 규칙 종합</th></tr></thead><tbody>'
+      + rows.map(([code, xs]) => { const m = KS.meta[code] || [];
+          return '<tr style="cursor:pointer" onclick="openStock(\''+code+'\')"><td class="l"><b>'+esc(m[0])+'</b> <span style="color:var(--ink-3);font-size:11px">'+code+'</span></td>'
+            + '<td class="l">'+xs.map(x => ksTag(x[1])).join('')+'</td><td>'+fmtInt(m[2])+'</td><td class="'+((m[3] || 0) >= 0 ? 'ksup' : 'ksdn')+'">'+fmtPct(m[3])+'</td>'
+            + '<td class="l">'+(KS_SIDE === 'B' ? xs.map(x => ksFit(code, x[1])).join('<br>') : xs.map(x => '<span class="'+(x[3] >= 0 ? 'ksup' : 'ksdn')+'">'+fmtPct1(x[3])+'</span> <span style="color:var(--ink-3);font-size:11px">('+day(x[4])+' 매수)</span>').join('<br>'))+'</td>'
+            + '<td class="l">'+ksSide(code).html+'</td></tr>'; }).join('') + '</tbody></table></div>';
+    h += '<p class="sec-note" style="margin:10px 0 0">'+(KS.prov ? '장중 잠정 = 지금 시세로 조건을 충족한 신호(거래량은 지금까지 누적) — 장 마감 뒤 종가로 다시 계산하면 사라질 수 있어요. ' : '')
+      + '9개 규칙 종합 = 지금 보유 중인 규칙 수(매수) vs 추세·돌파 규칙 중 보유하지 않은 수(매도). 눌림 반등 규칙은 보유하지 않으면 중립.</p></div>';
+  } else if (KS_MODE === 'stat'){
+    const yrs = [...new Set(KS.stats.flatMap(s => Object.keys(s.yr)))].sort();
+    h += '<div class="card"><div style="margin-bottom:8px"><b>최근 2년 성적</b> <span style="color:var(--ink-3);font-size:12px">'+KS.bt_from.slice(0,4)+'.'+KS.bt_from.slice(4,6)+'~'+KS.bt_to.slice(0,4)+'.'+KS.bt_to.slice(4,6)+' · '+fmtInt(KS.n_stocks)+'종목 · 신호 뜬 날 종가에 사고 매도 신호 뜬 날 종가에 판 것으로 계산</span></div>'
+      + '<div style="overflow-x:auto"><table class="data" style="font-size:12.5px"><thead><tr><th class="l">규칙</th><th class="l">분류</th><th>끝난 거래</th><th>승률</th><th>평균</th><th>중앙</th><th>평균 보유</th><th>코스피 대비</th>'
+      + yrs.map(y => '<th>'+y+'</th>').join('')+'<th>보유 중</th></tr></thead><tbody>'
+      + KS.stats.map((s, i) => '<tr><td class="l" title="'+esc(s.desc)+'">'+ksTag(i)+'</td><td class="l" style="color:'+KS_CC[s.cat]+'">'+esc(KS.cat_ko[s.cat])+'</td><td>'+fmtInt(s.trades)+'</td>'
+        + '<td>'+(s.win == null ? '—' : (s.win * 100).toFixed(0)+'%')+'</td><td class="'+((s.avg || 0) >= 0 ? 'ksup' : 'ksdn')+'">'+fmtPct(s.avg)+'</td><td class="'+((s.med || 0) >= 0 ? 'ksup' : 'ksdn')+'">'+fmtPct(s.med)+'</td>'
+        + '<td>'+(s.bars == null ? '—' : s.bars.toFixed(0)+'일')+'</td><td class="'+((s.exc || 0) >= 0 ? 'ksup' : 'ksdn')+'">'+(s.exc == null ? '—' : (s.exc > 0 ? '+' : '')+s.exc.toFixed(2)+'%p')+'</td>'
+        + yrs.map(y => { const v = s.yr[y]; return '<td>'+(v ? '<span class="'+(v[1] >= 0 ? 'ksup' : 'ksdn')+'">'+fmtPct1(v[1])+'</span><br><span style="color:var(--ink-3);font-size:10.5px">'+fmtInt(v[0])+'번 · '+(v[2] * 100).toFixed(0)+'%</span>' : '—')+'</td>'; }).join('')
+        + '<td>'+fmtInt(s.open)+'</td></tr>').join('')+'</tbody></table></div>'
+      + '<div style="margin-top:10px;font-size:12.5px;color:var(--ink-2)">'+KS.stats.map((s, i) => ksTag(i)+' '+esc(s.desc)).join('<br>')+'</div>'
+      + '<p class="sec-note" style="margin:10px 0 0">평균 = 거래 한 번당 평균 수익률, 중앙 = 가운데 값(소수 대박 거래에 덜 끌림), 코스피 대비 = 같은 보유 기간 코스피 등락을 뺀 값의 평균. '
+      + '연도 칸은 산 해 기준 — 끝난 거래만 세서 올해 칸은 빨리 손절된 거래 쪽으로 쏠려요(오래 가는 거래는 아직 \'보유 중\'). '
+      + '세금·수수료·체결 차이는 빠져 있어요. 시총 상위 종목만 · 고가·저가 대신 종가로 판정 · 세부 기준값(거래량 1.5배·이격도 90% 등)은 흔히 쓰는 값으로 정한 것이라 다른 서비스와 숫자가 다를 수 있어요.</p></div>';
+  } else {
+    h += '<div class="card"><input id="ksQ" type="search" placeholder="종목명 또는 코드"  style="width:100%;max-width:320px;padding:7px 10px;border:1px solid var(--border);border-radius:8px;background:var(--surface-2);color:var(--ink-1)"><div id="ksQres" style="margin-top:8px"></div><div id="ksPick" style="margin-top:10px"></div></div>';
+  }
+  host.innerHTML = '<p class="sec-note">hugusk · '+esc(KS.updated)+' 원본 갱신 · '+fmtInt(KS.n_stocks)+'종목 · '+tag+' · 규칙에 따른 모의 거래이며 실제 계좌와 연동되지 않습니다.</p>'+h;
+  host.querySelectorAll('[data-ksm]').forEach(e => e.onclick = () => { KS_MODE = e.dataset.ksm; renderKsig(); });
+  host.querySelectorAll('[data-ksk]').forEach(e => e.onclick = () => { KS_MKT = e.dataset.ksk; renderKsig(); });
+  host.querySelectorAll('[data-kss]').forEach(e => e.onclick = () => { KS_SIDE = e.dataset.kss; renderKsig(); });
+  const sel = document.getElementById('ksRule'); if (sel) sel.onchange = () => { KS_RULE = sel.value; renderKsig(); };
+  const q = document.getElementById('ksQ');
+  if (q){
+    q.value = KS_Q;
+    const draw = () => {
+      KS_Q = q.value.trim();
+      const res = KS_Q ? Object.entries(KS.meta).filter(([c, m]) => c.includes(KS_Q.toUpperCase()) || (m[0] || '').toUpperCase().includes(KS_Q.toUpperCase())).slice(0, 10) : [];
+      document.getElementById('ksQres').innerHTML = res.map(([c, m]) => '<span class="chip'+(c === KS_PICK ? ' on' : '')+'" data-ksp="'+c+'">'+esc(m[0])+'</span>').join(' ')
+        || (KS_Q ? '<span style="color:var(--ink-3)">시총 상위 종목 안에 없어요</span>' : '');
+      document.querySelectorAll('[data-ksp]').forEach(e => e.onclick = () => { KS_PICK = e.dataset.ksp; draw(); });
+      const pk = document.getElementById('ksPick');
+      if (!KS_PICK){ pk.innerHTML = ''; return; }
+      const m = KS.meta[KS_PICK] || [], st = KS.state[KS_PICK] || '';
+      pk.innerHTML = '<div style="margin-bottom:6px"><b style="cursor:pointer" onclick="openStock(\''+KS_PICK+'\')">'+esc(m[0])+'</b> · '+ksSide(KS_PICK).html+'</div>'
+        + '<table class="data" style="font-size:12.5px"><thead><tr><th class="l">규칙</th><th class="l">지금 상태</th><th class="l">이 종목에서 과거 2년</th></tr></thead><tbody>'
+        + KS.rules.map((r, i) => { const c = st[i]; return '<tr><td class="l">'+ksTag(i)+'</td><td class="l">'
+            + (c === 'B' ? '<b style="color:#dc2626">보유 중 (매수 쪽)</b>' : c === 'S' ? '<span style="color:#2563eb">보유 안 함 (매도 쪽)</span>' : '<span style="color:var(--ink-3)">조건 없음 (중립)</span>')
+            + '</td><td class="l">'+ksFit(KS_PICK, i)+'</td></tr>'; }).join('')+'</tbody></table>';
+    };
+    q.oninput = () => { KS_PICK = null; draw(); }; draw();
+  }
+}
+
+
 /* ── 전체 렌더 ── */
 function renderAll(){
   document.getElementById('meta').textContent =
@@ -4156,6 +4257,7 @@ function renderAll(){
   renderTabs();
   document.getElementById('kpis').style.display = VIEW === 'dashboard' ? 'none' : '';
   if (VIEW === 'dashboard'){ renderDashboard(); return; }
+  if (VIEW === 'ksig'){ document.getElementById('kpis').style.display='none'; renderKsig(); return; }
   if (VIEW === 'bottom'){ document.getElementById('kpis').style.display='none'; renderBottomRebound(); return; }
   if (VIEW === 'sector'){ document.getElementById('kpis').style.display='none'; renderSector(); return; }
   renderKpis();
