@@ -17662,5 +17662,26 @@
     "hope_pts": 27,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-22",
+    "filename": "452430_사피엔반도체/2026-12-22_사피엔반도체_452430.html",
+    "company": "사피엔반도체",
+    "ticker": "452430",
+    "score": 38,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 24/30)",
+    "breakdown": {
+      "strength": 8,
+      "weakness": 16,
+      "opportunity": 2,
+      "threat": 12
+    },
+    "reality_score": 23,
+    "hope_score": 14,
+    "reality_pts": 25,
+    "hope_pts": 13,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 약함  🔴"
   }
 ]
