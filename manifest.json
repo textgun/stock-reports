@@ -17683,5 +17683,26 @@
     "hope_pts": 13,
     "residual_pts": 0,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2026-12-22",
+    "filename": "018880_한온시스템/2026-12-22_한온시스템_018880.html",
+    "company": "한온시스템",
+    "ticker": "018880",
+    "score": 59,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 6,
+      "weakness": 27,
+      "opportunity": 13,
+      "threat": 13
+    },
+    "reality_score": 31,
+    "hope_score": 28,
+    "reality_pts": 36,
+    "hope_pts": 23,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
