@@ -18145,5 +18145,26 @@
     "hope_pts": 7,
     "residual_pts": 0,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2026-12-24",
+    "filename": "096770_SK이노베이션/2026-12-24_SK이노베이션_096770.html",
+    "company": "SK이노베이션",
+    "ticker": "096770",
+    "score": 52,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 29/30)",
+    "breakdown": {
+      "strength": 15,
+      "weakness": 14,
+      "opportunity": 11,
+      "threat": 12
+    },
+    "reality_score": 30,
+    "hope_score": 20,
+    "reality_pts": 34,
+    "hope_pts": 18,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
