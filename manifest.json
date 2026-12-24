@@ -17473,5 +17473,26 @@
     "hope_pts": 14,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-24",
+    "filename": "071320_지역난방공사/2026-12-24_지역난방공사_071320.html",
+    "company": "지역난방공사",
+    "ticker": "071320",
+    "score": 43,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 20/30)",
+    "breakdown": {
+      "strength": 1,
+      "weakness": 19,
+      "opportunity": 12,
+      "threat": 11
+    },
+    "reality_score": 23,
+    "hope_score": 20,
+    "reality_pts": 25,
+    "hope_pts": 18,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
