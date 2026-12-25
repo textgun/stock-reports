@@ -24508,5 +24508,26 @@
     "hope_pts": 21,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-26",
+    "filename": "226950_올릭스/2026-12-26_올릭스_226950.html",
+    "company": "올릭스",
+    "ticker": "226950",
+    "score": 22,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 7/18)",
+    "breakdown": {
+      "strength": 0,
+      "weakness": 7,
+      "opportunity": 2,
+      "threat": 13
+    },
+    "reality_score": 10,
+    "hope_score": 12,
+    "reality_pts": 7,
+    "hope_pts": 15,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 불량  ⚫"
   }
 ]
