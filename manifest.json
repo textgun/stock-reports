@@ -22408,5 +22408,26 @@
     "hope_pts": 8,
     "residual_pts": 0,
     "quadrant": "현실·기대 불량  ⚫"
+  },
+  {
+    "date": "2026-12-26",
+    "filename": "086670_비엠티/2026-12-26_비엠티_086670.html",
+    "company": "비엠티",
+    "ticker": "086670",
+    "score": 70,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 21,
+      "weakness": 18,
+      "opportunity": 13,
+      "threat": 18
+    },
+    "reality_score": 40,
+    "hope_score": 29,
+    "reality_pts": 43,
+    "hope_pts": 27,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
