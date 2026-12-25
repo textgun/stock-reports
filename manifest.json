@@ -26671,5 +26671,26 @@
     "hope_pts": 27,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-26",
+    "filename": "475150_SK이터닉스/2026-12-26_SK이터닉스_475150.html",
+    "company": "SK이터닉스",
+    "ticker": "475150",
+    "score": 33,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 19/30)",
+    "breakdown": {
+      "strength": 1,
+      "weakness": 18,
+      "opportunity": 5,
+      "threat": 9
+    },
+    "reality_score": 17,
+    "hope_score": 16,
+    "reality_pts": 19,
+    "hope_pts": 14,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 약함  🔴"
   }
 ]
