@@ -22324,5 +22324,26 @@
     "hope_pts": 14,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-26",
+    "filename": "084730_팅크웨어/2026-12-26_팅크웨어_084730.html",
+    "company": "팅크웨어",
+    "ticker": "084730",
+    "score": 32,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 11/30)",
+    "breakdown": {
+      "strength": 0,
+      "weakness": 11,
+      "opportunity": 4,
+      "threat": 17
+    },
+    "reality_score": 15,
+    "hope_score": 18,
+    "reality_pts": 16,
+    "hope_pts": 16,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 약함  🔴"
   }
 ]
