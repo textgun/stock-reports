@@ -23353,5 +23353,26 @@
     "hope_pts": 32,
     "residual_pts": 0,
     "quadrant": "기대 중심 (현실 약함)  🟠"
+  },
+  {
+    "date": "2026-12-26",
+    "filename": "120110_코오롱인더/2026-12-26_코오롱인더_120110.html",
+    "company": "코오롱인더",
+    "ticker": "120110",
+    "score": 49,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 20/30)",
+    "breakdown": {
+      "strength": 8,
+      "weakness": 12,
+      "opportunity": 10,
+      "threat": 19
+    },
+    "reality_score": 23,
+    "hope_score": 26,
+    "reality_pts": 26,
+    "hope_pts": 23,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
