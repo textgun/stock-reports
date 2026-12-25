@@ -23521,5 +23521,26 @@
     "hope_pts": 21,
     "residual_pts": 0,
     "quadrant": "현실·기대 불량  ⚫"
+  },
+  {
+    "date": "2026-12-26",
+    "filename": "128940_한미약품/2026-12-26_한미약품_128940.html",
+    "company": "한미약품",
+    "ticker": "128940",
+    "score": 55,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 13,
+      "weakness": 9,
+      "opportunity": 23,
+      "threat": 10
+    },
+    "reality_score": 32,
+    "hope_score": 25,
+    "reality_pts": 23,
+    "hope_pts": 32,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
