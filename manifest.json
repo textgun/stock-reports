@@ -22555,5 +22555,26 @@
     "hope_pts": 31,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2026-12-26",
+    "filename": "089850_유비벨록스/2026-12-26_유비벨록스_089850.html",
+    "company": "유비벨록스",
+    "ticker": "089850",
+    "score": 38,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 15/30)",
+    "breakdown": {
+      "strength": 0,
+      "weakness": 15,
+      "opportunity": 9,
+      "threat": 14
+    },
+    "reality_score": 18,
+    "hope_score": 20,
+    "reality_pts": 20,
+    "hope_pts": 18,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
