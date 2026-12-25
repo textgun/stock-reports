@@ -21211,5 +21211,26 @@
     "hope_pts": 24,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-26",
+    "filename": "051910_LG화학/2026-12-26_LG화학_051910.html",
+    "company": "LG화학",
+    "ticker": "051910",
+    "score": 44,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 15/30)",
+    "breakdown": {
+      "strength": 4,
+      "weakness": 11,
+      "opportunity": 9,
+      "threat": 20
+    },
+    "reality_score": 15,
+    "hope_score": 32,
+    "reality_pts": 15,
+    "hope_pts": 28,
+    "residual_pts": 1,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
