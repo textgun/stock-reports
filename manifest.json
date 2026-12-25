@@ -22954,5 +22954,26 @@
     "hope_pts": 13,
     "residual_pts": 0,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2026-12-26",
+    "filename": "100120_뷰웍스/2026-12-26_뷰웍스_100120.html",
+    "company": "뷰웍스",
+    "ticker": "100120",
+    "score": 86,
+    "rating": "STRONG_BUY",
+    "rating_label": "적극 매수 ★★★",
+    "breakdown": {
+      "strength": 23,
+      "weakness": 25,
+      "opportunity": 18,
+      "threat": 20
+    },
+    "reality_score": 48,
+    "hope_score": 37,
+    "reality_pts": 53,
+    "hope_pts": 33,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
