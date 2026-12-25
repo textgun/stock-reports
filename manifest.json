@@ -23815,5 +23815,26 @@
     "hope_pts": 30,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-26",
+    "filename": "145720_덴티움/2026-12-26_덴티움_145720.html",
+    "company": "덴티움",
+    "ticker": "145720",
+    "score": 52,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 20/30)",
+    "breakdown": {
+      "strength": 15,
+      "weakness": 5,
+      "opportunity": 13,
+      "threat": 19
+    },
+    "reality_score": 23,
+    "hope_score": 30,
+    "reality_pts": 25,
+    "hope_pts": 27,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
