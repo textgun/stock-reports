@@ -18775,5 +18775,26 @@
     "hope_pts": 27,
     "residual_pts": 6,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-26",
+    "filename": "006650_대한유화/2026-12-26_대한유화_006650.html",
+    "company": "대한유화",
+    "ticker": "006650",
+    "score": 51,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 21/30)",
+    "breakdown": {
+      "strength": 7,
+      "weakness": 14,
+      "opportunity": 13,
+      "threat": 17
+    },
+    "reality_score": 24,
+    "hope_score": 27,
+    "reality_pts": 27,
+    "hope_pts": 24,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
