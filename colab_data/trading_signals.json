@@ -2,7 +2,7 @@
   "date": "2026-12-25",
   "year": 2026,
   "quarter": 3,
-  "generated_at": "2026-12-25T09:31:49.213786",
+  "generated_at": "2026-12-25T14:31:17.827121",
   "config": {
     "buy_threshold": 65,
     "max_positions": 3,
@@ -80,7 +80,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:30:50.805821",
+      "generated_at": "2026-12-25T14:30:14.584628",
       "consecutive_drops": 0,
       "rs20": 24.33
     },
@@ -133,66 +133,12 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:11.391334",
+      "generated_at": "2026-12-25T14:30:35.091639",
       "consecutive_drops": 0,
       "rs20": 8.09
     }
   ],
   "momentum_buy": [
-    {
-      "ticker": "068270",
-      "strategy": "momentum",
-      "name": "셀트리온",
-      "sector": "바이오",
-      "score": 66,
-      "adj_score": 69.0,
-      "score_delta": 10.0,
-      "delta_source": "history",
-      "rating": "BUY",
-      "rating_original": "BUY",
-      "phase_adjusted": false,
-      "financial_ok": true,
-      "breakdown": {
-        "financial": 22,
-        "momentum": 44
-      },
-      "reality_score": 37,
-      "reality_pct": 37,
-      "reality_pts": 22,
-      "hope_score": 32,
-      "hope_pct": 32,
-      "hope_pts": 41,
-      "residual_pts": 3,
-      "quadrant": "현실·기대 모두 강함  🟢🟢",
-      "position_pct": 12.08,
-      "amount_krw": 3624000,
-      "rsi": 50.18,
-      "rsi_label": "중립 (50.2)",
-      "adr_signal": "skip",
-      "adr_desc": "하락 (-1.40%) — 필터 미적용",
-      "adr_factor": 0.593,
-      "momentum_3m": 19.17,
-      "momentum_6m": 18.3,
-      "obv": {
-        "status": "distribution",
-        "reason": null,
-        "bars": 420,
-        "short_window": 20,
-        "long_window": 60,
-        "obv_change_20": -540128.0,
-        "obv_change_60": 4032768.0,
-        "obv_above_ema20": false,
-        "price_breakout": false,
-        "obv_breakout": false,
-        "price_breakdown": false,
-        "obv_breakdown": false
-      },
-      "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:19.881323",
-      "consecutive_drops": 0,
-      "rs20": -13.44,
-      "chop_rs_blocked": true
-    },
     {
       "ticker": "003550",
       "strategy": "momentum",
@@ -242,7 +188,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:11.391334",
+      "generated_at": "2026-12-25T14:30:35.091639",
       "consecutive_drops": 0,
       "rs20": 8.09
     },
@@ -295,7 +241,60 @@
         "obv_breakdown": true
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:18.574166",
+      "generated_at": "2026-12-25T14:30:42.397180",
+      "consecutive_drops": 0,
+      "momentum_downgraded": true
+    },
+    {
+      "ticker": "055550",
+      "strategy": "momentum",
+      "name": "신한지주",
+      "sector": "금융",
+      "score": 65,
+      "adj_score": 67.1,
+      "score_delta": 7.0,
+      "delta_source": "history",
+      "rating": "BUY",
+      "rating_original": "BUY",
+      "phase_adjusted": false,
+      "financial_ok": true,
+      "breakdown": {
+        "financial": 34,
+        "momentum": 31
+      },
+      "reality_score": 35,
+      "reality_pct": 35,
+      "reality_pts": 38,
+      "hope_score": 29,
+      "hope_pct": 29,
+      "hope_pts": 27,
+      "residual_pts": 0,
+      "quadrant": "현실 강함  🟢",
+      "position_pct": 10.2,
+      "amount_krw": 3060000,
+      "rsi": 49.46,
+      "rsi_label": "중립 (49.5)",
+      "adr_signal": "skip",
+      "adr_desc": "하락 (+0.00%) — 필터 미적용",
+      "adr_factor": 0.51,
+      "momentum_3m": -22.47,
+      "momentum_6m": -10.89,
+      "obv": {
+        "status": "accumulation",
+        "reason": null,
+        "bars": 420,
+        "short_window": 20,
+        "long_window": 60,
+        "obv_change_20": 4221272.0,
+        "obv_change_60": -11377765.0,
+        "obv_above_ema20": true,
+        "price_breakout": false,
+        "obv_breakout": false,
+        "price_breakdown": false,
+        "obv_breakdown": false
+      },
+      "vix_downgraded": false,
+      "generated_at": "2026-12-25T14:30:54.509893",
       "consecutive_drops": 0,
       "momentum_downgraded": true
     }
@@ -350,7 +349,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:30:52.957027",
+      "generated_at": "2026-12-25T14:30:16.687372",
       "consecutive_drops": 0,
       "momentum_downgraded": true
     },
@@ -403,7 +402,7 @@
         "obv_breakdown": true
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:18.574166",
+      "generated_at": "2026-12-25T14:30:42.397180",
       "consecutive_drops": 0,
       "momentum_downgraded": true
     },
@@ -456,9 +455,10 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:00.993085",
+      "generated_at": "2026-12-25T14:30:24.550877",
       "consecutive_drops": 0,
-      "momentum_downgraded": true
+      "momentum_downgraded": true,
+      "sector_overflow": true
     },
     {
       "ticker": "267250",
@@ -509,7 +509,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:07.263570",
+      "generated_at": "2026-12-25T14:30:30.691248",
       "consecutive_drops": 0,
       "momentum_downgraded": true
     },
@@ -562,7 +562,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:21.101193",
+      "generated_at": "2026-12-25T14:30:48.426770",
       "consecutive_drops": 0,
       "rsi_downgraded": true,
       "sector_leader": true
@@ -616,9 +616,10 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:22.350284",
+      "generated_at": "2026-12-25T14:30:49.647327",
       "consecutive_drops": 0,
-      "momentum_downgraded": true
+      "momentum_downgraded": true,
+      "sector_overflow": true
     },
     {
       "ticker": "105560",
@@ -669,9 +670,10 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:23.663763",
+      "generated_at": "2026-12-25T14:30:50.939993",
       "consecutive_drops": 0,
-      "momentum_downgraded": true
+      "momentum_downgraded": true,
+      "sector_overflow": true
     },
     {
       "ticker": "319660",
@@ -722,7 +724,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:13.372568",
+      "generated_at": "2026-12-25T14:30:37.105489",
       "consecutive_drops": 0,
       "momentum_downgraded": true
     },
@@ -775,63 +777,9 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:24.862304",
+      "generated_at": "2026-12-25T14:30:52.117726",
       "consecutive_drops": 0,
       "momentum_downgraded": true
-    },
-    {
-      "ticker": "068270",
-      "strategy": "momentum",
-      "name": "셀트리온",
-      "sector": "바이오",
-      "score": 66,
-      "adj_score": 69.0,
-      "score_delta": 10.0,
-      "delta_source": "history",
-      "rating": "BUY",
-      "rating_original": "BUY",
-      "phase_adjusted": false,
-      "financial_ok": true,
-      "breakdown": {
-        "financial": 22,
-        "momentum": 44
-      },
-      "reality_score": 37,
-      "reality_pct": 37,
-      "reality_pts": 22,
-      "hope_score": 32,
-      "hope_pct": 32,
-      "hope_pts": 41,
-      "residual_pts": 3,
-      "quadrant": "현실·기대 모두 강함  🟢🟢",
-      "position_pct": 12.08,
-      "amount_krw": 3624000,
-      "rsi": 50.18,
-      "rsi_label": "중립 (50.2)",
-      "adr_signal": "skip",
-      "adr_desc": "하락 (-1.40%) — 필터 미적용",
-      "adr_factor": 0.593,
-      "momentum_3m": 19.17,
-      "momentum_6m": 18.3,
-      "obv": {
-        "status": "distribution",
-        "reason": null,
-        "bars": 420,
-        "short_window": 20,
-        "long_window": 60,
-        "obv_change_20": -540128.0,
-        "obv_change_60": 4032768.0,
-        "obv_above_ema20": false,
-        "price_breakout": false,
-        "obv_breakout": false,
-        "price_breakdown": false,
-        "obv_breakdown": false
-      },
-      "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:19.881323",
-      "consecutive_drops": 0,
-      "rs20": -13.44,
-      "chop_rs_blocked": true
     },
     {
       "ticker": "028260",
@@ -882,7 +830,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:26.120969",
+      "generated_at": "2026-12-25T14:30:53.304446",
       "consecutive_drops": 0,
       "momentum_downgraded": true
     },
@@ -935,9 +883,61 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:27.310384",
+      "generated_at": "2026-12-25T14:30:54.509893",
       "consecutive_drops": 0,
       "momentum_downgraded": true
+    },
+    {
+      "ticker": "068270",
+      "strategy": "momentum",
+      "name": "셀트리온",
+      "sector": "바이오",
+      "score": 64,
+      "adj_score": 66.4,
+      "score_delta": 8.0,
+      "delta_source": "history",
+      "rating": "HOLD",
+      "rating_original": "HOLD",
+      "phase_adjusted": false,
+      "financial_ok": true,
+      "breakdown": {
+        "financial": 22,
+        "momentum": 42
+      },
+      "reality_score": 37,
+      "reality_pct": 37,
+      "reality_pts": 22,
+      "hope_score": 30,
+      "hope_pct": 30,
+      "hope_pts": 39,
+      "residual_pts": 3,
+      "quadrant": "현실·기대 모두 강함  🟢🟢",
+      "position_pct": 0.0,
+      "amount_krw": 0,
+      "rsi": null,
+      "rsi_label": "N/A",
+      "adr_signal": "skip",
+      "adr_desc": "",
+      "adr_factor": 0.593,
+      "momentum_3m": 19.17,
+      "momentum_6m": 18.3,
+      "obv": {
+        "status": "distribution",
+        "reason": null,
+        "bars": 420,
+        "short_window": 20,
+        "long_window": 60,
+        "obv_change_20": -540128.0,
+        "obv_change_60": 4032768.0,
+        "obv_above_ema20": false,
+        "price_breakout": false,
+        "obv_breakout": false,
+        "price_breakdown": false,
+        "obv_breakdown": false
+      },
+      "vix_downgraded": false,
+      "generated_at": "2026-12-25T14:30:43.540170",
+      "consecutive_drops": 0
     },
     {
       "ticker": "017670",
@@ -988,7 +988,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:30.877387",
+      "generated_at": "2026-12-25T14:30:58.014902",
       "consecutive_drops": 0
     },
     {
@@ -1040,7 +1040,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:30:57.013730",
+      "generated_at": "2026-12-25T14:30:20.556379",
       "consecutive_drops": 0
     },
     {
@@ -1092,7 +1092,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:05.324163",
+      "generated_at": "2026-12-25T14:30:28.544002",
       "consecutive_drops": 0
     },
     {
@@ -1144,7 +1144,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:28.446805",
+      "generated_at": "2026-12-25T14:30:55.683211",
       "consecutive_drops": 0
     },
     {
@@ -1196,7 +1196,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:14.543657",
+      "generated_at": "2026-12-25T14:30:38.429360",
       "consecutive_drops": 0,
       "deferral": true,
       "deferral_day": 1,
@@ -1251,7 +1251,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:29.646008",
+      "generated_at": "2026-12-25T14:30:56.869936",
       "consecutive_drops": 0
     },
     {
@@ -1303,7 +1303,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:09.194534",
+      "generated_at": "2026-12-25T14:30:32.792878",
       "consecutive_drops": 0
     },
     {
@@ -1355,7 +1355,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:30:58.979128",
+      "generated_at": "2026-12-25T14:30:22.577307",
       "consecutive_drops": 0,
       "deferral": true,
       "deferral_day": 1,
@@ -1410,7 +1410,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:16.584478",
+      "generated_at": "2026-12-25T14:30:40.394815",
       "consecutive_drops": 1
     },
     {
@@ -1462,7 +1462,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:31:03.087682",
+      "generated_at": "2026-12-25T14:30:26.552940",
       "consecutive_drops": 0
     },
     {
@@ -1514,7 +1514,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-25T09:30:55.038130",
+      "generated_at": "2026-12-25T14:30:18.611834",
       "consecutive_drops": 1
     }
   ],
@@ -1552,7 +1552,7 @@
       "rsi": null,
       "momentum_3m": -31.77,
       "momentum_6m": -38.14,
-      "generated_at": "2026-12-25T09:31:39.485028"
+      "generated_at": "2026-12-25T14:31:06.858967"
     }
   ],
   "valuation_watchlist": [],
