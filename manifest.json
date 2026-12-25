@@ -18082,5 +18082,26 @@
     "hope_pts": 27,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-26",
+    "filename": "003540_대신증권/2026-12-26_대신증권_003540.html",
+    "company": "대신증권",
+    "ticker": "003540",
+    "score": 53,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 23/24)",
+    "breakdown": {
+      "strength": 10,
+      "weakness": 13,
+      "opportunity": 11,
+      "threat": 19
+    },
+    "reality_score": 25,
+    "hope_score": 28,
+    "reality_pts": 27,
+    "hope_pts": 26,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
