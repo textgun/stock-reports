@@ -18103,5 +18103,26 @@
     "hope_pts": 26,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2026-12-26",
+    "filename": "003550_LG/2026-12-26_LG_003550.html",
+    "company": "LG",
+    "ticker": "003550",
+    "score": 65,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 13,
+      "weakness": 22,
+      "opportunity": 10,
+      "threat": 20
+    },
+    "reality_score": 35,
+    "hope_score": 29,
+    "reality_pts": 39,
+    "hope_pts": 26,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
