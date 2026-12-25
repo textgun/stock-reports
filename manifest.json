@@ -17641,5 +17641,26 @@
     "hope_pts": 18,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2026-12-26",
+    "filename": "000720_현대건설/2026-12-26_현대건설_000720.html",
+    "company": "현대건설",
+    "ticker": "000720",
+    "score": 52,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 25/30)",
+    "breakdown": {
+      "strength": 6,
+      "weakness": 19,
+      "opportunity": 7,
+      "threat": 20
+    },
+    "reality_score": 25,
+    "hope_score": 27,
+    "reality_pts": 28,
+    "hope_pts": 24,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
