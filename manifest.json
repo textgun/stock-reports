@@ -23563,5 +23563,26 @@
     "hope_pts": 38,
     "residual_pts": 0,
     "quadrant": "기대 중심 (현실 약함)  🟠"
+  },
+  {
+    "date": "2026-12-26",
+    "filename": "131290_티에스이/2026-12-26_티에스이_131290.html",
+    "company": "티에스이",
+    "ticker": "131290",
+    "score": 55,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 9,
+      "opportunity": 5,
+      "threat": 16
+    },
+    "reality_score": 35,
+    "hope_score": 18,
+    "reality_pts": 39,
+    "hope_pts": 16,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
