@@ -751,12 +751,12 @@
   "000660": {
     "company": "SK하이닉스",
     "sector": "반도체",
-    "updated": "2026-12-26",
-    "score": 55,
+    "updated": "2026-12-28",
+    "score": 54,
     "breakdown": {
       "strength": 25,
       "weakness": 12,
-      "opportunity": 6,
+      "opportunity": 5,
       "threat": 12
     },
     "sector_max": {
@@ -793,38 +793,38 @@
       "exec_count": 9
     },
     "valuation": {
-      "per": 4.49,
+      "per": 4.28,
       "per_txt": "저평가",
-      "pbr": 2.71,
+      "pbr": 2.58,
       "pbr_txt": "저평가",
-      "psr": 3.08,
-      "psr_txt": "고평가 주의",
+      "psr": 2.94,
+      "psr_txt": "적정",
       "peg": 0.01,
       "peg_txt": "저평가(성장대비)",
-      "tgt": 3520000.0,
-      "upside": 199.6,
+      "tgt": 3280000.0,
+      "upside": 193.1,
       "consensus_n": 5,
       "roe": 61.24
     },
     "valuation_engine": {
-      "fair_value": 1170000.0,
-      "band_low": 424892.0,
+      "fair_value": 1169563.0,
+      "band_low": 424951.0,
       "band_high": 2804444.0,
       "confidence": "LOW",
       "method_spread": 2.919,
       "position_scale": 0.5,
-      "buy_signal_allowed": false,
+      "buy_signal_allowed": true,
       "sell_signal_allowed": false,
       "confidence_reasons": [
         "방법 간 편차 2.919배",
         "연간 ROE 흑자·적자 혼재 — 역사적 평균을 정상 수익으로 단정 불가"
       ],
-      "zone": "FAIR",
-      "gap_pct": 0.4,
+      "zone": "ACCUMULATE",
+      "gap_pct": -4.3,
       "quality_gate_passed": true,
-      "action_label": "보유 (신규 매수 없음)",
+      "action_label": "1차 매수 존 (목표비중 33%까지) · ⚠️ 신뢰도 LOW(편차 2.9배) → 목표비중 50%로 축소 매수",
       "srim_mid": 960600.3148890386,
-      "per_band_mid": 1170000.0,
+      "per_band_mid": 1169563.0,
       "pbr_roe_fair_value": 2804444.0,
       "nav_sotp_mid": null
     }
@@ -1165,7 +1165,7 @@
   "196170": {
     "company": "알테오젠",
     "sector": "바이오",
-    "updated": "2026-12-26",
+    "updated": "2026-12-28",
     "score": 57,
     "breakdown": {
       "strength": 18,
@@ -1207,39 +1207,39 @@
       "exec_count": 14
     },
     "valuation": {
-      "per": 58.34,
+      "per": 57.22,
       "per_txt": "고평가 주의",
-      "pbr": 22.8,
+      "pbr": 22.36,
       "pbr_txt": "고평가 주의",
-      "psr": 37.88,
+      "psr": 37.15,
       "psr_txt": "고평가 주의",
-      "peg": 0.3,
+      "peg": 0.29,
       "peg_txt": "저평가(성장대비)",
       "tgt": 402000.0,
-      "upside": 127.6,
+      "upside": 132.1,
       "consensus_n": 5,
       "roe": 39.36
     },
     "valuation_engine": {
-      "fair_value": 173270.0,
+      "fair_value": 173184.0,
       "band_low": 29207.0,
-      "band_high": 629462.0,
+      "band_high": 629139.0,
       "confidence": "LOW",
-      "method_spread": 18.237,
+      "method_spread": 18.212,
       "position_scale": 0.5,
       "buy_signal_allowed": false,
       "sell_signal_allowed": false,
       "confidence_reasons": [
-        "방법 간 편차 18.237배",
+        "방법 간 편차 18.212배",
         "PER 유효 표본 1.7년 — 결측·적자 제외 후 4년 미만",
         "연간 ROE 흑자·적자 혼재 — 역사적 평균을 정상 수익으로 단정 불가"
       ],
       "zone": "FAIR",
-      "gap_pct": 1.9,
+      "gap_pct": 0.0,
       "quality_gate_passed": true,
       "action_label": "보유 (신규 매수 없음)",
       "srim_mid": 34047.99337119581,
-      "per_band_mid": 620940.0,
+      "per_band_mid": 620070.0,
       "pbr_roe_fair_value": 47474.0,
       "nav_sotp_mid": null
     }
@@ -2278,7 +2278,7 @@
   },
   "064400": {
     "company": "LG씨엔에스",
-    "updated": "2026-12-26",
+    "updated": "2026-12-28",
     "score": 78,
     "sector": "IT서비스",
     "breakdown": {
@@ -2310,21 +2310,21 @@
       "correction_pts": 0
     },
     "valuation": {
-      "per": 22.1,
+      "per": 21.98,
       "per_txt": "적정",
-      "pbr": 3.36,
+      "pbr": 3.34,
       "pbr_txt": "고평가 주의",
-      "psr": 1.58,
+      "psr": 1.57,
       "psr_txt": "적정",
       "peg": 1.47,
       "peg_txt": "적정",
       "tgt": 102200.0,
-      "upside": -2.4,
+      "upside": -1.8,
       "consensus_n": 5,
       "roe": 15.18
     },
     "valuation_engine": {
-      "fair_value": 104176.0,
+      "fair_value": 104183.0,
       "band_low": 68850.0,
       "band_high": 247751.0,
       "confidence": "LOW",
@@ -2337,12 +2337,12 @@
         "PER 유효 표본 1.9년 — 결측·적자 제외 후 4년 미만",
         "PSR 유효 표본 1.9년 — 4년 미만"
       ],
-      "zone": "FAIR",
-      "gap_pct": 0.5,
+      "zone": "ACCUMULATE",
+      "gap_pct": -0.1,
       "quality_gate_passed": true,
-      "action_label": "보유 (신규 매수 없음)",
+      "action_label": "⚠️ 신뢰도 LOW · 방법 간 편차 3.6배 — 매수 보류 (ACCUMULATE 참고용, 기준 3.0배 초과)",
       "srim_mid": 137178.78883199685,
-      "per_band_mid": 71173.0,
+      "per_band_mid": 71187.0,
       "pbr_roe_fair_value": 247751.0,
       "nav_sotp_mid": null
     },
@@ -3718,7 +3718,7 @@
   },
   "042660": {
     "company": "한화오션",
-    "updated": "2026-12-26",
+    "updated": "2026-12-28",
     "score": 48,
     "sector": "조선",
     "breakdown": {
@@ -3750,38 +3750,38 @@
       "correction_pts": 0
     },
     "valuation": {
-      "per": 8.19,
+      "per": 7.86,
       "per_txt": "저평가",
-      "pbr": 2.15,
+      "pbr": 2.06,
       "pbr_txt": "적정",
-      "psr": 1.04,
-      "psr_txt": "적정",
+      "psr": 1.0,
+      "psr_txt": "저평가",
       "peg": 0.12,
       "peg_txt": "저평가(성장대비)",
       "tgt": 101500.0,
-      "upside": 94.8,
+      "upside": 103.0,
       "consensus_n": 4,
       "roe": 26.24
     },
     "valuation_engine": {
       "fair_value": 94808.0,
-      "band_low": 51422.0,
-      "band_high": 172856.0,
+      "band_low": 51361.0,
+      "band_high": 172720.0,
       "confidence": "LOW",
-      "method_spread": 2.679,
+      "method_spread": 2.68,
       "position_scale": 0.5,
       "buy_signal_allowed": true,
       "sell_signal_allowed": false,
       "confidence_reasons": [
-        "방법 간 편차 2.679배",
+        "방법 간 편차 2.680배",
         "PER 유효 표본 3.1년 — 결측·적자 제외 후 4년 미만"
       ],
-      "zone": "ACCUMULATE",
-      "gap_pct": -45.0,
+      "zone": "VALUE",
+      "gap_pct": -47.3,
       "quality_gate_passed": true,
-      "action_label": "1차 매수 존 (목표비중 33%까지) · ⚠️ 신뢰도 LOW(편차 2.7배) → 목표비중 50%로 축소 매수",
+      "action_label": "2차 매수 존 (목표비중 67%까지) · ⚠️ 신뢰도 LOW(편차 2.7배) → 목표비중 50%로 축소 매수",
       "srim_mid": null,
-      "per_band_mid": 172856.0,
+      "per_band_mid": 172720.0,
       "pbr_roe_fair_value": 94808.0,
       "nav_sotp_mid": null
     },
@@ -4489,7 +4489,7 @@
   },
   "005380": {
     "company": "현대자동차",
-    "updated": "2026-12-26",
+    "updated": "2026-12-28",
     "score": 54,
     "sector": "자동차",
     "breakdown": {
@@ -4527,22 +4527,22 @@
       "exec_count": 12
     },
     "valuation": {
-      "per": 11.39,
+      "per": 10.74,
       "per_txt": "저평가",
-      "pbr": 0.73,
+      "pbr": 0.69,
       "pbr_txt": "적정",
-      "psr": 0.35,
+      "psr": 0.33,
       "psr_txt": "저평가",
-      "peg": 2.07,
-      "peg_txt": "고평가 주의",
-      "tgt": 542500.0,
-      "upside": 66.4,
+      "peg": 1.95,
+      "peg_txt": "적정",
+      "tgt": 515000.0,
+      "upside": 67.5,
       "consensus_n": 4,
       "roe": 6.67
     },
     "valuation_engine": {
       "fair_value": 830785.0,
-      "band_low": 182560.0,
+      "band_low": 182718.0,
       "band_high": 1295693.0,
       "confidence": "LOW",
       "method_spread": 4.983,
@@ -4553,7 +4553,7 @@
         "방법 간 편차 4.983배"
       ],
       "zone": "ACCUMULATE",
-      "gap_pct": -60.8,
+      "gap_pct": -63.0,
       "quality_gate_passed": true,
       "action_label": "⚠️ 신뢰도 LOW · 방법 간 편차 5.0배 — 매수 보류 (ACCUMULATE 참고용, 기준 3.0배 초과)",
       "srim_mid": 830785.1385265654,
@@ -6524,13 +6524,13 @@
   },
   "064290": {
     "company": "인텍플러스",
-    "updated": "2026-12-26",
-    "score": 77,
+    "updated": "2026-12-28",
+    "score": 75,
     "sector": "반도체",
     "breakdown": {
       "strength": 13,
       "weakness": 25,
-      "opportunity": 17,
+      "opportunity": 15,
       "threat": 22
     },
     "sector_max": {
@@ -6556,23 +6556,23 @@
       "correction_pts": 0
     },
     "valuation": {
-      "per": 434.44,
+      "per": 422.22,
       "per_txt": "고평가 주의",
-      "pbr": 9.49,
+      "pbr": 9.23,
       "pbr_txt": "고평가 주의",
-      "psr": 5.66,
+      "psr": 5.5,
       "psr_txt": "고평가 주의",
-      "peg": 2.53,
+      "peg": 2.45,
       "peg_txt": "고평가 주의",
       "tgt": 84000.0,
-      "upside": 114.8,
+      "upside": 121.1,
       "consensus_n": 2,
       "roe": 2.18
     },
     "valuation_engine": {
-      "fair_value": 18884.0,
+      "fair_value": 18901.0,
       "band_low": 12528.0,
-      "band_high": 33162.0,
+      "band_high": 33200.0,
       "confidence": "LOW",
       "method_spread": null,
       "position_scale": 1.0,
@@ -6581,10 +6581,10 @@
       "confidence_reasons": [
         "평가 방법 1개 — 교차 검증 불가"
       ],
-      "zone": "OVERHEATED",
-      "gap_pct": 107.1,
+      "zone": "EXPENSIVE",
+      "gap_pct": 101.0,
       "quality_gate_passed": true,
-      "action_label": "PSR 단독 평가 · OVERHEATED 참고용 — 자동 매수·매도 보류",
+      "action_label": "PSR 단독 평가 · EXPENSIVE 참고용 — 자동 매수·매도 보류",
       "srim_mid": null,
       "per_band_mid": null,
       "pbr_roe_fair_value": null,
@@ -6748,14 +6748,14 @@
   },
   "064760": {
     "company": "티씨케이",
-    "updated": "2026-12-26",
-    "score": 68,
+    "updated": "2026-12-28",
+    "score": 66,
     "sector": "반도체",
     "breakdown": {
       "strength": 25,
       "weakness": 18,
       "opportunity": 12,
-      "threat": 13
+      "threat": 11
     },
     "sector_max": {
       "strength": 25,
@@ -6780,22 +6780,22 @@
       "correction_pts": 0
     },
     "valuation": {
-      "per": 22.31,
+      "per": 21.84,
       "per_txt": "적정",
-      "pbr": 3.43,
+      "pbr": 3.35,
       "pbr_txt": "고평가 주의",
-      "psr": 5.3,
+      "psr": 5.19,
       "psr_txt": "고평가 주의",
-      "peg": 0.64,
+      "peg": 0.62,
       "peg_txt": "저평가(성장대비)",
-      "tgt": 328750.0,
-      "upside": 86.8,
+      "tgt": 301250.0,
+      "upside": 74.8,
       "consensus_n": 4,
       "roe": 15.5
     },
     "valuation_engine": {
       "fair_value": 156680.0,
-      "band_low": 82959.0,
+      "band_low": 82962.0,
       "band_high": 349708.0,
       "confidence": "LOW",
       "method_spread": 3.322,
@@ -6806,7 +6806,7 @@
         "방법 간 편차 3.322배"
       ],
       "zone": "FAIR",
-      "gap_pct": 12.3,
+      "gap_pct": 10.0,
       "quality_gate_passed": true,
       "action_label": "보유 (신규 매수 없음)",
       "srim_mid": 156680.15089681422,
@@ -10824,14 +10824,14 @@
   },
   "425420": {
     "company": "티에프이",
-    "updated": "2026-12-26",
-    "score": 66,
+    "updated": "2026-12-28",
+    "score": 69,
     "sector": "반도체",
     "breakdown": {
       "strength": 25,
       "weakness": 13,
       "opportunity": 10,
-      "threat": 18
+      "threat": 21
     },
     "sector_max": {
       "strength": 25,
@@ -10856,38 +10856,38 @@
       "correction_pts": 0
     },
     "valuation": {
-      "per": 28.23,
+      "per": 27.1,
       "per_txt": "고평가 주의",
-      "pbr": 4.8,
+      "pbr": 4.61,
       "pbr_txt": "고평가 주의",
-      "psr": 4.9,
+      "psr": 4.7,
       "psr_txt": "고평가 주의",
       "peg": 0.13,
       "peg_txt": "저평가(성장대비)",
       "tgt": 73500.0,
-      "upside": 17.6,
+      "upside": 22.5,
       "consensus_n": 4,
       "roe": 16.8
     },
     "valuation_engine": {
       "fair_value": 35239.0,
       "band_low": 15349.0,
-      "band_high": 61050.0,
+      "band_high": 61000.0,
       "confidence": "LOW",
-      "method_spread": 3.098,
+      "method_spread": 3.095,
       "position_scale": 0.5,
       "buy_signal_allowed": false,
       "sell_signal_allowed": false,
       "confidence_reasons": [
-        "방법 간 편차 3.098배",
+        "방법 간 편차 3.095배",
         "PER 유효 표본 3.7년 — 결측·적자 제외 후 4년 미만"
       ],
-      "zone": "EXPENSIVE",
-      "gap_pct": 77.4,
+      "zone": "FAIR",
+      "gap_pct": 70.3,
       "quality_gate_passed": true,
-      "action_label": "⚠️ 신뢰도 LOW · EXPENSIVE 참고용 — 밸류에이션 자동 매도 보류",
+      "action_label": "보유 (신규 매수 없음)",
       "srim_mid": 19709.14488686299,
-      "per_band_mid": 61050.0,
+      "per_band_mid": 61000.0,
       "pbr_roe_fair_value": 35239.0,
       "nav_sotp_mid": null
     },
@@ -13169,13 +13169,13 @@
   },
   "030000": {
     "company": "제일기획",
-    "updated": "2026-12-26",
-    "score": 62,
+    "updated": "2026-12-28",
+    "score": 61,
     "sector": "기타",
     "breakdown": {
       "strength": 11,
       "weakness": 19,
-      "opportunity": 18,
+      "opportunity": 17,
       "threat": 14
     },
     "sector_max": {
@@ -13201,22 +13201,22 @@
       "correction_pts": 0
     },
     "valuation": {
-      "per": 11.18,
+      "per": 11.08,
       "per_txt": "저평가",
-      "pbr": 1.3,
+      "pbr": 1.29,
       "pbr_txt": "적정",
-      "psr": 0.45,
+      "psr": 0.44,
       "psr_txt": "저평가",
       "peg": null,
       "peg_txt": "",
       "tgt": 23800.0,
-      "upside": 22.3,
+      "upside": 23.4,
       "consensus_n": 5,
       "roe": 13.16
     },
     "valuation_engine": {
       "fair_value": 53506.0,
-      "band_low": 19394.0,
+      "band_low": 19386.0,
       "band_high": 64194.0,
       "confidence": "LOW",
       "method_spread": 3.041,
@@ -13226,10 +13226,10 @@
       "confidence_reasons": [
         "방법 간 편차 3.041배"
       ],
-      "zone": "ACCUMULATE",
-      "gap_pct": -63.6,
+      "zone": "VALUE",
+      "gap_pct": -64.0,
       "quality_gate_passed": true,
-      "action_label": "⚠️ 신뢰도 LOW · 방법 간 편차 3.0배 — 매수 보류 (ACCUMULATE 참고용, 기준 3.0배 초과)",
+      "action_label": "⚠️ 신뢰도 LOW · 방법 간 편차 3.0배 — 매수 보류 (VALUE 참고용, 기준 3.0배 초과)",
       "srim_mid": 53505.76156464261,
       "per_band_mid": 20400.0,
       "pbr_roe_fair_value": 62039.0,
@@ -13849,13 +13849,13 @@
   },
   "051600": {
     "company": "한전KPS",
-    "updated": "2026-12-26",
-    "score": 54,
+    "updated": "2026-12-28",
+    "score": 52,
     "sector": "전기장비/전력",
     "breakdown": {
       "strength": 6,
       "weakness": 24,
-      "opportunity": 13,
+      "opportunity": 11,
       "threat": 11
     },
     "sector_max": {
@@ -13881,7 +13881,7 @@
       "correction_pts": 0
     },
     "valuation": {
-      "per": 18.23,
+      "per": 18.15,
       "per_txt": "적정",
       "pbr": 1.24,
       "pbr_txt": "고평가 주의",
@@ -13889,14 +13889,14 @@
       "psr_txt": "적정",
       "peg": null,
       "peg_txt": "",
-      "tgt": 51400.0,
-      "upside": 36.7,
+      "tgt": 49800.0,
+      "upside": 33.0,
       "consensus_n": 5,
       "roe": 6.81
     },
     "valuation_engine": {
       "fair_value": 54073.0,
-      "band_low": 34148.0,
+      "band_low": 34155.0,
       "band_high": 65820.0,
       "confidence": "HIGH",
       "method_spread": 1.572,
@@ -13905,11 +13905,11 @@
       "sell_signal_allowed": false,
       "confidence_reasons": [],
       "zone": "ACCUMULATE",
-      "gap_pct": -30.5,
+      "gap_pct": -30.7,
       "quality_gate_passed": true,
       "action_label": "1차 매수 존 (목표비중 33%까지)",
       "srim_mid": 54073.45183238074,
-      "per_band_mid": 41881.0,
+      "per_band_mid": 41862.0,
       "pbr_roe_fair_value": 65820.0,
       "nav_sotp_mid": null
     },
@@ -14673,7 +14673,7 @@
   },
   "161890": {
     "company": "한국콜마",
-    "updated": "2026-12-26",
+    "updated": "2026-12-28",
     "score": 66,
     "sector": "기타",
     "breakdown": {
@@ -14705,16 +14705,16 @@
       "correction_pts": 0
     },
     "valuation": {
-      "per": 15.8,
+      "per": 15.12,
       "per_txt": "적정",
-      "pbr": 2.94,
+      "pbr": 2.81,
       "pbr_txt": "고평가 주의",
-      "psr": 1.0,
+      "psr": 0.95,
       "psr_txt": "저평가",
-      "peg": 0.39,
+      "peg": 0.37,
       "peg_txt": "저평가(성장대비)",
       "tgt": 161000.0,
-      "upside": 24.2,
+      "upside": 29.8,
       "consensus_n": 5,
       "roe": 13.35
     },
@@ -14730,10 +14730,10 @@
       "confidence_reasons": [
         "PER 유효 표본 4.1년 — 결측·적자 제외 후 4년 미만"
       ],
-      "zone": "EXPENSIVE",
-      "gap_pct": 15.3,
+      "zone": "FAIR",
+      "gap_pct": 10.3,
       "quality_gate_passed": true,
-      "action_label": "⚠️ 신뢰도 LOW · EXPENSIVE 참고용 — 밸류에이션 자동 매도 보류",
+      "action_label": "보유 (신규 매수 없음)",
       "srim_mid": 78697.62833083421,
       "per_band_mid": 129174.0,
       "pbr_roe_fair_value": 112399.0,
@@ -16483,13 +16483,13 @@
   },
   "229640": {
     "company": "LS에코에너지",
-    "updated": "2026-12-26",
-    "score": 54,
+    "updated": "2026-12-28",
+    "score": 51,
     "sector": "전기장비/전력",
     "breakdown": {
       "strength": 21,
       "weakness": 13,
-      "opportunity": 9,
+      "opportunity": 6,
       "threat": 11
     },
     "sector_max": {
@@ -16521,38 +16521,38 @@
       "exec_count": 5
     },
     "valuation": {
-      "per": 29.06,
+      "per": 35.41,
       "per_txt": "고평가 주의",
-      "pbr": 5.52,
+      "pbr": 6.73,
       "pbr_txt": "고평가 주의",
-      "psr": 1.1,
+      "psr": 1.34,
       "psr_txt": "적정",
-      "peg": 0.58,
+      "peg": 0.71,
       "peg_txt": "저평가(성장대비)",
       "tgt": 68000.0,
-      "upside": 53.2,
+      "upside": 25.7,
       "consensus_n": 5,
       "roe": 20.42
     },
     "valuation_engine": {
       "fair_value": 35993.0,
       "band_low": 21734.0,
-      "band_high": 47626.0,
+      "band_high": 47650.0,
       "confidence": "LOW",
-      "method_spread": 1.821,
+      "method_spread": 1.822,
       "position_scale": 0.5,
       "buy_signal_allowed": false,
       "sell_signal_allowed": false,
       "confidence_reasons": [
-        "방법 간 편차 1.821배",
+        "방법 간 편차 1.822배",
         "PER 유효 표본 4.1년 — 결측·적자 제외 후 4년 미만"
       ],
-      "zone": "FAIR",
-      "gap_pct": 23.4,
+      "zone": "EXPENSIVE",
+      "gap_pct": 50.3,
       "quality_gate_passed": true,
-      "action_label": "보유 (신규 매수 없음)",
+      "action_label": "⚠️ 신뢰도 LOW · EXPENSIVE 참고용 — 밸류에이션 자동 매도 보류",
       "srim_mid": 26154.419804402627,
-      "per_band_mid": 47626.0,
+      "per_band_mid": 47650.0,
       "pbr_roe_fair_value": 35993.0,
       "nav_sotp_mid": null
     }
@@ -18066,13 +18066,13 @@
   },
   "094360": {
     "company": "칩스앤미디어",
-    "updated": "2026-12-26",
-    "score": 65,
+    "updated": "2026-12-28",
+    "score": 63,
     "sector": "반도체",
     "breakdown": {
       "strength": 20,
       "weakness": 25,
-      "opportunity": 10,
+      "opportunity": 8,
       "threat": 10
     },
     "sector_max": {
@@ -18104,38 +18104,38 @@
       "exec_count": 9
     },
     "valuation": {
-      "per": 38.16,
+      "per": 37.28,
       "per_txt": "고평가 주의",
-      "pbr": 2.81,
+      "pbr": 2.75,
       "pbr_txt": "고평가 주의",
-      "psr": 7.89,
+      "psr": 7.71,
       "psr_txt": "고평가 주의",
-      "peg": 4.49,
+      "peg": 4.39,
       "peg_txt": "고평가 주의",
       "tgt": 21050.0,
-      "upside": 80.8,
+      "upside": 85.1,
       "consensus_n": 4,
       "roe": 7.64
     },
     "valuation_engine": {
       "fair_value": 405.0,
       "band_low": 202.0,
-      "band_high": 11400.0,
+      "band_high": 11394.0,
       "confidence": "LOW",
-      "method_spread": 29.684,
+      "method_spread": 29.687,
       "position_scale": 0.5,
       "buy_signal_allowed": false,
       "sell_signal_allowed": false,
       "confidence_reasons": [
-        "방법 간 편차 29.684배",
+        "방법 간 편차 29.687배",
         "연간 ROE 흑자·적자 혼재 — 역사적 평균을 정상 수익으로 단정 불가"
       ],
-      "zone": "EXPENSIVE",
-      "gap_pct": 2774.1,
+      "zone": "FAIR",
+      "gap_pct": 2707.4,
       "quality_gate_passed": true,
-      "action_label": "⚠️ 신뢰도 LOW · EXPENSIVE 참고용 — 밸류에이션 자동 매도 보류",
+      "action_label": "보유 (신규 매수 없음)",
       "srim_mid": 302.28899503918046,
-      "per_band_mid": 8973.0,
+      "per_band_mid": 8974.0,
       "pbr_roe_fair_value": 405.0,
       "nav_sotp_mid": null
     }
@@ -18294,14 +18294,14 @@
   },
   "474610": {
     "company": "RF시스템즈",
-    "updated": "2026-12-26",
-    "score": 71,
+    "updated": "2026-12-28",
+    "score": 74,
     "sector": "기타",
     "breakdown": {
       "strength": 25,
       "weakness": 15,
-      "opportunity": 12,
-      "threat": 19
+      "opportunity": 13,
+      "threat": 21
     },
     "sector_max": {
       "strength": 25,
@@ -18332,13 +18332,13 @@
       "exec_count": 14
     },
     "valuation": {
-      "per": 17.35,
+      "per": 18.46,
       "per_txt": "적정",
-      "pbr": 2.23,
+      "pbr": 2.37,
       "pbr_txt": "고평가 주의",
-      "psr": 2.77,
+      "psr": 2.95,
       "psr_txt": "적정",
-      "peg": 0.08,
+      "peg": 0.09,
       "peg_txt": "저평가(성장대비)",
       "tgt": null,
       "upside": null,
@@ -18348,24 +18348,24 @@
     "valuation_engine": {
       "fair_value": 490.0,
       "band_low": 139.0,
-      "band_high": 7610.0,
+      "band_high": 7620.0,
       "confidence": "LOW",
-      "method_spread": 27.444,
+      "method_spread": 27.48,
       "position_scale": 0.5,
       "buy_signal_allowed": false,
       "sell_signal_allowed": false,
       "confidence_reasons": [
-        "방법 간 편차 27.444배",
+        "방법 간 편차 27.480배",
         "PER 유효 표본 0.7년 — 결측·적자 제외 후 4년 미만",
         "연간 ROE 이력 3개년 미만",
         "연간 ROE 흑자·적자 혼재 — 역사적 평균을 정상 수익으로 단정 불가"
       ],
       "zone": "OVERHEATED",
-      "gap_pct": 1744.9,
+      "gap_pct": 1863.3,
       "quality_gate_passed": true,
       "action_label": "⚠️ 신뢰도 LOW · OVERHEATED 참고용 — 밸류에이션 자동 매도 보류",
       "srim_mid": 277.29319094919447,
-      "per_band_mid": 7610.0,
+      "per_band_mid": 7620.0,
       "pbr_roe_fair_value": 490.0,
       "nav_sotp_mid": null
     }
@@ -25362,7 +25362,7 @@
   },
   "290650": {
     "company": "엘앤씨바이오",
-    "updated": "2026-12-26",
+    "updated": "2026-12-28",
     "score": 54,
     "sector": "기타",
     "breakdown": {
@@ -25402,21 +25402,21 @@
     "valuation": {
       "per": null,
       "per_txt": "",
-      "pbr": 2.97,
+      "pbr": 3.04,
       "pbr_txt": "",
-      "psr": 8.2,
+      "psr": 8.39,
       "psr_txt": "고평가 주의",
       "peg": null,
       "peg_txt": "",
       "tgt": 26000.0,
-      "upside": 46.6,
+      "upside": 43.2,
       "consensus_n": 1,
       "roe": -26.88
     },
     "valuation_engine": {
-      "fair_value": 23618.0,
-      "band_low": 14387.0,
-      "band_high": 34008.0,
+      "fair_value": 23617.0,
+      "band_low": 14399.0,
+      "band_high": 33999.0,
       "confidence": "LOW",
       "method_spread": null,
       "position_scale": 1.0,
@@ -25426,7 +25426,7 @@
         "평가 방법 1개 — 교차 검증 불가"
       ],
       "zone": "ACCUMULATE",
-      "gap_pct": -24.9,
+      "gap_pct": -23.1,
       "quality_gate_passed": true,
       "action_label": "PSR 단독 평가 · ACCUMULATE 참고용 — 자동 매수·매도 보류",
       "srim_mid": null,
@@ -30703,7 +30703,7 @@
   },
   "317450": {
     "company": "명인제약",
-    "updated": "2026-12-26",
+    "updated": "2026-12-28",
     "score": 66,
     "sector": "바이오",
     "breakdown": {
@@ -30741,7 +30741,7 @@
       "exec_count": 31
     },
     "valuation": {
-      "per": 6.92,
+      "per": 6.9,
       "per_txt": "저평가",
       "pbr": 0.76,
       "pbr_txt": "저평가",
@@ -30755,26 +30755,26 @@
       "roe": 11.0
     },
     "valuation_engine": {
-      "fair_value": 64485.0,
-      "band_low": 43275.0,
+      "fair_value": 64472.0,
+      "band_low": 43250.0,
       "band_high": 109192.0,
       "confidence": "LOW",
-      "method_spread": 2.523,
+      "method_spread": 2.525,
       "position_scale": 0.5,
       "buy_signal_allowed": true,
       "sell_signal_allowed": false,
       "confidence_reasons": [
-        "방법 간 편차 2.523배",
+        "방법 간 편차 2.525배",
         "PER 유효 표본 0.7년 — 결측·적자 제외 후 4년 미만",
         "PSR 유효 표본 0.7년 — 4년 미만",
         "연간 ROE 이력 3개년 미만"
       ],
-      "zone": "ACCUMULATE",
-      "gap_pct": -32.7,
+      "zone": "VALUE",
+      "gap_pct": -32.9,
       "quality_gate_passed": true,
-      "action_label": "1차 매수 존 (목표비중 33%까지) · ⚠️ 신뢰도 LOW(편차 2.5배) → 목표비중 50%로 축소 매수",
+      "action_label": "2차 매수 존 (목표비중 67%까지) · ⚠️ 신뢰도 LOW(편차 2.5배) → 목표비중 50%로 축소 매수",
       "srim_mid": 85694.68253117154,
-      "per_band_mid": 43275.0,
+      "per_band_mid": 43250.0,
       "pbr_roe_fair_value": 109192.0,
       "nav_sotp_mid": null
     }
