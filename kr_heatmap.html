@@ -2119,12 +2119,56 @@ async function renderDeriv(){
   dvDrawPnl(document.getElementById('dvPnl'), P);
 }
 function gotoMacro(){ VIEW = 'heatmap'; US_HM = 'MACRO'; renderAll(); }
+/* 미국 PCE 물가 확산 (2026-12-24 사용자) — data_collector/pce_breadth, us_liquidity.json의 pce */
+const PCE_L = [['1개월','#ef4444',1],['3개월','#F57C00',2],['6개월','#1e88e5',3],['12개월','#8e44ad',4]];
+let PCE_CH = null, PCE_YR = 3, PCE_OFF = {};
+function pceCard(P){
+  if (!P) return '';
+  const a = P.rows[P.rows.length-1], b = P.rows[P.rows.length-2], sg = (v, k) => (v > 0 ? '+' : '')+v.toFixed(k);
+  const tb = (t, L) => '<div><div style="font-size:13px;font-weight:600;margin-bottom:4px">'+t+'</div><table class="data" style="font-size:12.5px;width:100%"><thead><tr><th class="l">품목</th><th>한 달</th><th>1년</th></tr></thead><tbody>'+
+    L.map(r => '<tr><td class="l">'+esc(r[0])+'</td><td style="color:var('+(r[1] >= 0 ? '--up' : '--down')+')">'+sg(r[1],2)+'%</td><td>'+(r[2] == null ? '—' : sg(r[2],1)+'%')+'</td></tr>').join('')+'</tbody></table></div>';
+  return '<div class="card" id="pceCard"><h3 style="margin:0 0 4px;font-size:15px">미국 물가는 얼마나 넓게 오르나 — PCE 품목 확산'+
+      '<span class="mut" style="font-weight:400;font-size:12px"> '+P.last.slice(0,4)+'년 '+(+P.last.slice(5))+'월분 · 미국 경제분석국(BEA) · hugusk 집계</span></h3>'+
+    '<div style="font-size:13px;color:var(--ink-1);margin-bottom:8px">소비 품목 '+P.n+'개 중 <b>1년으로 환산해 3% 넘게 오른 품목의 비중</b>. 50%를 넘으면 절반 이상이 빠르게 오르는 중</div>'+
+    '<div id="pceLeg" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px">'+PCE_L.map(([n, c, i]) =>
+      '<div data-i="'+i+'" role="button" tabindex="0" style="cursor:pointer;border:1px solid var(--grid);border-radius:8px;padding:8px 10px"><div style="font-size:12px;color:var(--ink-2)"><span style="display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;background:'+c+'"></span> 최근 '+n+'</div>'+
+      '<div style="font-size:18px;font-weight:700;color:var(--ink-1);font-variant-numeric:tabular-nums"><span class="v">'+a[i].toFixed(1)+'%</span></div><div class="mut" style="font-size:11.5px">전달 '+b[i].toFixed(1)+'% ('+sg(a[i]-b[i],1)+'%p)</div></div>').join('')+'</div>'+
+    '<div class="chips" id="pceYr" style="margin:10px 0 0">'+[[3,'3년'],[10,'10년'],[99,'1960년부터']].map(([y, t]) => '<span class="chip'+(y === PCE_YR ? ' on' : '')+'" data-y="'+y+'">'+t+'</span>').join('')+
+      '<span class="mut" id="pceAt" style="font-size:12px;margin-left:6px"></span></div>'+
+    '<div id="pceChart" style="height:280px;margin:6px 0"></div>'+
+    '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:14px">'+tb((+P.last.slice(5))+'월에 많이 오른 품목', P.up)+tb((+P.last.slice(5))+'월에 많이 내린 품목', P.dn)+'</div>'+
+    '<div class="sec-note" style="margin-top:8px">1개월 선은 한 달 변화를 1년으로 환산해 가장 빠르지만 많이 흔들리고, 12개월 선은 느리지만 흐름이 뚜렷합니다. 위 칸을 누르면 그 선을 켜고 끕니다 · '+
+      '품목은 클리블랜드 연준 중앙값 PCE 목록(비영리단체 순지출 제외), 품목마다 같은 무게 · 지금 품목 목록을 과거에도 그대로 써서 1990년대 이전은 품목 수가 적습니다(1960년 177개) · 과거 값은 나중에 수정된 최신본</div></div>';
+}
+function drawPce(P){
+  const el = document.getElementById('pceChart'); if (!P || !el) return;
+  if (PCE_CH){ try { PCE_CH.remove(); } catch(e){} }
+  const R = PCE_YR > 50 ? P.rows : P.rows.slice(-12*PCE_YR), t = r => r[0]+'-01';
+  const c = PCE_CH = LWC.createChart(el, Object.assign(smChartOpts(), {localization:{locale:'ko-KR', timeFormatter:x => typeof x === 'string' ? x.slice(0,7) : x.year+'-'+String(x.month).padStart(2,'0')}}));
+  let base = null;
+  PCE_L.forEach(([n, col, i]) => { const s = c.addSeries(LWC.LineSeries, {color:col, lineWidth:i === 4 ? 2.4 : 1.6, visible:!PCE_OFF[i], priceLineVisible:false, lastValueVisible:true,
+      priceFormat:{type:'custom', formatter:v => v.toFixed(1)+'%'}});
+    s.setData(R.filter(r => r[i] != null).map(r => ({time:t(r), value:r[i]})));
+    if (!PCE_OFF[i] && !base) base = s; });
+  if (base) base.createPriceLine({price:50, color:cssVar('--ink-3'), lineWidth:1, lineStyle:2, axisLabelVisible:false, title:'절반'});
+  const by = {}; P.rows.forEach(r => by[t(r)] = r);
+  c.subscribeCrosshairMove(e => { const x = e.time, k = x && (typeof x === 'string' ? x : x.year+'-'+String(x.month).padStart(2,'0')+'-01'), r = by[k];
+    document.getElementById('pceAt').textContent = r ? r[0]+' · '+PCE_L.map(([n, , i]) => n+' '+(r[i] == null ? '—' : r[i].toFixed(1)+'%')).join(' · ') : ''; });
+  c.timeScale().fitContent();
+  document.querySelectorAll('#pceYr .chip').forEach(h => h.onclick = () => { PCE_YR = +h.dataset.y;
+    document.querySelectorAll('#pceYr .chip').forEach(x => x.classList.toggle('on', x === h)); drawPce(P); });
+  document.querySelectorAll('#pceLeg [data-i]').forEach(h => { const i = +h.dataset.i; h.style.opacity = PCE_OFF[i] ? .4 : 1;
+    h.setAttribute('aria-pressed',String(!PCE_OFF[i]));
+    h.onkeydown = e => { if (e.key==='Enter'||e.key===' '){e.preventDefault(); h.click();} };
+    h.onclick = () => { PCE_OFF[i] = !PCE_OFF[i]; drawPce(P); }; });
+}
+
 async function renderMacro(){
   const box = document.getElementById('macroBox');
   const q = await loadUsLiq();
   if (!q || !q.summary){ box.innerHTML = '<div class="card"><div class="sec-note">유동성 데이터가 아직 없습니다.</div></div>'; return; }
-  box.innerHTML = macroPanel(q);
-  drawUsLiqChart(q, 'macro');
+  box.innerHTML = macroPanel(q) + pceCard(q.pce);
+  drawUsLiqChart(q, 'macro'); drawPce(q.pce);
   const uf = await loadUsFlow(); if (uf) drawUsFlowAgg(uf);
 }
 
