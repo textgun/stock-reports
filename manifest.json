@@ -17473,5 +17473,26 @@
     "hope_pts": 23,
     "residual_pts": 0,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2026-12-29",
+    "filename": "004170_신세계/2026-12-29_신세계_004170.html",
+    "company": "신세계",
+    "ticker": "004170",
+    "score": 52,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 9,
+      "weakness": 23,
+      "opportunity": 6,
+      "threat": 14
+    },
+    "reality_score": 34,
+    "hope_score": 17,
+    "reality_pts": 37,
+    "hope_pts": 15,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
