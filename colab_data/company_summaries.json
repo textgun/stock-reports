@@ -2,7 +2,7 @@
   "005930": {
     "company": "삼성전자",
     "sector": "반도체",
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "score": 66,
     "breakdown": {
       "strength": 25,
@@ -42,9 +42,9 @@
     },
     "extra": {
       "employees": null,
-      "top_shareholder": "삼성생명보험㈜ 8.51%",
-      "ceo": "전영현·노태문",
-      "exec_count": 9
+      "top_shareholder": null,
+      "ceo": null,
+      "exec_count": null
     },
     "valuation": {
       "per": 5.55,
@@ -63,7 +63,7 @@
     "valuation_engine": {
       "fair_value": 119512.0,
       "band_low": 49049.0,
-      "band_high": 223823.0,
+      "band_high": 223903.0,
       "confidence": "LOW",
       "method_spread": 2.182,
       "position_scale": 0.5,
