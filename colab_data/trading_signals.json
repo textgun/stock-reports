@@ -2,7 +2,7 @@
   "date": "2026-12-31",
   "year": 2026,
   "quarter": 3,
-  "generated_at": "2026-12-31T09:31:34.042908",
+  "generated_at": "2026-12-31T14:30:59.321723",
   "config": {
     "buy_threshold": 65,
     "max_positions": 3,
@@ -80,7 +80,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:31:10.093127",
+      "generated_at": "2026-12-31T14:30:40.083684",
       "consecutive_drops": 0,
       "rs20": 11.94,
       "sector_leader": true,
@@ -91,9 +91,130 @@
         "of": 29,
         "as_of": "2026-12-30"
       }
+    },
+    {
+      "ticker": "068270",
+      "strategy": "momentum",
+      "name": "셀트리온",
+      "sector": "바이오",
+      "score": 66,
+      "adj_score": 66.6,
+      "score_delta": 2.0,
+      "delta_source": "history",
+      "rating": "BUY",
+      "rating_original": "BUY",
+      "phase_adjusted": false,
+      "financial_ok": true,
+      "breakdown": {
+        "financial": 22,
+        "momentum": 44
+      },
+      "reality_score": 37,
+      "reality_pct": 37,
+      "reality_pts": 22,
+      "hope_score": 32,
+      "hope_pct": 32,
+      "hope_pts": 41,
+      "residual_pts": 3,
+      "quadrant": "현실·기대 모두 강함  🟢🟢",
+      "position_pct": 11.02,
+      "amount_krw": 3306000,
+      "rsi": 63.38,
+      "rsi_label": "중립 (63.4)",
+      "adr_signal": "caution",
+      "adr_desc": "ADR 소진율 96% — 주의 (↑3.6% / ADR 3.7%)",
+      "adr_factor": 0.541,
+      "momentum_3m": 27.19,
+      "momentum_6m": 31.89,
+      "obv": {
+        "status": "confirmed",
+        "reason": null,
+        "bars": 420,
+        "short_window": 20,
+        "long_window": 60,
+        "obv_change_20": 70436.0,
+        "obv_change_60": 6233710.0,
+        "obv_above_ema20": true,
+        "price_breakout": true,
+        "obv_breakout": true,
+        "price_breakdown": false,
+        "obv_breakdown": false
+      },
+      "vix_downgraded": false,
+      "generated_at": "2026-12-31T14:30:38.845327",
+      "consecutive_drops": 0,
+      "rs20": 6.53,
+      "sector_heat": {
+        "sector": "바이오",
+        "temp": 75.7,
+        "rank": 5,
+        "of": 29,
+        "as_of": "2026-12-30"
+      }
     }
   ],
-  "momentum_buy": [],
+  "momentum_buy": [
+    {
+      "ticker": "068270",
+      "strategy": "momentum",
+      "name": "셀트리온",
+      "sector": "바이오",
+      "score": 66,
+      "adj_score": 66.6,
+      "score_delta": 2.0,
+      "delta_source": "history",
+      "rating": "BUY",
+      "rating_original": "BUY",
+      "phase_adjusted": false,
+      "financial_ok": true,
+      "breakdown": {
+        "financial": 22,
+        "momentum": 44
+      },
+      "reality_score": 37,
+      "reality_pct": 37,
+      "reality_pts": 22,
+      "hope_score": 32,
+      "hope_pct": 32,
+      "hope_pts": 41,
+      "residual_pts": 3,
+      "quadrant": "현실·기대 모두 강함  🟢🟢",
+      "position_pct": 11.02,
+      "amount_krw": 3306000,
+      "rsi": 63.38,
+      "rsi_label": "중립 (63.4)",
+      "adr_signal": "caution",
+      "adr_desc": "ADR 소진율 96% — 주의 (↑3.6% / ADR 3.7%)",
+      "adr_factor": 0.541,
+      "momentum_3m": 27.19,
+      "momentum_6m": 31.89,
+      "obv": {
+        "status": "confirmed",
+        "reason": null,
+        "bars": 420,
+        "short_window": 20,
+        "long_window": 60,
+        "obv_change_20": 70436.0,
+        "obv_change_60": 6233710.0,
+        "obv_above_ema20": true,
+        "price_breakout": true,
+        "obv_breakout": true,
+        "price_breakdown": false,
+        "obv_breakdown": false
+      },
+      "vix_downgraded": false,
+      "generated_at": "2026-12-31T14:30:38.845327",
+      "consecutive_drops": 0,
+      "rs20": 6.53,
+      "sector_heat": {
+        "sector": "바이오",
+        "temp": 75.7,
+        "rank": 5,
+        "of": 29,
+        "as_of": "2026-12-30"
+      }
+    }
+  ],
   "watchlist": [
     {
       "ticker": "402340",
@@ -144,7 +265,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:30:41.730524",
+      "generated_at": "2026-12-31T14:30:12.252533",
       "consecutive_drops": 0,
       "momentum_downgraded": true,
       "sector_heat": {
@@ -204,7 +325,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:30:56.162160",
+      "generated_at": "2026-12-31T14:30:26.297314",
       "consecutive_drops": 0,
       "momentum_downgraded": true,
       "sector_heat": {
@@ -264,7 +385,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:31:07.623509",
+      "generated_at": "2026-12-31T14:30:37.535991",
       "consecutive_drops": 1,
       "momentum_downgraded": true,
       "sector_heat": {
@@ -324,7 +445,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:30:39.649676",
+      "generated_at": "2026-12-31T14:30:10.205709",
       "consecutive_drops": 0,
       "rsi_downgraded": true,
       "sector_heat": {
@@ -384,7 +505,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:31:11.325345",
+      "generated_at": "2026-12-31T14:30:41.337668",
       "consecutive_drops": 0,
       "momentum_downgraded": true,
       "sector_heat": {
@@ -444,7 +565,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:30:49.952343",
+      "generated_at": "2026-12-31T14:30:20.267177",
       "consecutive_drops": 0,
       "momentum_downgraded": true,
       "sector_heat": {
@@ -504,7 +625,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:31:13.855867",
+      "generated_at": "2026-12-31T14:30:43.784988",
       "consecutive_drops": 0,
       "momentum_downgraded": true,
       "sector_heat": {
@@ -564,7 +685,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:31:12.682708",
+      "generated_at": "2026-12-31T14:30:42.543113",
       "consecutive_drops": 0,
       "momentum_downgraded": true,
       "sector_heat": {
@@ -624,72 +745,13 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:31:15.199974",
+      "generated_at": "2026-12-31T14:30:45.018350",
       "consecutive_drops": 0,
       "momentum_downgraded": true,
       "sector_heat": {
         "sector": "지주사",
         "temp": 24.5,
         "rank": 24,
-        "of": 29,
-        "as_of": "2026-12-30"
-      }
-    },
-    {
-      "ticker": "068270",
-      "strategy": "momentum",
-      "name": "셀트리온",
-      "sector": "바이오",
-      "score": 64,
-      "adj_score": 64.0,
-      "score_delta": 0.0,
-      "delta_source": "history",
-      "rating": "HOLD",
-      "rating_original": "HOLD",
-      "phase_adjusted": false,
-      "financial_ok": true,
-      "breakdown": {
-        "financial": 22,
-        "momentum": 42
-      },
-      "reality_score": 37,
-      "reality_pct": 37,
-      "reality_pts": 22,
-      "hope_score": 30,
-      "hope_pct": 30,
-      "hope_pts": 39,
-      "residual_pts": 3,
-      "quadrant": "현실·기대 모두 강함  🟢🟢",
-      "position_pct": 0.0,
-      "amount_krw": 0,
-      "rsi": null,
-      "rsi_label": "N/A",
-      "adr_signal": "skip",
-      "adr_desc": "",
-      "adr_factor": 0.541,
-      "momentum_3m": 27.19,
-      "momentum_6m": 31.89,
-      "obv": {
-        "status": "confirmed",
-        "reason": null,
-        "bars": 420,
-        "short_window": 20,
-        "long_window": 60,
-        "obv_change_20": 70436.0,
-        "obv_change_60": 6233710.0,
-        "obv_above_ema20": true,
-        "price_breakout": true,
-        "obv_breakout": true,
-        "price_breakdown": false,
-        "obv_breakdown": false
-      },
-      "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:31:08.839701",
-      "consecutive_drops": 0,
-      "sector_heat": {
-        "sector": "바이오",
-        "temp": 75.7,
-        "rank": 5,
         "of": 29,
         "as_of": "2026-12-30"
       }
@@ -743,7 +805,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:31:00.327325",
+      "generated_at": "2026-12-31T14:30:30.290232",
       "consecutive_drops": 0,
       "sector_heat": {
         "sector": "지주사",
@@ -802,7 +864,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:31:02.353053",
+      "generated_at": "2026-12-31T14:30:32.211839",
       "consecutive_drops": 0,
       "sector_heat": {
         "sector": "반도체 소부장",
@@ -861,7 +923,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:31:16.388764",
+      "generated_at": "2026-12-31T14:30:46.190340",
       "consecutive_drops": 0,
       "sector_heat": {
         "sector": "은행",
@@ -920,7 +982,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:31:18.841408",
+      "generated_at": "2026-12-31T14:30:48.612789",
       "consecutive_drops": 1,
       "sector_heat": {
         "sector": "바이오",
@@ -979,7 +1041,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:30:45.875166",
+      "generated_at": "2026-12-31T14:30:16.264130",
       "consecutive_drops": 0,
       "sector_heat": {
         "sector": "반도체 소부장",
@@ -1038,7 +1100,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:31:17.631761",
+      "generated_at": "2026-12-31T14:30:47.414033",
       "consecutive_drops": 0,
       "sector_heat": {
         "sector": "전력기기",
@@ -1097,7 +1159,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:31:20.079766",
+      "generated_at": "2026-12-31T14:30:49.835010",
       "consecutive_drops": 0,
       "sector_heat": {
         "sector": "통신",
@@ -1156,7 +1218,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:30:54.083545",
+      "generated_at": "2026-12-31T14:30:24.276100",
       "consecutive_drops": 0,
       "sector_heat": {
         "sector": "화장품",
@@ -1215,7 +1277,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:31:03.611719",
+      "generated_at": "2026-12-31T14:30:33.393714",
       "consecutive_drops": 1,
       "deferral": true,
       "deferral_day": 1,
@@ -1277,7 +1339,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:30:58.244048",
+      "generated_at": "2026-12-31T14:30:28.260862",
       "consecutive_drops": 0,
       "sector_heat": {
         "sector": "금융",
@@ -1336,7 +1398,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:30:52.015397",
+      "generated_at": "2026-12-31T14:30:22.319764",
       "consecutive_drops": 0,
       "sector_heat": {
         "sector": "방산",
@@ -1395,7 +1457,7 @@
         "obv_breakdown": true
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:30:47.880739",
+      "generated_at": "2026-12-31T14:30:18.232387",
       "consecutive_drops": 0,
       "deferral": true,
       "deferral_day": 1,
@@ -1457,7 +1519,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:30:43.728994",
+      "generated_at": "2026-12-31T14:30:14.248354",
       "consecutive_drops": 0,
       "sector_heat": {
         "sector": "반도체 소부장",
@@ -1516,7 +1578,7 @@
         "obv_breakdown": false
       },
       "vix_downgraded": false,
-      "generated_at": "2026-12-31T09:31:05.605239",
+      "generated_at": "2026-12-31T14:30:35.343776",
       "consecutive_drops": 2,
       "deferral": true,
       "deferral_day": 1,
@@ -1565,7 +1627,7 @@
       "rsi": null,
       "momentum_3m": -40.08,
       "momentum_6m": -31.84,
-      "generated_at": "2026-12-31T09:31:29.015408",
+      "generated_at": "2026-12-31T14:30:58.272452",
       "sector_heat": {
         "sector": "전력기기",
         "temp": 69.6,
