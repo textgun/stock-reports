@@ -63700,6 +63700,17 @@
           "opportunity": 3,
           "threat": 14
         }
+      },
+      {
+        "date": "2026-12-31",
+        "total_score": 27,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 3,
+          "weakness": 7,
+          "opportunity": 3,
+          "threat": 14
+        }
       }
     ]
   },
@@ -135570,6 +135581,17 @@
           "opportunity": 10,
           "threat": 17
         }
+      },
+      {
+        "date": "2026-12-31",
+        "total_score": 43,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 4,
+          "weakness": 10,
+          "opportunity": 9,
+          "threat": 20
+        }
       }
     ]
   },
@@ -138824,6 +138846,17 @@
           "strength": 17,
           "weakness": 8,
           "opportunity": 12,
+          "threat": 17
+        }
+      },
+      {
+        "date": "2026-12-31",
+        "total_score": 52,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 17,
+          "weakness": 8,
+          "opportunity": 10,
           "threat": 17
         }
       }
