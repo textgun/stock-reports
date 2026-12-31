@@ -45,6 +45,22 @@ a.btn { display:inline-block; text-decoration:none; line-height:1.7; }
   padding:8px 14px; cursor:pointer; border-bottom:2px solid transparent; }
 .tabs button.on { color:var(--ink-1); font-weight:650; border-bottom-color:var(--accent); }
 .view { display:none; } .view.on { display:block; }
+/* 통합 페이지: 프레임 탭에서 바깥 스크롤은 잠그고 내용만 스크롤. 메뉴는 언제나 누를 수 있게 유지. */
+.pgframe{display:block;width:100%;height:100%;border:1px solid var(--grid);border-radius:12px;background:var(--surface-1)}
+body.framed{height:100vh;height:100dvh;overflow:hidden}
+body.framed .wrap{height:100%;display:flex;flex-direction:column;padding-bottom:8px}
+body.framed .wrap>*{flex:none}
+body.framed .wrap>.view.on{flex:1 1 0;min-height:0}
+body.framed footer{display:none}
+body.framed.tight header.page{display:none}
+body.framed.tight .wrap{padding-top:6px}
+@media(max-width:700px){
+ body.framed .wrap{padding:8px 0 0}
+ body.framed header.page,body.framed #main-tabs{padding-left:8px;padding-right:8px}
+ body.framed #main-tabs{margin-bottom:0}
+ body.framed.tight .wrap{padding-top:0}
+ .pgframe{border:0;border-radius:0}
+}
 
 .kpis { display:flex; gap:26px; flex-wrap:wrap; margin:0 0 18px; }
 .kpi .lab { font-size:12px; color:var(--ink-3); }
@@ -335,13 +351,11 @@ header.page h1 .sep{color:var(--ink-3);font-weight:400}
 </div>
 
 <div class="view on" id="v-kr">
-  <iframe id="kr-frame" style="width:100%; height:calc(100vh - 165px); min-height:600px;
-    border:1px solid var(--grid); border-radius:12px; background:var(--surface-1)"></iframe>
+  <iframe id="kr-frame" class="pgframe" title="KR 스크리너"></iframe>
 </div>
 
 <div class="view" id="v-industry">
-  <iframe id="ind-frame" style="width:100%; height:calc(100vh - 165px); min-height:600px;
-    border:1px solid var(--grid); border-radius:12px; background:var(--surface-1)"></iframe>
+  <iframe id="ind-frame" class="pgframe" title="산업데이터"></iframe>
 </div>
 
 <div class="view" id="v-dash">
@@ -566,6 +580,18 @@ $('#theme-btn').onclick = () => {
 };
 
 /* ── 탭 ──────────────────────────────────────── */
+function syncFramed(){
+  const fr=document.querySelector('.view.on > .pgframe');
+  document.body.classList.toggle('framed',!!fr);
+  let y=0, room=0;
+  try { if(fr){ const w=fr.contentWindow,d=w.document.documentElement; y=w.scrollY;room=d.scrollHeight-w.innerHeight; } } catch(e){}
+  const tight=document.body.classList.contains('tight');
+  document.body.classList.toggle('tight',!!fr&&(tight?y>4:y>80&&room>500));
+}
+document.querySelectorAll('.pgframe').forEach(fr=>fr.addEventListener('load',()=>{
+  try{fr.contentWindow.addEventListener('scroll',syncFramed,{passive:true});}catch(e){}
+  syncFramed();
+}));
 function loadKrFrame() {
   const fr = $('#kr-frame');
   // ?embed=1 — KR 스크리너가 자체 헤더(제목·테마버튼)를 숨긴다. 바깥 제목과 겹치기 때문이며,
@@ -583,6 +609,7 @@ document.querySelectorAll('#main-tabs button').forEach(b => b.onclick = () => {
   $('#v-'+b.dataset.v).classList.add('on');
   if (b.dataset.v === 'kr') loadKrFrame();
   if (b.dataset.v === 'industry') loadIndFrame();
+  syncFramed();
 });
 document.querySelectorAll('#sub-tabs button').forEach(b => b.onclick = () => {
   document.querySelectorAll('#sub-tabs button').forEach(x => x.classList.toggle('on', x===b));
@@ -1945,7 +1972,7 @@ const SM_PANES = [
   {k:'rsline', l:'RS선(벤치대비)', on:true}, {k:'macd', l:'MACD'}, {k:'stoch', l:'스토캐스틱'},
   {k:'fng', l:'바닥권지수(F&G)'},
 ];
-const smSel = {ov:{}, pn:{}, period:'all'};
+const smSel = {ov:{}, pn:{}, period:'126'};
 SM_OVERLAYS.forEach(o=>smSel.ov[o.k]=!!o.on); SM_PANES.forEach(o=>smSel.pn[o.k]=!!o.on);
 let smBars=[], smChart=null, SM_HIST={}, SM_META=null, smMkt='KOSPI', smCode=null;
 const smVar = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
@@ -2847,6 +2874,7 @@ if (qp.get('embed') === '1') {
 }
 if (qp.get('trend')) { document.querySelector('#main-tabs button[data-v="dash"]')?.click(); gotoTrend(qp.get('trend')); }
 if ($('#v-kr').classList.contains('on')) loadKrFrame();
+syncFramed();
 const wq = new URLSearchParams(location.search).get('wq');
 if (wq) { document.querySelector('#main-tabs button[data-v="dash"]')?.click(); gotoWeights(wq); }
 const hm = location.hash.match(/^#etf=([0-9A-Za-z]{6})/);
