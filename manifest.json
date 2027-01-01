@@ -23353,5 +23353,26 @@
     "hope_pts": 44,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "086520_에코프로/2027-01-02_에코프로_086520.html",
+    "company": "에코프로",
+    "ticker": "086520",
+    "score": 23,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 11/30)",
+    "breakdown": {
+      "strength": 0,
+      "weakness": 11,
+      "opportunity": 9,
+      "threat": 3
+    },
+    "reality_score": 11,
+    "hope_score": 12,
+    "reality_pts": 12,
+    "hope_pts": 11,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 불량  ⚫"
   }
 ]
