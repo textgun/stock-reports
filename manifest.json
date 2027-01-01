@@ -23836,5 +23836,26 @@
     "hope_pts": 26,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "098460_고영/2027-01-02_고영_098460.html",
+    "company": "고영",
+    "ticker": "098460",
+    "score": 64,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 23,
+      "weakness": 17,
+      "opportunity": 11,
+      "threat": 13
+    },
+    "reality_score": 37,
+    "hope_score": 26,
+    "reality_pts": 41,
+    "hope_pts": 23,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
