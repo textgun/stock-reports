@@ -20119,5 +20119,26 @@
     "hope_pts": 28,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "009830_한화솔루션/2027-01-02_한화솔루션_009830.html",
+    "company": "한화솔루션",
+    "ticker": "009830",
+    "score": 41,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 14/30)",
+    "breakdown": {
+      "strength": 6,
+      "weakness": 8,
+      "opportunity": 10,
+      "threat": 17
+    },
+    "reality_score": 17,
+    "hope_score": 25,
+    "reality_pts": 19,
+    "hope_pts": 22,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
