@@ -21022,5 +21022,26 @@
     "hope_pts": 20,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "027410_BGF/2027-01-02_BGF_027410.html",
+    "company": "BGF",
+    "ticker": "027410",
+    "score": 71,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 15,
+      "weakness": 16,
+      "opportunity": 15,
+      "threat": 25
+    },
+    "reality_score": 33,
+    "hope_score": 39,
+    "reality_pts": 37,
+    "hope_pts": 34,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
