@@ -22219,5 +22219,26 @@
     "hope_pts": 16,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "053160_프리엠스/2027-01-02_프리엠스_053160.html",
+    "company": "프리엠스",
+    "ticker": "053160",
+    "score": 32,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 18/30)",
+    "breakdown": {
+      "strength": 4,
+      "weakness": 14,
+      "opportunity": 1,
+      "threat": 13
+    },
+    "reality_score": 19,
+    "hope_score": 12,
+    "reality_pts": 21,
+    "hope_pts": 11,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 약함  🔴"
   }
 ]
