@@ -22450,5 +22450,26 @@
     "hope_pts": 11,
     "residual_pts": 0,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "061090_세나테크놀로지/2027-01-02_세나테크놀로지_061090.html",
+    "company": "세나테크놀로지",
+    "ticker": "061090",
+    "score": 52,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 27/30)",
+    "breakdown": {
+      "strength": 16,
+      "weakness": 11,
+      "opportunity": 8,
+      "threat": 17
+    },
+    "reality_score": 29,
+    "hope_score": 22,
+    "reality_pts": 32,
+    "hope_pts": 20,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
