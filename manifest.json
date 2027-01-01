@@ -21841,5 +21841,26 @@
     "hope_pts": 16,
     "residual_pts": 0,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "041830_인바디/2027-01-02_인바디_041830.html",
+    "company": "인바디",
+    "ticker": "041830",
+    "score": 65,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 14,
+      "opportunity": 10,
+      "threat": 16
+    },
+    "reality_score": 39,
+    "hope_score": 24,
+    "reality_pts": 43,
+    "hope_pts": 22,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
