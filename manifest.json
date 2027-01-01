@@ -23185,5 +23185,26 @@
     "hope_pts": 7,
     "residual_pts": 0,
     "quadrant": "현실 강함 / 기대 약함  🟡"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "081660_미스토홀딩스/2027-01-02_미스토홀딩스_081660.html",
+    "company": "미스토홀딩스",
+    "ticker": "081660",
+    "score": 58,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 14,
+      "weakness": 17,
+      "opportunity": 5,
+      "threat": 22
+    },
+    "reality_score": 33,
+    "hope_score": 24,
+    "reality_pts": 36,
+    "hope_pts": 22,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
