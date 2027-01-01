@@ -17788,5 +17788,26 @@
     "hope_pts": 7,
     "residual_pts": 0,
     "quadrant": "현실 강함 / 기대 약함  🟡"
+  },
+  {
+    "date": "2027-01-01",
+    "filename": "214450_파마리서치/2027-01-01_파마리서치_214450.html",
+    "company": "파마리서치",
+    "ticker": "214450",
+    "score": 71,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 17,
+      "opportunity": 15,
+      "threat": 14
+    },
+    "reality_score": 42,
+    "hope_score": 28,
+    "reality_pts": 46,
+    "hope_pts": 25,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
