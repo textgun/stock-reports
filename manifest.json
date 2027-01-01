@@ -21421,5 +21421,26 @@
     "hope_pts": 10,
     "residual_pts": 0,
     "quadrant": "현실 강함 / 기대 약함  🟡"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "034730_SK/2027-01-02_SK_034730.html",
+    "company": "SK",
+    "ticker": "034730",
+    "score": 71,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 28,
+      "weakness": 13,
+      "opportunity": 9,
+      "threat": 21
+    },
+    "reality_score": 42,
+    "hope_score": 28,
+    "reality_pts": 46,
+    "hope_pts": 25,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
