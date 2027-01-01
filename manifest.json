@@ -21169,5 +21169,26 @@
     "hope_pts": 28,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "030200_케이티/2027-01-02_케이티_030200.html",
+    "company": "케이티",
+    "ticker": "030200",
+    "score": 51,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 21/25)",
+    "breakdown": {
+      "strength": 7,
+      "weakness": 14,
+      "opportunity": 11,
+      "threat": 19
+    },
+    "reality_score": 29,
+    "hope_score": 23,
+    "reality_pts": 26,
+    "hope_pts": 25,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
