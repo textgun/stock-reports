@@ -22828,5 +22828,26 @@
     "hope_pts": 36,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "069080_웹젠/2027-01-02_웹젠_069080.html",
+    "company": "웹젠",
+    "ticker": "069080",
+    "score": 56,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 29/30)",
+    "breakdown": {
+      "strength": 10,
+      "weakness": 19,
+      "opportunity": 11,
+      "threat": 16
+    },
+    "reality_score": 30,
+    "hope_score": 26,
+    "reality_pts": 33,
+    "hope_pts": 23,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
