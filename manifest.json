@@ -21568,5 +21568,26 @@
     "hope_pts": 19,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "036460_한국가스공사/2027-01-02_한국가스공사_036460.html",
+    "company": "한국가스공사",
+    "ticker": "036460",
+    "score": 62,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 27/30)",
+    "breakdown": {
+      "strength": 13,
+      "weakness": 14,
+      "opportunity": 15,
+      "threat": 20
+    },
+    "reality_score": 29,
+    "hope_score": 33,
+    "reality_pts": 32,
+    "hope_pts": 30,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
