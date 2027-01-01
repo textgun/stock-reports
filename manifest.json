@@ -19678,5 +19678,26 @@
     "hope_pts": 33,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "006340_대원전선/2027-01-02_대원전선_006340.html",
+    "company": "대원전선",
+    "ticker": "006340",
+    "score": 58,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 15,
+      "weakness": 24,
+      "opportunity": 9,
+      "threat": 10
+    },
+    "reality_score": 36,
+    "hope_score": 21,
+    "reality_pts": 39,
+    "hope_pts": 19,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
