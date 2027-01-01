@@ -22324,5 +22324,26 @@
     "hope_pts": 32,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "055550_신한지주/2027-01-02_신한지주_055550.html",
+    "company": "신한지주",
+    "ticker": "055550",
+    "score": 61,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 19,
+      "weakness": 15,
+      "opportunity": 8,
+      "threat": 19
+    },
+    "reality_score": 35,
+    "hope_score": 25,
+    "reality_pts": 38,
+    "hope_pts": 23,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
