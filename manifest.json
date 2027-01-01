@@ -19153,5 +19153,26 @@
     "hope_pts": 44,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "004000_롯데정밀화학/2027-01-02_롯데정밀화학_004000.html",
+    "company": "롯데정밀화학",
+    "ticker": "004000",
+    "score": 59,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 29/30)",
+    "breakdown": {
+      "strength": 10,
+      "weakness": 19,
+      "opportunity": 5,
+      "threat": 25
+    },
+    "reality_score": 31,
+    "hope_score": 27,
+    "reality_pts": 35,
+    "hope_pts": 24,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
