@@ -21127,5 +21127,26 @@
     "hope_pts": 32,
     "residual_pts": 0,
     "quadrant": "현실·기대 모두 강함  🟢🟢"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "029780_삼성카드/2027-01-02_삼성카드_029780.html",
+    "company": "삼성카드",
+    "ticker": "029780",
+    "score": 60,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 27/30)",
+    "breakdown": {
+      "strength": 12,
+      "weakness": 15,
+      "opportunity": 16,
+      "threat": 17
+    },
+    "reality_score": 29,
+    "hope_score": 31,
+    "reality_pts": 32,
+    "hope_pts": 28,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
