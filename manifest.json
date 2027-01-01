@@ -20182,5 +20182,26 @@
     "hope_pts": 20,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "010130_고려아연/2027-01-02_고려아연_010130.html",
+    "company": "고려아연",
+    "ticker": "010130",
+    "score": 41,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 21/30)",
+    "breakdown": {
+      "strength": 9,
+      "weakness": 12,
+      "opportunity": 8,
+      "threat": 12
+    },
+    "reality_score": 20,
+    "hope_score": 21,
+    "reality_pts": 22,
+    "hope_pts": 19,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
