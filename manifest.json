@@ -20392,5 +20392,26 @@
     "hope_pts": 29,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "011790_SKC/2027-01-02_SKC_011790.html",
+    "company": "SKC",
+    "ticker": "011790",
+    "score": 25,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 11/30)",
+    "breakdown": {
+      "strength": 3,
+      "weakness": 8,
+      "opportunity": 10,
+      "threat": 4
+    },
+    "reality_score": 12,
+    "hope_score": 12,
+    "reality_pts": 14,
+    "hope_pts": 11,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 불량  ⚫"
   }
 ]
