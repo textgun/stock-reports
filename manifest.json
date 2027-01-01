@@ -20203,5 +20203,26 @@
     "hope_pts": 19,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "010140_삼성중공업/2027-01-02_삼성중공업_010140.html",
+    "company": "삼성중공업",
+    "ticker": "010140",
+    "score": 66,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 18,
+      "weakness": 11,
+      "opportunity": 19,
+      "threat": 18
+    },
+    "reality_score": 40,
+    "hope_score": 28,
+    "reality_pts": 34,
+    "hope_pts": 32,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
