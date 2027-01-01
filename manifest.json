@@ -22513,5 +22513,26 @@
     "hope_pts": 32,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "064290_인텍플러스/2027-01-02_인텍플러스_064290.html",
+    "company": "인텍플러스",
+    "ticker": "064290",
+    "score": 69,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 13,
+      "weakness": 25,
+      "opportunity": 17,
+      "threat": 14
+    },
+    "reality_score": 39,
+    "hope_score": 29,
+    "reality_pts": 43,
+    "hope_pts": 26,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
