@@ -22681,5 +22681,26 @@
     "hope_pts": 22,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "066970_엘앤에프/2027-01-02_엘앤에프_066970.html",
+    "company": "엘앤에프",
+    "ticker": "066970",
+    "score": 12,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 1/30)",
+    "breakdown": {
+      "strength": 0,
+      "weakness": 1,
+      "opportunity": 7,
+      "threat": 4
+    },
+    "reality_score": 1,
+    "hope_score": 12,
+    "reality_pts": 1,
+    "hope_pts": 11,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 불량  ⚫"
   }
 ]
