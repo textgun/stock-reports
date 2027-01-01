@@ -21400,5 +21400,26 @@
     "hope_pts": 23,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "034230_파라다이스/2027-01-02_파라다이스_034230.html",
+    "company": "파라다이스",
+    "ticker": "034230",
+    "score": 61,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 20,
+      "weakness": 28,
+      "opportunity": 9,
+      "threat": 4
+    },
+    "reality_score": 40,
+    "hope_score": 14,
+    "reality_pts": 51,
+    "hope_pts": 10,
+    "residual_pts": 0,
+    "quadrant": "현실 강함 / 기대 약함  🟡"
   }
 ]
