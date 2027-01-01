@@ -20602,5 +20602,26 @@
     "hope_pts": 25,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "014620_성광벤드/2027-01-02_성광벤드_014620.html",
+    "company": "성광벤드",
+    "ticker": "014620",
+    "score": 31,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 6/30)",
+    "breakdown": {
+      "strength": 2,
+      "weakness": 4,
+      "opportunity": 7,
+      "threat": 18
+    },
+    "reality_score": 8,
+    "hope_score": 24,
+    "reality_pts": 9,
+    "hope_pts": 22,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
