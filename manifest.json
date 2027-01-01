@@ -23080,5 +23080,26 @@
     "hope_pts": 25,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "078930_GS/2027-01-02_GS_078930.html",
+    "company": "GS",
+    "ticker": "078930",
+    "score": 77,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 21,
+      "weakness": 24,
+      "opportunity": 13,
+      "threat": 19
+    },
+    "reality_score": 46,
+    "hope_score": 30,
+    "reality_pts": 51,
+    "hope_pts": 26,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
