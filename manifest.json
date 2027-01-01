@@ -17767,5 +17767,26 @@
     "hope_pts": 29,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-01",
+    "filename": "263750_펄어비스/2027-01-01_펄어비스_263750.html",
+    "company": "펄어비스",
+    "ticker": "263750",
+    "score": 48,
+    "rating": "WATCH",
+    "rating_label": "관찰",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 15,
+      "opportunity": 4,
+      "threat": 4
+    },
+    "reality_score": 37,
+    "hope_score": 8,
+    "reality_pts": 41,
+    "hope_pts": 7,
+    "residual_pts": 0,
+    "quadrant": "현실 강함 / 기대 약함  🟡"
   }
 ]
