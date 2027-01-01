@@ -21589,5 +21589,26 @@
     "hope_pts": 30,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "036530_SNT홀딩스/2027-01-02_SNT홀딩스_036530.html",
+    "company": "SNT홀딩스",
+    "ticker": "036530",
+    "score": 49,
+    "rating": "WATCH",
+    "rating_label": "관찰",
+    "breakdown": {
+      "strength": 11,
+      "weakness": 21,
+      "opportunity": 3,
+      "threat": 14
+    },
+    "reality_score": 31,
+    "hope_score": 16,
+    "reality_pts": 36,
+    "hope_pts": 13,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
