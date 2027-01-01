@@ -21484,5 +21484,26 @@
     "hope_pts": 15,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "035420_NAVER/2027-01-02_NAVER_035420.html",
+    "company": "NAVER",
+    "ticker": "035420",
+    "score": 53,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 24/25)",
+    "breakdown": {
+      "strength": 12,
+      "weakness": 12,
+      "opportunity": 13,
+      "threat": 16
+    },
+    "reality_score": 31,
+    "hope_score": 23,
+    "reality_pts": 28,
+    "hope_pts": 25,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
