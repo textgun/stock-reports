@@ -20686,5 +20686,26 @@
     "hope_pts": 23,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "015760_한국전력공사/2027-01-02_한국전력공사_015760.html",
+    "company": "한국전력공사",
+    "ticker": "015760",
+    "score": 48,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 22/30)",
+    "breakdown": {
+      "strength": 8,
+      "weakness": 14,
+      "opportunity": 7,
+      "threat": 19
+    },
+    "reality_score": 24,
+    "hope_score": 24,
+    "reality_pts": 26,
+    "hope_pts": 22,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
