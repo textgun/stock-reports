@@ -27049,5 +27049,26 @@
     "hope_pts": 20,
     "residual_pts": 6,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "375500_DL이앤씨/2027-01-02_DL이앤씨_375500.html",
+    "company": "DL이앤씨",
+    "ticker": "375500",
+    "score": 44,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 19/30)",
+    "breakdown": {
+      "strength": 8,
+      "weakness": 11,
+      "opportunity": 11,
+      "threat": 14
+    },
+    "reality_score": 22,
+    "hope_score": 22,
+    "reality_pts": 24,
+    "hope_pts": 20,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
