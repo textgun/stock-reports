@@ -26755,5 +26755,26 @@
     "hope_pts": 29,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "328130_루닛/2027-01-02_루닛_328130.html",
+    "company": "루닛",
+    "ticker": "328130",
+    "score": 34,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 12/30)",
+    "breakdown": {
+      "strength": 7,
+      "weakness": 5,
+      "opportunity": 19,
+      "threat": 3
+    },
+    "reality_score": 11,
+    "hope_score": 24,
+    "reality_pts": 12,
+    "hope_pts": 22,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
