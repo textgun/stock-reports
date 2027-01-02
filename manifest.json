@@ -24277,5 +24277,26 @@
     "hope_pts": 21,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "118000_메타케어/2027-01-02_메타케어_118000.html",
+    "company": "메타케어",
+    "ticker": "118000",
+    "score": 48,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 16/18)",
+    "breakdown": {
+      "strength": 9,
+      "weakness": 7,
+      "opportunity": 6,
+      "threat": 26
+    },
+    "reality_score": 31,
+    "hope_score": 20,
+    "reality_pts": 22,
+    "hope_pts": 26,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
