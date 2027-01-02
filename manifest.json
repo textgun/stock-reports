@@ -24361,5 +24361,26 @@
     "hope_pts": 21,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "122640_예스티/2027-01-02_예스티_122640.html",
+    "company": "예스티",
+    "ticker": "122640",
+    "score": 78,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 16,
+      "opportunity": 18,
+      "threat": 19
+    },
+    "reality_score": 41,
+    "hope_score": 37,
+    "reality_pts": 45,
+    "hope_pts": 33,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
