@@ -24235,5 +24235,26 @@
     "hope_pts": 26,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "115500_케이씨에스/2027-01-02_케이씨에스_115500.html",
+    "company": "케이씨에스",
+    "ticker": "115500",
+    "score": 54,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 18,
+      "weakness": 9,
+      "opportunity": 18,
+      "threat": 9
+    },
+    "reality_score": 34,
+    "hope_score": 22,
+    "reality_pts": 27,
+    "hope_pts": 27,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
