@@ -3999,6 +3999,17 @@
           "opportunity": 5,
           "threat": 15
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 66,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 21,
+          "opportunity": 5,
+          "threat": 15
+        }
       }
     ]
   },
@@ -4724,6 +4735,17 @@
           "opportunity": 13,
           "threat": 24
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 61,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 18,
+          "weakness": 10,
+          "opportunity": 9,
+          "threat": 24
+        }
       }
     ]
   },
@@ -5268,6 +5290,17 @@
           "opportunity": 7,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 48,
+        "rating_code": "WATCH",
+        "breakdown": {
+          "strength": 16,
+          "weakness": 8,
+          "opportunity": 7,
+          "threat": 17
+        }
       }
     ]
   },
@@ -5667,6 +5700,17 @@
           "strength": 18,
           "weakness": 11,
           "opportunity": 17,
+          "threat": 18
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 66,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 18,
+          "weakness": 11,
+          "opportunity": 19,
           "threat": 18
         }
       }
@@ -6515,6 +6559,17 @@
           "opportunity": 7,
           "threat": 10
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 57,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 24,
+          "weakness": 17,
+          "opportunity": 8,
+          "threat": 8
+        }
       }
     ]
   },
@@ -7223,6 +7278,17 @@
           "weakness": 19,
           "opportunity": 9,
           "threat": 18
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 64,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 16,
+          "weakness": 19,
+          "opportunity": 7,
+          "threat": 22
         }
       }
     ]
@@ -8802,6 +8868,17 @@
           "opportunity": 7,
           "threat": 12
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 66,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 26,
+          "weakness": 20,
+          "opportunity": 8,
+          "threat": 12
+        }
       }
     ]
   },
@@ -10050,6 +10127,17 @@
           "opportunity": 14,
           "threat": 18
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 58,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 18,
+          "weakness": 7,
+          "opportunity": 15,
+          "threat": 18
+        }
       }
     ]
   },
@@ -11078,6 +11166,17 @@
           "opportunity": 6,
           "threat": 19
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 69,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 18,
+          "weakness": 26,
+          "opportunity": 6,
+          "threat": 19
+        }
       }
     ]
   },
@@ -11460,6 +11559,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 64,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 21,
+          "opportunity": 15,
+          "threat": 3
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 64,
         "rating_code": "HOLD",
         "breakdown": {
@@ -13332,6 +13442,17 @@
           "opportunity": 12,
           "threat": 22
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 58,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 11,
+          "weakness": 15,
+          "opportunity": 10,
+          "threat": 22
+        }
       }
     ]
   },
@@ -13644,6 +13765,17 @@
           "weakness": 11,
           "opportunity": 18,
           "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 59,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 20,
+          "weakness": 11,
+          "opportunity": 14,
+          "threat": 14
         }
       }
     ]
@@ -14000,6 +14132,17 @@
           "strength": 16,
           "weakness": 25,
           "opportunity": 20,
+          "threat": 15
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 77,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 16,
+          "weakness": 25,
+          "opportunity": 21,
           "threat": 15
         }
       }
@@ -15662,6 +15805,17 @@
           "opportunity": 9,
           "threat": 12
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 60,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 22,
+          "weakness": 17,
+          "opportunity": 9,
+          "threat": 12
+        }
       }
     ]
   },
@@ -15974,6 +16128,17 @@
           "weakness": 25,
           "opportunity": 10,
           "threat": 4
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 58,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 22,
+          "weakness": 25,
+          "opportunity": 9,
+          "threat": 2
         }
       }
     ]
@@ -16667,6 +16832,17 @@
           "opportunity": 5,
           "threat": 16
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 54,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 9,
+          "opportunity": 5,
+          "threat": 15
+        }
       }
     ]
   },
@@ -16989,6 +17165,17 @@
           "strength": 8,
           "weakness": 8,
           "opportunity": 15,
+          "threat": 19
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 48,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 8,
+          "weakness": 8,
+          "opportunity": 13,
           "threat": 19
         }
       }
@@ -17461,6 +17648,17 @@
       },
       {
         "date": "2026-12-30",
+        "total_score": 81,
+        "rating_code": "STRONG_BUY",
+        "breakdown": {
+          "strength": 16,
+          "weakness": 15,
+          "opportunity": 27,
+          "threat": 23
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 81,
         "rating_code": "STRONG_BUY",
         "breakdown": {
@@ -18194,6 +18392,17 @@
           "opportunity": 11,
           "threat": 7
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 52,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 15,
+          "opportunity": 5,
+          "threat": 7
+        }
       }
     ]
   },
@@ -18671,6 +18880,17 @@
           "weakness": 23,
           "opportunity": 6,
           "threat": 12
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 55,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 12,
+          "weakness": 23,
+          "opportunity": 6,
+          "threat": 14
         }
       }
     ]
@@ -20860,6 +21080,17 @@
           "opportunity": 15,
           "threat": 10
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 45,
+        "rating_code": "WATCH",
+        "breakdown": {
+          "strength": 9,
+          "weakness": 12,
+          "opportunity": 14,
+          "threat": 10
+        }
       }
     ]
   },
@@ -21771,6 +22002,17 @@
           "weakness": 20,
           "opportunity": 10,
           "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 63,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 23,
+          "weakness": 20,
+          "opportunity": 5,
+          "threat": 15
         }
       }
     ]
@@ -24954,6 +25196,17 @@
           "opportunity": 18,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 79,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 20,
+          "weakness": 25,
+          "opportunity": 17,
+          "threat": 17
+        }
       }
     ]
   },
@@ -25311,6 +25564,17 @@
           "opportunity": 15,
           "threat": 11
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 45,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 12,
+          "weakness": 7,
+          "opportunity": 14,
+          "threat": 12
+        }
       }
     ]
   },
@@ -25616,6 +25880,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 42,
+        "rating_code": "WATCH",
+        "breakdown": {
+          "strength": 23,
+          "weakness": 15,
+          "opportunity": 2,
+          "threat": 2
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 42,
         "rating_code": "WATCH",
         "breakdown": {
@@ -25957,6 +26232,17 @@
           "strength": 11,
           "weakness": 7,
           "opportunity": 22,
+          "threat": 11
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 53,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 11,
+          "weakness": 7,
+          "opportunity": 24,
           "threat": 11
         }
       }
@@ -26676,6 +26962,17 @@
       },
       {
         "date": "2026-12-30",
+        "total_score": 49,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 0,
+          "weakness": 15,
+          "opportunity": 11,
+          "threat": 23
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 49,
         "rating_code": "AVOID",
         "breakdown": {
@@ -28625,6 +28922,17 @@
           "opportunity": 12,
           "threat": 15
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 63,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 23,
+          "weakness": 15,
+          "opportunity": 10,
+          "threat": 15
+        }
       }
     ]
   },
@@ -29510,6 +29818,17 @@
           "opportunity": 15,
           "threat": 16
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 53,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 12,
+          "weakness": 12,
+          "opportunity": 13,
+          "threat": 16
+        }
       }
     ]
   },
@@ -29876,6 +30195,17 @@
           "strength": 25,
           "weakness": 15,
           "opportunity": 4,
+          "threat": 5
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 50,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 15,
+          "opportunity": 5,
           "threat": 5
         }
       }
@@ -30257,6 +30587,17 @@
           "opportunity": 8,
           "threat": 19
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 47,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 7,
+          "weakness": 14,
+          "opportunity": 8,
+          "threat": 18
+        }
       }
     ]
   },
@@ -30535,6 +30876,17 @@
           "strength": 4,
           "weakness": 27,
           "opportunity": 6,
+          "threat": 15
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 49,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 4,
+          "weakness": 27,
+          "opportunity": 3,
           "threat": 15
         }
       }
@@ -30838,6 +31190,17 @@
           "weakness": 11,
           "opportunity": 5,
           "threat": 18
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 64,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 11,
+          "opportunity": 9,
+          "threat": 19
         }
       }
     ]
@@ -31218,6 +31581,17 @@
           "opportunity": 8,
           "threat": 14
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 52,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 16,
+          "weakness": 15,
+          "opportunity": 7,
+          "threat": 14
+        }
       }
     ]
   },
@@ -31523,6 +31897,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 58,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 9,
+          "weakness": 25,
+          "opportunity": 8,
+          "threat": 16
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 58,
         "rating_code": "HOLD",
         "breakdown": {
@@ -31877,6 +32262,17 @@
           "opportunity": 9,
           "threat": 13
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 69,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 23,
+          "opportunity": 10,
+          "threat": 11
+        }
       }
     ]
   },
@@ -32171,6 +32567,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 30,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 4,
+          "weakness": 5,
+          "opportunity": 11,
+          "threat": 10
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 30,
         "rating_code": "AVOID",
         "breakdown": {
@@ -32849,6 +33256,17 @@
           "opportunity": 9,
           "threat": 15
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 72,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 25,
+          "opportunity": 9,
+          "threat": 13
+        }
       }
     ]
   },
@@ -33151,6 +33569,17 @@
           "opportunity": 9,
           "threat": 25
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 52,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 10,
+          "weakness": 7,
+          "opportunity": 7,
+          "threat": 28
+        }
       }
     ]
   },
@@ -33418,6 +33847,17 @@
           "strength": 4,
           "weakness": 14,
           "opportunity": 3,
+          "threat": 13
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 32,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 4,
+          "weakness": 14,
+          "opportunity": 1,
           "threat": 13
         }
       }
@@ -35155,6 +35595,17 @@
       },
       {
         "date": "2026-12-30",
+        "total_score": 54,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 12,
+          "opportunity": 5,
+          "threat": 12
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 54,
         "rating_code": "HOLD",
         "breakdown": {
@@ -37071,6 +37522,17 @@
           "opportunity": 9,
           "threat": 7
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 50,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 9,
+          "opportunity": 9,
+          "threat": 7
+        }
       }
     ]
   },
@@ -38949,6 +39411,17 @@
       },
       {
         "date": "2027-01-01",
+        "total_score": 62,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 24,
+          "weakness": 19,
+          "opportunity": 5,
+          "threat": 14
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 62,
         "rating_code": "HOLD",
         "breakdown": {
@@ -41827,6 +42300,17 @@
           "opportunity": 6,
           "threat": 18
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 55,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 11,
+          "weakness": 18,
+          "opportunity": 7,
+          "threat": 19
+        }
       }
     ]
   },
@@ -43722,6 +44206,17 @@
           "strength": 19,
           "weakness": 15,
           "opportunity": 10,
+          "threat": 19
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 61,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 19,
+          "weakness": 15,
+          "opportunity": 8,
           "threat": 19
         }
       }
@@ -45621,6 +46116,17 @@
           "opportunity": 15,
           "threat": 15
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 67,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 22,
+          "weakness": 18,
+          "opportunity": 12,
+          "threat": 15
+        }
       }
     ]
   },
@@ -47122,6 +47628,17 @@
           "opportunity": 24,
           "threat": 18
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 64,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 18,
+          "weakness": 4,
+          "opportunity": 24,
+          "threat": 18
+        }
       }
     ]
   },
@@ -48238,6 +48755,17 @@
           "opportunity": 20,
           "threat": 18
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 63,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 18,
+          "weakness": 7,
+          "opportunity": 20,
+          "threat": 18
+        }
       }
     ]
   },
@@ -48517,6 +49045,17 @@
           "weakness": 16,
           "opportunity": 11,
           "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 41,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 2,
+          "weakness": 16,
+          "opportunity": 9,
+          "threat": 14
         }
       }
     ]
@@ -49120,6 +49659,17 @@
           "strength": 23,
           "weakness": 10,
           "opportunity": 8,
+          "threat": 22
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 61,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 23,
+          "weakness": 10,
+          "opportunity": 6,
           "threat": 22
         }
       }
@@ -51011,6 +51561,17 @@
       },
       {
         "date": "2027-01-01",
+        "total_score": 69,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 26,
+          "weakness": 18,
+          "opportunity": 6,
+          "threat": 19
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 69,
         "rating_code": "BUY",
         "breakdown": {
@@ -52916,6 +53477,17 @@
           "opportunity": 13,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 58,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 8,
+          "weakness": 20,
+          "opportunity": 13,
+          "threat": 17
+        }
       }
     ]
   },
@@ -53372,6 +53944,17 @@
           "opportunity": 7,
           "threat": 14
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 55,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 8,
+          "opportunity": 10,
+          "threat": 12
+        }
       }
     ]
   },
@@ -53696,6 +54279,17 @@
           "opportunity": 6,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 57,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 11,
+          "opportunity": 6,
+          "threat": 15
+        }
       }
     ]
   },
@@ -53986,6 +54580,17 @@
           "weakness": 12,
           "opportunity": 9,
           "threat": 12
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 55,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 24,
+          "weakness": 12,
+          "opportunity": 9,
+          "threat": 10
         }
       }
     ]
@@ -55056,6 +55661,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 36,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 10,
+          "weakness": 1,
+          "opportunity": 11,
+          "threat": 14
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 36,
         "rating_code": "AVOID",
         "breakdown": {
@@ -60958,6 +61574,17 @@
           "opportunity": 15,
           "threat": 14
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 56,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 12,
+          "weakness": 18,
+          "opportunity": 12,
+          "threat": 14
+        }
       }
     ]
   },
@@ -62778,6 +63405,17 @@
           "opportunity": 8,
           "threat": 20
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 63,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 13,
+          "weakness": 22,
+          "opportunity": 8,
+          "threat": 20
+        }
       }
     ]
   },
@@ -63039,6 +63677,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 32,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 0,
+          "weakness": 11,
+          "opportunity": 4,
+          "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 32,
         "rating_code": "AVOID",
         "breakdown": {
@@ -63953,6 +64602,17 @@
           "opportunity": 3,
           "threat": 14
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 27,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 3,
+          "weakness": 7,
+          "opportunity": 3,
+          "threat": 14
+        }
       }
     ]
   },
@@ -64220,6 +64880,17 @@
           "strength": 0,
           "weakness": 5,
           "opportunity": 10,
+          "threat": 16
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 29,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 0,
+          "weakness": 5,
+          "opportunity": 8,
           "threat": 16
         }
       }
@@ -64612,6 +65283,17 @@
           "opportunity": 12,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 67,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 18,
+          "weakness": 21,
+          "opportunity": 13,
+          "threat": 15
+        }
       }
     ]
   },
@@ -64991,6 +65673,17 @@
           "opportunity": 6,
           "threat": 20
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 40,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 11,
+          "weakness": 6,
+          "opportunity": 5,
+          "threat": 18
+        }
       }
     ]
   },
@@ -65269,6 +65962,17 @@
           "strength": 26,
           "weakness": 14,
           "opportunity": 15,
+          "threat": 14
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 65,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 26,
+          "weakness": 14,
+          "opportunity": 11,
           "threat": 14
         }
       }
@@ -65606,6 +66310,17 @@
           "opportunity": 7,
           "threat": 8
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 33,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 8,
+          "weakness": 10,
+          "opportunity": 7,
+          "threat": 8
+        }
       }
     ]
   },
@@ -65922,6 +66637,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 50,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 8,
+          "weakness": 15,
+          "opportunity": 6,
+          "threat": 21
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 50,
         "rating_code": "AVOID",
         "breakdown": {
@@ -69073,6 +69799,17 @@
           "opportunity": 8,
           "threat": 4
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 61,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 20,
+          "weakness": 28,
+          "opportunity": 9,
+          "threat": 4
+        }
       }
     ]
   },
@@ -69666,6 +70403,17 @@
           "opportunity": 21,
           "threat": 14
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 79,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 21,
+          "weakness": 22,
+          "opportunity": 22,
+          "threat": 14
+        }
       }
     ]
   },
@@ -69955,6 +70703,17 @@
           "strength": 1,
           "weakness": 2,
           "opportunity": 8,
+          "threat": 26
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 38,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 1,
+          "weakness": 2,
+          "opportunity": 9,
           "threat": 26
         }
       }
@@ -70251,6 +71010,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 53,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 8,
+          "opportunity": 5,
+          "threat": 15
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 53,
         "rating_code": "HOLD",
         "breakdown": {
@@ -71144,6 +71914,17 @@
           "opportunity": 3,
           "threat": 2
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 35,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 4,
+          "opportunity": 4,
+          "threat": 2
+        }
       }
     ]
   },
@@ -71479,6 +72260,17 @@
           "opportunity": 7,
           "threat": 9
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 46,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 5,
+          "weakness": 24,
+          "opportunity": 8,
+          "threat": 9
+        }
       }
     ]
   },
@@ -71747,6 +72539,17 @@
           "weakness": 9,
           "opportunity": 10,
           "threat": 20
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 41,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 2,
+          "weakness": 9,
+          "opportunity": 13,
+          "threat": 17
         }
       }
     ]
@@ -72160,6 +72963,17 @@
           "opportunity": 18,
           "threat": 11
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 67,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 14,
+          "weakness": 25,
+          "opportunity": 17,
+          "threat": 11
+        }
       }
     ]
   },
@@ -72438,6 +73252,17 @@
           "strength": 16,
           "weakness": 21,
           "opportunity": 13,
+          "threat": 9
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 57,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 16,
+          "weakness": 21,
+          "opportunity": 11,
           "threat": 9
         }
       }
@@ -72720,6 +73545,17 @@
           "opportunity": 10,
           "threat": 18
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 47,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 17,
+          "weakness": 8,
+          "opportunity": 10,
+          "threat": 12
+        }
       }
     ]
   },
@@ -72978,6 +73814,17 @@
           "opportunity": 11,
           "threat": 12
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 54,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 18,
+          "weakness": 9,
+          "opportunity": 18,
+          "threat": 9
+        }
       }
     ]
   },
@@ -73235,6 +74082,17 @@
           "weakness": 9,
           "opportunity": 7,
           "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 38,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 2,
+          "weakness": 9,
+          "opportunity": 7,
+          "threat": 20
         }
       }
     ]
@@ -73505,6 +74363,17 @@
           "opportunity": 6,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 48,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 9,
+          "weakness": 16,
+          "opportunity": 6,
+          "threat": 17
+        }
       }
     ]
   },
@@ -73762,6 +74631,17 @@
           "weakness": 15,
           "opportunity": 9,
           "threat": 14
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 38,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 0,
+          "weakness": 15,
+          "opportunity": 6,
+          "threat": 17
         }
       }
     ]
@@ -74068,6 +74948,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 46,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 10,
+          "weakness": 16,
+          "opportunity": 12,
+          "threat": 8
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 46,
         "rating_code": "AVOID",
         "breakdown": {
@@ -75621,6 +76512,17 @@
           "opportunity": 15,
           "threat": 14
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 71,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 17,
+          "opportunity": 15,
+          "threat": 14
+        }
       }
     ]
   },
@@ -75967,6 +76869,17 @@
           "opportunity": 4,
           "threat": 14
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 65,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 19,
+          "opportunity": 7,
+          "threat": 14
+        }
       }
     ]
   },
@@ -76300,6 +77213,17 @@
           "strength": 13,
           "weakness": 7,
           "opportunity": 15,
+          "threat": 20
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 54,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 13,
+          "weakness": 7,
+          "opportunity": 14,
           "threat": 20
         }
       }
@@ -76703,6 +77627,17 @@
           "opportunity": 16,
           "threat": 0
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 26,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 6,
+          "weakness": 4,
+          "opportunity": 16,
+          "threat": 0
+        }
       }
     ]
   },
@@ -77058,6 +77993,17 @@
           "strength": 21,
           "weakness": 21,
           "opportunity": 9,
+          "threat": 4
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 58,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 21,
+          "weakness": 21,
+          "opportunity": 12,
           "threat": 4
         }
       }
@@ -77719,6 +78665,17 @@
           "opportunity": 6,
           "threat": 24
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 38,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 4,
+          "weakness": 4,
+          "opportunity": 6,
+          "threat": 24
+        }
       }
     ]
   },
@@ -78109,6 +79066,17 @@
           "opportunity": 15,
           "threat": 14
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 69,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 13,
+          "weakness": 25,
+          "opportunity": 17,
+          "threat": 14
+        }
       }
     ]
   },
@@ -78432,6 +79400,17 @@
           "weakness": 11,
           "opportunity": 9,
           "threat": 12
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 52,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 21,
+          "weakness": 11,
+          "opportunity": 9,
+          "threat": 11
         }
       }
     ]
@@ -78778,6 +79757,17 @@
           "weakness": 18,
           "opportunity": 12,
           "threat": 11
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 65,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 18,
+          "opportunity": 9,
+          "threat": 13
         }
       }
     ]
@@ -79136,6 +80126,17 @@
           "opportunity": 16,
           "threat": 13
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 66,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 20,
+          "weakness": 14,
+          "opportunity": 17,
+          "threat": 15
+        }
       }
     ]
   },
@@ -79438,6 +80439,17 @@
           "opportunity": 13,
           "threat": 15
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 53,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 7,
+          "weakness": 20,
+          "opportunity": 11,
+          "threat": 15
+        }
       }
     ]
   },
@@ -79706,6 +80718,17 @@
           "weakness": 20,
           "opportunity": 4,
           "threat": 12
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 45,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 4,
+          "weakness": 20,
+          "opportunity": 11,
+          "threat": 10
         }
       }
     ]
@@ -80669,6 +81692,17 @@
           "opportunity": 15,
           "threat": 6
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 43,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 14,
+          "weakness": 10,
+          "opportunity": 13,
+          "threat": 6
+        }
       }
     ]
   },
@@ -81596,6 +82630,17 @@
           "weakness": 21,
           "opportunity": 11,
           "threat": 12
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 55,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 15,
+          "weakness": 21,
+          "opportunity": 8,
+          "threat": 11
         }
       }
     ]
@@ -82525,6 +83570,17 @@
           "opportunity": 7,
           "threat": 19
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 38,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 0,
+          "weakness": 14,
+          "opportunity": 5,
+          "threat": 19
+        }
       }
     ]
   },
@@ -82794,6 +83850,17 @@
           "opportunity": 9,
           "threat": 11
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 62,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 26,
+          "weakness": 14,
+          "opportunity": 7,
+          "threat": 15
+        }
       }
     ]
   },
@@ -83044,6 +84111,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 52,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 8,
+          "weakness": 24,
+          "opportunity": 7,
+          "threat": 13
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 52,
         "rating_code": "HOLD",
         "breakdown": {
@@ -84002,6 +85080,17 @@
           "opportunity": 10,
           "threat": 20
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 55,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 17,
+          "weakness": 9,
+          "opportunity": 9,
+          "threat": 20
+        }
       }
     ]
   },
@@ -84554,6 +85643,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 38,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 2,
+          "weakness": 14,
+          "opportunity": 20,
+          "threat": 2
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 38,
         "rating_code": "AVOID",
         "breakdown": {
@@ -85436,6 +86536,17 @@
           "opportunity": 10,
           "threat": 8
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 47,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 19,
+          "weakness": 8,
+          "opportunity": 12,
+          "threat": 8
+        }
       }
     ]
   },
@@ -85725,6 +86836,17 @@
           "strength": 25,
           "weakness": 15,
           "opportunity": 14,
+          "threat": 19
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 72,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 15,
+          "opportunity": 13,
           "threat": 19
         }
       }
@@ -86095,6 +87217,17 @@
           "opportunity": 15,
           "threat": 19
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 56,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 12,
+          "weakness": 7,
+          "opportunity": 18,
+          "threat": 19
+        }
       }
     ]
   },
@@ -86378,6 +87511,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 61,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 14,
+          "weakness": 18,
+          "opportunity": 11,
+          "threat": 18
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 61,
         "rating_code": "HOLD",
         "breakdown": {
@@ -87314,6 +88458,17 @@
           "opportunity": 18,
           "threat": 27
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 66,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 9,
+          "weakness": 8,
+          "opportunity": 18,
+          "threat": 31
+        }
       }
     ]
   },
@@ -87630,6 +88785,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 65,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 17,
+          "weakness": 13,
+          "opportunity": 18,
+          "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 65,
         "rating_code": "BUY",
         "breakdown": {
@@ -89082,6 +90248,17 @@
           "opportunity": 10,
           "threat": 15
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 41,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 6,
+          "weakness": 8,
+          "opportunity": 10,
+          "threat": 17
+        }
       }
     ]
   },
@@ -89316,6 +90493,17 @@
           "strength": 6,
           "weakness": 10,
           "opportunity": 5,
+          "threat": 3
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 25,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 6,
+          "weakness": 10,
+          "opportunity": 6,
           "threat": 3
         }
       }
@@ -89618,6 +90806,17 @@
           "strength": 6,
           "weakness": 10,
           "opportunity": 11,
+          "threat": 18
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 44,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 6,
+          "weakness": 10,
+          "opportunity": 10,
           "threat": 18
         }
       }
@@ -89942,6 +91141,17 @@
           "strength": 23,
           "weakness": 24,
           "opportunity": 9,
+          "threat": 16
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 73,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 23,
+          "weakness": 24,
+          "opportunity": 10,
           "threat": 16
         }
       }
@@ -91115,6 +92325,17 @@
           "opportunity": 4,
           "threat": 15
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 64,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 19,
+          "weakness": 26,
+          "opportunity": 4,
+          "threat": 15
+        }
       }
     ]
   },
@@ -92143,6 +93364,17 @@
           "opportunity": 14,
           "threat": 21
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 61,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 12,
+          "weakness": 14,
+          "opportunity": 14,
+          "threat": 21
+        }
       }
     ]
   },
@@ -92703,6 +93935,17 @@
           "opportunity": 12,
           "threat": 5
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 49,
+        "rating_code": "WATCH",
+        "breakdown": {
+          "strength": 12,
+          "weakness": 21,
+          "opportunity": 11,
+          "threat": 5
+        }
       }
     ]
   },
@@ -93252,6 +94495,17 @@
           "opportunity": 11,
           "threat": 19
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 77,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 21,
+          "weakness": 24,
+          "opportunity": 13,
+          "threat": 19
+        }
       }
     ]
   },
@@ -93476,6 +94730,17 @@
           "weakness": 19,
           "opportunity": 10,
           "threat": 19
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 72,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 19,
+          "opportunity": 6,
+          "threat": 22
         }
       }
     ]
@@ -93916,6 +95181,17 @@
           "opportunity": 15,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 49,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 10,
+          "weakness": 7,
+          "opportunity": 15,
+          "threat": 17
+        }
       }
     ]
   },
@@ -94152,6 +95428,17 @@
           "opportunity": 16,
           "threat": 19
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 50,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 5,
+          "weakness": 8,
+          "opportunity": 16,
+          "threat": 21
+        }
       }
     ]
   },
@@ -94377,6 +95664,17 @@
           "opportunity": 14,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 56,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 6,
+          "weakness": 19,
+          "opportunity": 12,
+          "threat": 19
+        }
       }
     ]
   },
@@ -94578,6 +95876,17 @@
           "strength": 4,
           "weakness": 24,
           "opportunity": 12,
+          "threat": 10
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 51,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 4,
+          "weakness": 24,
+          "opportunity": 13,
           "threat": 10
         }
       }
@@ -94816,6 +96125,17 @@
           "opportunity": 9,
           "threat": 15
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 49,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 9,
+          "weakness": 12,
+          "opportunity": 7,
+          "threat": 21
+        }
       }
     ]
   },
@@ -95022,6 +96342,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 72,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 19,
+          "weakness": 20,
+          "opportunity": 18,
+          "threat": 15
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 72,
         "rating_code": "BUY",
         "breakdown": {
@@ -95288,6 +96619,17 @@
           "opportunity": 11,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 67,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 26,
+          "weakness": 18,
+          "opportunity": 9,
+          "threat": 14
+        }
       }
     ]
   },
@@ -95512,6 +96854,17 @@
           "weakness": 13,
           "opportunity": 7,
           "threat": 16
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 47,
+        "rating_code": "WATCH",
+        "breakdown": {
+          "strength": 14,
+          "weakness": 13,
+          "opportunity": 7,
+          "threat": 13
         }
       }
     ]
@@ -95781,6 +97134,17 @@
           "weakness": 18,
           "opportunity": 9,
           "threat": 22
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 72,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 29,
+          "weakness": 18,
+          "opportunity": 6,
+          "threat": 19
         }
       }
     ]
@@ -96095,6 +97459,17 @@
           "opportunity": 16,
           "threat": 21
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 61,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 13,
+          "weakness": 11,
+          "opportunity": 16,
+          "threat": 21
+        }
       }
     ]
   },
@@ -96318,6 +97693,17 @@
           "strength": 21,
           "weakness": 25,
           "opportunity": 13,
+          "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 74,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 21,
+          "weakness": 25,
+          "opportunity": 11,
           "threat": 17
         }
       }
@@ -97062,6 +98448,17 @@
           "opportunity": 16,
           "threat": 14
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 76,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 24,
+          "weakness": 22,
+          "opportunity": 16,
+          "threat": 14
+        }
       }
     ]
   },
@@ -97397,6 +98794,17 @@
           "opportunity": 17,
           "threat": 14
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 63,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 11,
+          "weakness": 19,
+          "opportunity": 18,
+          "threat": 15
+        }
       }
     ]
   },
@@ -97587,6 +98995,17 @@
           "strength": 10,
           "weakness": 9,
           "opportunity": 13,
+          "threat": 15
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 43,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 10,
+          "weakness": 9,
+          "opportunity": 9,
           "threat": 15
         }
       }
@@ -97834,6 +99253,17 @@
           "strength": 23,
           "weakness": 18,
           "opportunity": 13,
+          "threat": 16
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 68,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 23,
+          "weakness": 18,
+          "opportunity": 11,
           "threat": 16
         }
       }
@@ -98094,6 +99524,17 @@
           "opportunity": 9,
           "threat": 20
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 37,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 1,
+          "weakness": 8,
+          "opportunity": 8,
+          "threat": 20
+        }
       }
     ]
   },
@@ -98317,6 +99758,17 @@
           "strength": 28,
           "weakness": 13,
           "opportunity": 5,
+          "threat": 21
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 71,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 28,
+          "weakness": 13,
+          "opportunity": 9,
           "threat": 21
         }
       }
@@ -98610,6 +100062,17 @@
           "opportunity": 15,
           "threat": 15
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 57,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 11,
+          "weakness": 14,
+          "opportunity": 17,
+          "threat": 15
+        }
       }
     ]
   },
@@ -98866,6 +100329,17 @@
           "strength": 13,
           "weakness": 14,
           "opportunity": 18,
+          "threat": 20
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 62,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 13,
+          "weakness": 14,
+          "opportunity": 15,
           "threat": 20
         }
       }
@@ -99137,6 +100611,17 @@
           "opportunity": 9,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 71,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 20,
+          "weakness": 25,
+          "opportunity": 9,
+          "threat": 17
+        }
       }
     ]
   },
@@ -99371,6 +100856,17 @@
           "strength": 12,
           "weakness": 23,
           "opportunity": 10,
+          "threat": 6
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 47,
+        "rating_code": "WATCH",
+        "breakdown": {
+          "strength": 12,
+          "weakness": 23,
+          "opportunity": 6,
           "threat": 6
         }
       }
@@ -99631,6 +101127,17 @@
           "opportunity": 11,
           "threat": 11
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 52,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 6,
+          "weakness": 24,
+          "opportunity": 11,
+          "threat": 11
+        }
       }
     ]
   },
@@ -99848,6 +101355,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 65,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 18,
+          "weakness": 20,
+          "opportunity": 7,
+          "threat": 20
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 65,
         "rating_code": "BUY",
         "breakdown": {
@@ -100191,6 +101709,17 @@
           "opportunity": 7,
           "threat": 15
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 50,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 13,
+          "weakness": 17,
+          "opportunity": 5,
+          "threat": 15
+        }
       }
     ]
   },
@@ -100392,6 +101921,17 @@
           "strength": 14,
           "weakness": 17,
           "opportunity": 9,
+          "threat": 22
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 58,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 14,
+          "weakness": 17,
+          "opportunity": 5,
           "threat": 22
         }
       }
@@ -100644,6 +102184,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 70,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 23,
+          "weakness": 14,
+          "opportunity": 5,
+          "threat": 28
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 70,
         "rating_code": "BUY",
         "breakdown": {
@@ -101350,6 +102901,17 @@
           "opportunity": 10,
           "threat": 19
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 57,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 15,
+          "weakness": 14,
+          "opportunity": 9,
+          "threat": 19
+        }
       }
     ]
   },
@@ -101597,6 +103159,17 @@
           "opportunity": 15,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 49,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 3,
+          "weakness": 15,
+          "opportunity": 14,
+          "threat": 17
+        }
       }
     ]
   },
@@ -101832,6 +103405,17 @@
           "weakness": 17,
           "opportunity": 7,
           "threat": 16
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 64,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 23,
+          "weakness": 17,
+          "opportunity": 11,
+          "threat": 13
         }
       }
     ]
@@ -102090,6 +103674,17 @@
           "weakness": 9,
           "opportunity": 14,
           "threat": 20
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 49,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 9,
+          "weakness": 9,
+          "opportunity": 13,
+          "threat": 18
         }
       }
     ]
@@ -102426,6 +104021,17 @@
           "opportunity": 23,
           "threat": 10
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 59,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 13,
+          "weakness": 9,
+          "opportunity": 27,
+          "threat": 10
+        }
       }
     ]
   },
@@ -102605,6 +104211,17 @@
           "strength": 7,
           "weakness": 14,
           "opportunity": 20,
+          "threat": 18
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 57,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 7,
+          "weakness": 14,
+          "opportunity": 18,
           "threat": 18
         }
       }
@@ -102887,6 +104504,17 @@
           "opportunity": 17,
           "threat": 16
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 64,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 16,
+          "weakness": 17,
+          "opportunity": 17,
+          "threat": 14
+        }
       }
     ]
   },
@@ -103078,6 +104706,17 @@
           "weakness": 5,
           "opportunity": 5,
           "threat": 15
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 37,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 15,
+          "weakness": 5,
+          "opportunity": 5,
+          "threat": 12
         }
       }
     ]
@@ -103280,6 +104919,17 @@
           "strength": 0,
           "weakness": 7,
           "opportunity": 9,
+          "threat": 9
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 26,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 0,
+          "weakness": 7,
+          "opportunity": 10,
           "threat": 9
         }
       }
@@ -104698,6 +106348,17 @@
           "opportunity": 11,
           "threat": 18
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 51,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 15,
+          "weakness": 7,
+          "opportunity": 11,
+          "threat": 18
+        }
       }
     ]
   },
@@ -105228,6 +106889,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 70,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 15,
+          "weakness": 22,
+          "opportunity": 16,
+          "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 70,
         "rating_code": "BUY",
         "breakdown": {
@@ -106147,6 +107819,17 @@
           "opportunity": 7,
           "threat": 2
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 12,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 0,
+          "weakness": 1,
+          "opportunity": 7,
+          "threat": 4
+        }
       }
     ]
   },
@@ -106350,6 +108033,17 @@
           "opportunity": 14,
           "threat": 11
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 42,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 3,
+          "weakness": 14,
+          "opportunity": 14,
+          "threat": 11
+        }
       }
     ]
   },
@@ -106541,6 +108235,17 @@
           "weakness": 25,
           "opportunity": 14,
           "threat": 21
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 63,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 6,
+          "weakness": 25,
+          "opportunity": 12,
+          "threat": 20
         }
       }
     ]
@@ -106745,6 +108450,17 @@
           "opportunity": 12,
           "threat": 15
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 66,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 14,
+          "weakness": 25,
+          "opportunity": 12,
+          "threat": 15
+        }
       }
     ]
   },
@@ -106924,6 +108640,17 @@
           "strength": 15,
           "weakness": 9,
           "opportunity": 11,
+          "threat": 20
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 53,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 15,
+          "weakness": 9,
+          "opportunity": 9,
           "threat": 20
         }
       }
@@ -107151,6 +108878,17 @@
           "opportunity": 12,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 52,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 16,
+          "weakness": 11,
+          "opportunity": 8,
+          "threat": 17
+        }
       }
     ]
   },
@@ -107313,6 +109051,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 35,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 4,
+          "weakness": 5,
+          "opportunity": 12,
+          "threat": 14
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 35,
         "rating_code": "AVOID",
         "breakdown": {
@@ -107533,6 +109282,17 @@
           "strength": 4,
           "weakness": 10,
           "opportunity": 11,
+          "threat": 22
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 45,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 4,
+          "weakness": 10,
+          "opportunity": 9,
           "threat": 22
         }
       }
@@ -107758,6 +109518,17 @@
           "strength": 7,
           "weakness": 15,
           "opportunity": 22,
+          "threat": 4
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 47,
+        "rating_code": "WATCH",
+        "breakdown": {
+          "strength": 7,
+          "weakness": 15,
+          "opportunity": 21,
           "threat": 4
         }
       }
@@ -108501,6 +110272,17 @@
           "opportunity": 24,
           "threat": 26
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 61,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 9,
+          "weakness": 2,
+          "opportunity": 24,
+          "threat": 26
+        }
       }
     ]
   },
@@ -108704,6 +110486,17 @@
           "opportunity": 11,
           "threat": 19
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 52,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 7,
+          "weakness": 17,
+          "opportunity": 9,
+          "threat": 19
+        }
       }
     ]
   },
@@ -108883,6 +110676,17 @@
           "strength": 0,
           "weakness": 15,
           "opportunity": 9,
+          "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 37,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 0,
+          "weakness": 15,
+          "opportunity": 5,
           "threat": 17
         }
       }
@@ -109065,6 +110869,17 @@
           "weakness": 15,
           "opportunity": 5,
           "threat": 9
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 39,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 13,
+          "weakness": 15,
+          "opportunity": 5,
+          "threat": 6
         }
       }
     ]
@@ -109357,6 +111172,17 @@
           "opportunity": 8,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 60,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 20,
+          "weakness": 15,
+          "opportunity": 8,
+          "threat": 17
+        }
       }
     ]
   },
@@ -109536,6 +111362,17 @@
           "strength": 22,
           "weakness": 25,
           "opportunity": 12,
+          "threat": 22
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 78,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 22,
+          "weakness": 25,
+          "opportunity": 9,
           "threat": 22
         }
       }
@@ -110587,6 +112424,17 @@
           "opportunity": 12,
           "threat": 26
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 48,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 9,
+          "weakness": 7,
+          "opportunity": 6,
+          "threat": 26
+        }
       }
     ]
   },
@@ -110949,6 +112797,17 @@
           "opportunity": 20,
           "threat": 19
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 56,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 11,
+          "weakness": 6,
+          "opportunity": 20,
+          "threat": 19
+        }
       }
     ]
   },
@@ -111117,6 +112976,17 @@
           "strength": 4,
           "weakness": 21,
           "opportunity": 9,
+          "threat": 11
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 42,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 4,
+          "weakness": 21,
+          "opportunity": 6,
           "threat": 11
         }
       }
@@ -111289,6 +113159,17 @@
           "opportunity": 9,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 75,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 24,
+          "weakness": 25,
+          "opportunity": 9,
+          "threat": 17
+        }
       }
     ]
   },
@@ -111446,6 +113327,17 @@
           "strength": 13,
           "weakness": 18,
           "opportunity": 9,
+          "threat": 14
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 49,
+        "rating_code": "WATCH",
+        "breakdown": {
+          "strength": 13,
+          "weakness": 18,
+          "opportunity": 4,
           "threat": 14
         }
       }
@@ -111610,6 +113502,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 48,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 3,
+          "weakness": 22,
+          "opportunity": 6,
+          "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 48,
         "rating_code": "AVOID",
         "breakdown": {
@@ -111799,6 +113702,17 @@
           "opportunity": 11,
           "threat": 22
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 59,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 16,
+          "weakness": 15,
+          "opportunity": 6,
+          "threat": 22
+        }
       }
     ]
   },
@@ -111978,6 +113892,17 @@
           "strength": 9,
           "weakness": 7,
           "opportunity": 33,
+          "threat": 28
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 76,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 9,
+          "weakness": 7,
+          "opportunity": 32,
           "threat": 28
         }
       }
@@ -112172,6 +114097,17 @@
           "opportunity": 15,
           "threat": 12
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 59,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 20,
+          "weakness": 15,
+          "opportunity": 12,
+          "threat": 12
+        }
       }
     ]
   },
@@ -112351,6 +114287,17 @@
           "strength": 12,
           "weakness": 15,
           "opportunity": 17,
+          "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 60,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 12,
+          "weakness": 15,
+          "opportunity": 16,
           "threat": 17
         }
       }
@@ -112544,6 +114491,17 @@
           "weakness": 8,
           "opportunity": 10,
           "threat": 14
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 39,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 4,
+          "weakness": 8,
+          "opportunity": 10,
+          "threat": 17
         }
       }
     ]
@@ -112823,6 +114781,17 @@
           "strength": 20,
           "weakness": 25,
           "opportunity": 8,
+          "threat": 10
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 65,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 20,
+          "weakness": 25,
+          "opportunity": 10,
           "threat": 10
         }
       }
@@ -114077,6 +116046,17 @@
           "opportunity": 18,
           "threat": 15
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 68,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 20,
+          "weakness": 15,
+          "opportunity": 18,
+          "threat": 15
+        }
       }
     ]
   },
@@ -114250,6 +116230,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 48,
+        "rating_code": "WATCH",
+        "breakdown": {
+          "strength": 12,
+          "weakness": 7,
+          "opportunity": 20,
+          "threat": 9
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 48,
         "rating_code": "WATCH",
         "breakdown": {
@@ -114439,6 +116430,17 @@
           "opportunity": 18,
           "threat": 11
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 41,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 2,
+          "weakness": 12,
+          "opportunity": 14,
+          "threat": 13
+        }
       }
     ]
   },
@@ -114620,6 +116622,17 @@
           "opportunity": 3,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 45,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 7,
+          "weakness": 19,
+          "opportunity": 2,
+          "threat": 17
+        }
       }
     ]
   },
@@ -114789,6 +116802,17 @@
           "weakness": 19,
           "opportunity": 7,
           "threat": 22
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 59,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 10,
+          "weakness": 19,
+          "opportunity": 5,
+          "threat": 25
         }
       }
     ]
@@ -114970,6 +116994,17 @@
           "weakness": 11,
           "opportunity": 12,
           "threat": 22
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 60,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 15,
+          "weakness": 11,
+          "opportunity": 9,
+          "threat": 25
         }
       }
     ]
@@ -115614,6 +117649,17 @@
           "opportunity": 6,
           "threat": 13
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 41,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 8,
+          "weakness": 15,
+          "opportunity": 5,
+          "threat": 13
+        }
       }
     ]
   },
@@ -115795,6 +117841,17 @@
           "opportunity": 30,
           "threat": 13
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 65,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 12,
+          "weakness": 10,
+          "opportunity": 30,
+          "threat": 13
+        }
       }
     ]
   },
@@ -115963,6 +118020,17 @@
           "strength": 10,
           "weakness": 22,
           "opportunity": 15,
+          "threat": 20
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 63,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 10,
+          "weakness": 22,
+          "opportunity": 11,
           "threat": 20
         }
       }
@@ -116201,6 +118269,17 @@
           "opportunity": 30,
           "threat": 18
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 61,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 8,
+          "weakness": 9,
+          "opportunity": 26,
+          "threat": 18
+        }
       }
     ]
   },
@@ -116380,6 +118459,17 @@
           "strength": 3,
           "weakness": 8,
           "opportunity": 9,
+          "threat": 4
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 25,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 3,
+          "weakness": 8,
+          "opportunity": 10,
           "threat": 4
         }
       }
@@ -116563,6 +118653,17 @@
           "opportunity": 10,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 67,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 22,
+          "weakness": 15,
+          "opportunity": 10,
+          "threat": 20
+        }
       }
     ]
   },
@@ -116731,6 +118832,17 @@
           "strength": 12,
           "weakness": 9,
           "opportunity": 26,
+          "threat": 22
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 70,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 12,
+          "weakness": 9,
+          "opportunity": 27,
           "threat": 22
         }
       }
@@ -116923,6 +119035,17 @@
           "strength": 8,
           "weakness": 19,
           "opportunity": 12,
+          "threat": 25
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 62,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 8,
+          "weakness": 19,
+          "opportunity": 10,
           "threat": 25
         }
       }
@@ -117149,6 +119272,17 @@
           "weakness": 15,
           "opportunity": 22,
           "threat": 6
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 59,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 19,
+          "weakness": 15,
+          "opportunity": 16,
+          "threat": 9
         }
       }
     ]
@@ -117782,6 +119916,17 @@
           "opportunity": 14,
           "threat": 22
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 68,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 20,
+          "weakness": 10,
+          "opportunity": 16,
+          "threat": 22
+        }
       }
     ]
   },
@@ -117963,6 +120108,17 @@
           "opportunity": 6,
           "threat": 14
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 51,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 15,
+          "weakness": 14,
+          "opportunity": 8,
+          "threat": 14
+        }
       }
     ]
   },
@@ -118121,6 +120277,17 @@
           "weakness": 11,
           "opportunity": 7,
           "threat": 19
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 49,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 15,
+          "weakness": 11,
+          "opportunity": 7,
+          "threat": 16
         }
       }
     ]
@@ -118290,6 +120457,17 @@
           "strength": 19,
           "weakness": 18,
           "opportunity": 16,
+          "threat": 12
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 61,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 19,
+          "weakness": 18,
+          "opportunity": 12,
           "threat": 12
         }
       }
@@ -118462,6 +120640,17 @@
           "opportunity": 17,
           "threat": 15
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 66,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 24,
+          "weakness": 15,
+          "opportunity": 12,
+          "threat": 15
+        }
       }
     ]
   },
@@ -118632,6 +120821,17 @@
           "opportunity": 7,
           "threat": 28
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 75,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 21,
+          "weakness": 19,
+          "opportunity": 7,
+          "threat": 28
+        }
       }
     ]
   },
@@ -118789,6 +120989,17 @@
           "strength": 18,
           "weakness": 11,
           "opportunity": 14,
+          "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 55,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 18,
+          "weakness": 11,
+          "opportunity": 9,
           "threat": 17
         }
       }
@@ -118970,6 +121181,17 @@
           "strength": 6,
           "weakness": 6,
           "opportunity": 18,
+          "threat": 27
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 53,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 6,
+          "weakness": 6,
+          "opportunity": 14,
           "threat": 27
         }
       }
@@ -119756,6 +121978,17 @@
           "opportunity": 10,
           "threat": 20
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 65,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 18,
+          "weakness": 19,
+          "opportunity": 8,
+          "threat": 20
+        }
       }
     ]
   },
@@ -119929,6 +122162,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 52,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 6,
+          "weakness": 19,
+          "opportunity": 7,
+          "threat": 20
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 52,
         "rating_code": "AVOID",
         "breakdown": {
@@ -120904,6 +123148,17 @@
           "opportunity": 7,
           "threat": 22
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 68,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 20,
+          "weakness": 17,
+          "opportunity": 9,
+          "threat": 22
+        }
       }
     ]
   },
@@ -121083,6 +123338,17 @@
           "strength": 12,
           "weakness": 16,
           "opportunity": 14,
+          "threat": 20
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 60,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 12,
+          "weakness": 16,
+          "opportunity": 12,
           "threat": 20
         }
       }
@@ -121297,6 +123563,17 @@
           "strength": 24,
           "weakness": 18,
           "opportunity": 16,
+          "threat": 22
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 79,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 24,
+          "weakness": 18,
+          "opportunity": 15,
           "threat": 22
         }
       }
@@ -121672,6 +123949,17 @@
           "opportunity": 13,
           "threat": 10
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 66,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 17,
+          "weakness": 24,
+          "opportunity": 15,
+          "threat": 10
+        }
       }
     ]
   },
@@ -121840,6 +124128,17 @@
           "strength": 15,
           "weakness": 24,
           "opportunity": 15,
+          "threat": 15
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 68,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 15,
+          "weakness": 24,
+          "opportunity": 14,
           "threat": 15
         }
       }
@@ -122182,6 +124481,17 @@
           "opportunity": 11,
           "threat": 18
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 62,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 22,
+          "weakness": 13,
+          "opportunity": 9,
+          "threat": 18
+        }
       }
     ]
   },
@@ -122385,6 +124695,17 @@
           "opportunity": 9,
           "threat": 18
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 57,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 9,
+          "weakness": 21,
+          "opportunity": 8,
+          "threat": 19
+        }
       }
     ]
   },
@@ -122555,6 +124876,17 @@
           "opportunity": 13,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 54,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 7,
+          "weakness": 14,
+          "opportunity": 14,
+          "threat": 19
+        }
       }
     ]
   },
@@ -122724,6 +125056,17 @@
           "weakness": 3,
           "opportunity": 15,
           "threat": 22
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 41,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 0,
+          "weakness": 3,
+          "opportunity": 12,
+          "threat": 26
         }
       }
     ]
@@ -122906,6 +125249,17 @@
           "opportunity": 10,
           "threat": 21
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 40,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 2,
+          "weakness": 5,
+          "opportunity": 12,
+          "threat": 21
+        }
       }
     ]
   },
@@ -123075,6 +125429,17 @@
           "weakness": 7,
           "opportunity": 5,
           "threat": 20
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 35,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 8,
+          "weakness": 7,
+          "opportunity": 3,
+          "threat": 17
         }
       }
     ]
@@ -125878,6 +128243,17 @@
           "opportunity": 8,
           "threat": 12
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 49,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 23,
+          "weakness": 5,
+          "opportunity": 9,
+          "threat": 12
+        }
       }
     ]
   },
@@ -126433,6 +128809,17 @@
           "opportunity": 9,
           "threat": 16
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 65,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 14,
+          "opportunity": 10,
+          "threat": 16
+        }
       }
     ]
   },
@@ -126969,6 +129356,17 @@
       },
       {
         "date": "2027-01-01",
+        "total_score": 47,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 12,
+          "weakness": 12,
+          "opportunity": 11,
+          "threat": 12
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 47,
         "rating_code": "AVOID",
         "breakdown": {
@@ -127530,6 +129928,17 @@
           "strength": 14,
           "weakness": 18,
           "opportunity": 9,
+          "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 59,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 14,
+          "weakness": 18,
+          "opportunity": 10,
           "threat": 17
         }
       }
@@ -128812,6 +131221,17 @@
           "opportunity": 9,
           "threat": 25
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 67,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 15,
+          "weakness": 16,
+          "opportunity": 11,
+          "threat": 25
+        }
       }
     ]
   },
@@ -128971,6 +131391,17 @@
           "opportunity": 14,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 49,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 12,
+          "weakness": 10,
+          "opportunity": 10,
+          "threat": 17
+        }
       }
     ]
   },
@@ -129100,6 +131531,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 71,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 18,
+          "opportunity": 13,
+          "threat": 15
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 71,
         "rating_code": "BUY",
         "breakdown": {
@@ -129243,6 +131685,17 @@
           "strength": 11,
           "weakness": 9,
           "opportunity": 18,
+          "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 50,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 11,
+          "weakness": 9,
+          "opportunity": 13,
           "threat": 17
         }
       }
@@ -129393,6 +131846,17 @@
           "opportunity": 12,
           "threat": 25
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 73,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 11,
+          "opportunity": 12,
+          "threat": 25
+        }
       }
     ]
   },
@@ -129528,6 +131992,17 @@
           "strength": 28,
           "weakness": 7,
           "opportunity": 7,
+          "threat": 18
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 62,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 28,
+          "weakness": 7,
+          "opportunity": 9,
           "threat": 18
         }
       }
@@ -129689,6 +132164,17 @@
           "opportunity": 10,
           "threat": 3
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 32,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 10,
+          "weakness": 8,
+          "opportunity": 11,
+          "threat": 3
+        }
       }
     ]
   },
@@ -129835,6 +132321,17 @@
           "strength": 21,
           "weakness": 23,
           "opportunity": 3,
+          "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 66,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 21,
+          "weakness": 23,
+          "opportunity": 5,
           "threat": 17
         }
       }
@@ -129985,6 +132482,17 @@
           "opportunity": 12,
           "threat": 20
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 66,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 22,
+          "weakness": 15,
+          "opportunity": 9,
+          "threat": 20
+        }
       }
     ]
   },
@@ -130131,6 +132639,17 @@
           "strength": 11,
           "weakness": 3,
           "opportunity": 17,
+          "threat": 19
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 51,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 11,
+          "weakness": 3,
+          "opportunity": 18,
           "threat": 19
         }
       }
@@ -130281,6 +132800,17 @@
           "opportunity": 4,
           "threat": 7
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 56,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 18,
+          "weakness": 25,
+          "opportunity": 7,
+          "threat": 6
+        }
       }
     ]
   },
@@ -130421,6 +132951,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 52,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 2,
+          "weakness": 25,
+          "opportunity": 5,
+          "threat": 20
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 52,
         "rating_code": "AVOID",
         "breakdown": {
@@ -130643,6 +133184,17 @@
           "opportunity": 14,
           "threat": 20
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 70,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 19,
+          "weakness": 18,
+          "opportunity": 13,
+          "threat": 20
+        }
       }
     ]
   },
@@ -130824,6 +133376,17 @@
           "opportunity": 11,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 58,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 9,
+          "weakness": 25,
+          "opportunity": 9,
+          "threat": 15
+        }
       }
     ]
   },
@@ -130983,6 +133546,17 @@
           "opportunity": 13,
           "threat": 25
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 85,
+        "rating_code": "STRONG_BUY",
+        "breakdown": {
+          "strength": 23,
+          "weakness": 25,
+          "opportunity": 12,
+          "threat": 25
+        }
       }
     ]
   },
@@ -131129,6 +133703,17 @@
           "strength": 12,
           "weakness": 12,
           "opportunity": 7,
+          "threat": 20
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 50,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 12,
+          "weakness": 12,
+          "opportunity": 6,
           "threat": 20
         }
       }
@@ -131299,6 +133884,17 @@
           "strength": 16,
           "weakness": 19,
           "opportunity": 13,
+          "threat": 20
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 62,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 16,
+          "weakness": 19,
+          "opportunity": 7,
           "threat": 20
         }
       }
@@ -131482,6 +134078,17 @@
           "opportunity": 21,
           "threat": 14
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 58,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 9,
+          "weakness": 14,
+          "opportunity": 21,
+          "threat": 14
+        }
       }
     ]
   },
@@ -131622,6 +134229,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 63,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 20,
+          "weakness": 21,
+          "opportunity": 2,
+          "threat": 20
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 63,
         "rating_code": "HOLD",
         "breakdown": {
@@ -131778,6 +134396,17 @@
           "opportunity": 14,
           "threat": 20
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 67,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 15,
+          "weakness": 22,
+          "opportunity": 10,
+          "threat": 20
+        }
       }
     ]
   },
@@ -131918,6 +134547,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 80,
+        "rating_code": "STRONG_BUY",
+        "breakdown": {
+          "strength": 13,
+          "weakness": 25,
+          "opportunity": 17,
+          "threat": 25
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 80,
         "rating_code": "STRONG_BUY",
         "breakdown": {
@@ -132118,6 +134758,17 @@
           "opportunity": 13,
           "threat": 15
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 55,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 6,
+          "weakness": 23,
+          "opportunity": 11,
+          "threat": 15
+        }
       }
     ]
   },
@@ -132275,6 +134926,17 @@
           "strength": 16,
           "weakness": 11,
           "opportunity": 23,
+          "threat": 15
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 63,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 16,
+          "weakness": 11,
+          "opportunity": 21,
           "threat": 15
         }
       }
@@ -132447,6 +135109,17 @@
           "opportunity": 13,
           "threat": 18
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 67,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 21,
+          "weakness": 18,
+          "opportunity": 10,
+          "threat": 18
+        }
       }
     ]
   },
@@ -132606,6 +135279,17 @@
           "opportunity": 16,
           "threat": 20
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 63,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 16,
+          "weakness": 12,
+          "opportunity": 15,
+          "threat": 20
+        }
       }
     ]
   },
@@ -132752,6 +135436,17 @@
           "strength": 25,
           "weakness": 22,
           "opportunity": 17,
+          "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 77,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 22,
+          "opportunity": 13,
           "threat": 17
         }
       }
@@ -132902,6 +135597,17 @@
           "opportunity": 6,
           "threat": 12
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 34,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 6,
+          "weakness": 11,
+          "opportunity": 5,
+          "threat": 12
+        }
       }
     ]
   },
@@ -133037,6 +135743,17 @@
           "strength": 23,
           "weakness": 25,
           "opportunity": 18,
+          "threat": 20
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 82,
+        "rating_code": "STRONG_BUY",
+        "breakdown": {
+          "strength": 23,
+          "weakness": 25,
+          "opportunity": 14,
           "threat": 20
         }
       }
@@ -133220,6 +135937,17 @@
           "opportunity": 9,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 67,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 17,
+          "opportunity": 8,
+          "threat": 17
+        }
       }
     ]
   },
@@ -133349,6 +136077,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 72,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 15,
+          "weakness": 25,
+          "opportunity": 15,
+          "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 72,
         "rating_code": "BUY",
         "breakdown": {
@@ -133493,6 +136232,17 @@
           "weakness": 20,
           "opportunity": 10,
           "threat": 15
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 54,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 12,
+          "weakness": 20,
+          "opportunity": 10,
+          "threat": 12
         }
       }
     ]
@@ -133651,6 +136401,17 @@
           "strength": 25,
           "weakness": 17,
           "opportunity": 7,
+          "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 64,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 17,
+          "opportunity": 5,
           "threat": 17
         }
       }
@@ -133832,6 +136593,17 @@
           "strength": 25,
           "weakness": 21,
           "opportunity": 18,
+          "threat": 13
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 75,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 21,
+          "opportunity": 16,
           "threat": 13
         }
       }
@@ -135791,6 +138563,17 @@
           "opportunity": 10,
           "threat": 14
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 67,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 24,
+          "weakness": 19,
+          "opportunity": 10,
+          "threat": 14
+        }
       }
     ]
   },
@@ -135938,6 +138721,17 @@
           "weakness": 25,
           "opportunity": 15,
           "threat": 22
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 65,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 1,
+          "weakness": 25,
+          "opportunity": 18,
+          "threat": 21
         }
       }
     ]
@@ -136087,6 +138881,17 @@
           "opportunity": 9,
           "threat": 20
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 41,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 4,
+          "weakness": 10,
+          "opportunity": 7,
+          "threat": 20
+        }
       }
     ]
   },
@@ -136222,6 +139027,17 @@
           "strength": 6,
           "weakness": 6,
           "opportunity": 21,
+          "threat": 15
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 45,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 6,
+          "weakness": 6,
+          "opportunity": 18,
           "threat": 15
         }
       }
@@ -136364,6 +139180,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 52,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 11,
+          "weakness": 8,
+          "opportunity": 18,
+          "threat": 15
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 52,
         "rating_code": "AVOID",
         "breakdown": {
@@ -136520,6 +139347,17 @@
           "opportunity": 9,
           "threat": 19
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 48,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 8,
+          "weakness": 14,
+          "opportunity": 7,
+          "threat": 19
+        }
       }
     ]
   },
@@ -136668,6 +139506,17 @@
           "opportunity": 7,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 54,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 13,
+          "weakness": 19,
+          "opportunity": 5,
+          "threat": 17
+        }
       }
     ]
   },
@@ -136808,6 +139657,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 44,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 4,
+          "weakness": 14,
+          "opportunity": 6,
+          "threat": 20
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 44,
         "rating_code": "AVOID",
         "breakdown": {
@@ -136975,6 +139835,17 @@
           "opportunity": 10,
           "threat": 8
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 45,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 14,
+          "weakness": 14,
+          "opportunity": 9,
+          "threat": 8
+        }
       }
     ]
   },
@@ -137134,6 +140005,17 @@
           "opportunity": 13,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 67,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 23,
+          "weakness": 16,
+          "opportunity": 11,
+          "threat": 17
+        }
       }
     ]
   },
@@ -137263,6 +140145,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 65,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 24,
+          "weakness": 14,
+          "opportunity": 6,
+          "threat": 21
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 65,
         "rating_code": "BUY",
         "breakdown": {
@@ -138422,6 +141315,17 @@
           "opportunity": 13,
           "threat": 10
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 67,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 26,
+          "weakness": 18,
+          "opportunity": 13,
+          "threat": 10
+        }
       }
     ]
   },
@@ -138603,6 +141507,17 @@
           "opportunity": 10,
           "threat": 15
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 41,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 9,
+          "weakness": 12,
+          "opportunity": 8,
+          "threat": 12
+        }
       }
     ]
   },
@@ -138749,6 +141664,17 @@
           "strength": 4,
           "weakness": 11,
           "opportunity": 9,
+          "threat": 20
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 43,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 4,
+          "weakness": 11,
+          "opportunity": 8,
           "threat": 20
         }
       }
@@ -138920,6 +141846,17 @@
           "weakness": 14,
           "opportunity": 17,
           "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 51,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 7,
+          "weakness": 14,
+          "opportunity": 11,
+          "threat": 19
         }
       }
     ]
@@ -139206,6 +142143,17 @@
           "opportunity": 6,
           "threat": 6
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 23,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 0,
+          "weakness": 11,
+          "opportunity": 9,
+          "threat": 3
+        }
       }
     ]
   },
@@ -139352,6 +142300,17 @@
           "strength": 17,
           "weakness": 8,
           "opportunity": 10,
+          "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 50,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 17,
+          "weakness": 8,
+          "opportunity": 8,
           "threat": 17
         }
       }
@@ -139650,6 +142609,17 @@
           "opportunity": 21,
           "threat": 11
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 50,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 12,
+          "weakness": 11,
+          "opportunity": 19,
+          "threat": 8
+        }
       }
     ]
   },
@@ -139840,6 +142810,17 @@
           "strength": 6,
           "weakness": 27,
           "opportunity": 15,
+          "threat": 13
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 58,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 6,
+          "weakness": 27,
+          "opportunity": 12,
           "threat": 13
         }
       }
@@ -140149,6 +143130,17 @@
           "opportunity": 10,
           "threat": 6
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 66,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 20,
+          "weakness": 28,
+          "opportunity": 11,
+          "threat": 7
+        }
       }
     ]
   },
@@ -140317,6 +143309,17 @@
           "strength": 2,
           "weakness": 14,
           "opportunity": 19,
+          "threat": 22
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 56,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 2,
+          "weakness": 14,
+          "opportunity": 18,
           "threat": 22
         }
       }
@@ -140637,6 +143640,17 @@
           "opportunity": 6,
           "threat": 14
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 55,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 9,
+          "weakness": 23,
+          "opportunity": 6,
+          "threat": 17
+        }
       }
     ]
   },
@@ -140933,6 +143947,17 @@
           "opportunity": 13,
           "threat": 14
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 53,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 12,
+          "weakness": 16,
+          "opportunity": 11,
+          "threat": 14
+        }
       }
     ]
   },
@@ -141084,6 +144109,17 @@
       },
       {
         "date": "2026-12-29",
+        "total_score": 43,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 7,
+          "weakness": 14,
+          "opportunity": 5,
+          "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 43,
         "rating_code": "AVOID",
         "breakdown": {
@@ -141262,6 +144298,17 @@
           "opportunity": 21,
           "threat": 23
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 69,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 13,
+          "weakness": 15,
+          "opportunity": 18,
+          "threat": 23
+        }
       }
     ]
   },
@@ -141397,6 +144444,17 @@
           "strength": 14,
           "weakness": 16,
           "opportunity": 9,
+          "threat": 24
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 62,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 14,
+          "weakness": 16,
+          "opportunity": 8,
           "threat": 24
         }
       }
@@ -141536,6 +144594,17 @@
           "opportunity": 5,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 55,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 18,
+          "weakness": 18,
+          "opportunity": 2,
+          "threat": 17
+        }
       }
     ]
   },
@@ -141672,6 +144741,17 @@
           "weakness": 10,
           "opportunity": 7,
           "threat": 25
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 45,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 2,
+          "weakness": 10,
+          "opportunity": 5,
+          "threat": 28
         }
       }
     ]
@@ -141819,6 +144899,17 @@
           "strength": 9,
           "weakness": 1,
           "opportunity": 13,
+          "threat": 8
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 30,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 9,
+          "weakness": 1,
+          "opportunity": 12,
           "threat": 8
         }
       }
@@ -141980,6 +145071,17 @@
           "opportunity": 8,
           "threat": 18
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 42,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 9,
+          "weakness": 8,
+          "opportunity": 7,
+          "threat": 18
+        }
       }
     ]
   },
@@ -142127,6 +145229,17 @@
           "weakness": 4,
           "opportunity": 14,
           "threat": 9
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 40,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 11,
+          "weakness": 4,
+          "opportunity": 14,
+          "threat": 11
         }
       }
     ]
@@ -142276,6 +145389,17 @@
           "opportunity": 13,
           "threat": 14
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 49,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 6,
+          "weakness": 19,
+          "opportunity": 10,
+          "threat": 14
+        }
       }
     ]
   },
@@ -142412,6 +145536,17 @@
           "weakness": 15,
           "opportunity": 6,
           "threat": 16
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 34,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 2,
+          "weakness": 15,
+          "opportunity": 4,
+          "threat": 13
         }
       }
     ]
@@ -142560,6 +145695,17 @@
           "weakness": 10,
           "opportunity": 14,
           "threat": 13
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 57,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 10,
+          "opportunity": 10,
+          "threat": 12
         }
       }
     ]
@@ -142720,6 +145866,17 @@
           "opportunity": 12,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 51,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 4,
+          "weakness": 15,
+          "opportunity": 10,
+          "threat": 22
+        }
       }
     ]
   },
@@ -142867,6 +146024,17 @@
           "weakness": 14,
           "opportunity": 18,
           "threat": 14
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 61,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 13,
+          "weakness": 14,
+          "opportunity": 15,
+          "threat": 19
         }
       }
     ]
@@ -143301,6 +146469,17 @@
           "opportunity": 15,
           "threat": 28
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 61,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 14,
+          "weakness": 10,
+          "opportunity": 9,
+          "threat": 28
+        }
       }
     ]
   },
@@ -143630,6 +146809,17 @@
           "opportunity": 21,
           "threat": 26
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 62,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 10,
+          "weakness": 6,
+          "opportunity": 20,
+          "threat": 26
+        }
       }
     ]
   },
@@ -143759,6 +146949,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 32,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 1,
+          "weakness": 6,
+          "opportunity": 6,
+          "threat": 19
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 32,
         "rating_code": "AVOID",
         "breakdown": {
@@ -143915,6 +147116,17 @@
           "opportunity": 10,
           "threat": 19
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 48,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 8,
+          "weakness": 12,
+          "opportunity": 9,
+          "threat": 19
+        }
       }
     ]
   },
@@ -144050,6 +147262,17 @@
           "strength": 10,
           "weakness": 13,
           "opportunity": 11,
+          "threat": 19
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 51,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 10,
+          "weakness": 13,
+          "opportunity": 9,
           "threat": 19
         }
       }
@@ -144211,6 +147434,17 @@
           "opportunity": 16,
           "threat": 13
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 39,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 3,
+          "weakness": 9,
+          "opportunity": 17,
+          "threat": 10
+        }
       }
     ]
   },
@@ -144357,6 +147591,17 @@
           "strength": 0,
           "weakness": 15,
           "opportunity": 16,
+          "threat": 6
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 33,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 0,
+          "weakness": 15,
+          "opportunity": 12,
           "threat": 6
         }
       }
@@ -144518,6 +147763,17 @@
           "opportunity": 12,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 49,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 1,
+          "weakness": 19,
+          "opportunity": 12,
+          "threat": 17
+        }
       }
     ]
   },
@@ -144653,6 +147909,17 @@
           "strength": 13,
           "weakness": 22,
           "opportunity": 11,
+          "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 61,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 13,
+          "weakness": 22,
+          "opportunity": 9,
           "threat": 17
         }
       }
@@ -144791,6 +148058,17 @@
           "weakness": 9,
           "opportunity": 13,
           "threat": 14
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 36,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 4,
+          "weakness": 9,
+          "opportunity": 12,
+          "threat": 11
         }
       }
     ]
@@ -144938,6 +148216,17 @@
           "strength": 15,
           "weakness": 24,
           "opportunity": 4,
+          "threat": 10
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 58,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 15,
+          "weakness": 24,
+          "opportunity": 9,
           "threat": 10
         }
       }
@@ -145280,6 +148569,17 @@
           "opportunity": 9,
           "threat": 7
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 32,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 4,
+          "weakness": 10,
+          "opportunity": 11,
+          "threat": 7
+        }
       }
     ]
   },
@@ -145415,6 +148715,17 @@
           "strength": 13,
           "weakness": 11,
           "opportunity": 11,
+          "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 50,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 13,
+          "weakness": 11,
+          "opportunity": 9,
           "threat": 17
         }
       }
@@ -145735,6 +149046,17 @@
           "opportunity": 14,
           "threat": 20
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 57,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 13,
+          "weakness": 14,
+          "opportunity": 14,
+          "threat": 16
+        }
       }
     ]
   },
@@ -145883,6 +149205,17 @@
           "opportunity": 8,
           "threat": 14
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 55,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 14,
+          "weakness": 18,
+          "opportunity": 9,
+          "threat": 14
+        }
       }
     ]
   },
@@ -146020,6 +149353,17 @@
           "opportunity": 8,
           "threat": 15
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 48,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 0,
+          "weakness": 27,
+          "opportunity": 6,
+          "threat": 15
+        }
       }
     ]
   },
@@ -146155,6 +149499,17 @@
           "strength": 11,
           "weakness": 21,
           "opportunity": 5,
+          "threat": 14
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 49,
+        "rating_code": "WATCH",
+        "breakdown": {
+          "strength": 11,
+          "weakness": 21,
+          "opportunity": 3,
           "threat": 14
         }
       }
@@ -146442,6 +149797,17 @@
           "opportunity": 7,
           "threat": 21
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 31,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 2,
+          "weakness": 4,
+          "opportunity": 7,
+          "threat": 18
+        }
       }
     ]
   },
@@ -146579,6 +149945,17 @@
           "opportunity": 3,
           "threat": 22
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 35,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 0,
+          "weakness": 9,
+          "opportunity": 8,
+          "threat": 18
+        }
       }
     ]
   },
@@ -146715,6 +150092,17 @@
           "weakness": 5,
           "opportunity": 11,
           "threat": 21
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 52,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 18,
+          "weakness": 5,
+          "opportunity": 11,
+          "threat": 18
         }
       }
     ]
@@ -147023,6 +150411,17 @@
           "opportunity": 10,
           "threat": 11
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 56,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 9,
+          "weakness": 21,
+          "opportunity": 10,
+          "threat": 16
+        }
       }
     ]
   },
@@ -147237,6 +150636,17 @@
           "opportunity": 16,
           "threat": 19
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 78,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 25,
+          "weakness": 16,
+          "opportunity": 18,
+          "threat": 19
+        }
       }
     ]
   },
@@ -147385,6 +150795,17 @@
           "opportunity": 17,
           "threat": 15
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 56,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 15,
+          "weakness": 12,
+          "opportunity": 14,
+          "threat": 15
+        }
       }
     ]
   },
@@ -147531,6 +150952,17 @@
           "strength": 10,
           "weakness": 13,
           "opportunity": 8,
+          "threat": 9
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 37,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 10,
+          "weakness": 13,
+          "opportunity": 5,
           "threat": 9
         }
       }
@@ -147692,6 +151124,17 @@
           "opportunity": 8,
           "threat": 12
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 50,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 13,
+          "weakness": 21,
+          "opportunity": 4,
+          "threat": 12
+        }
       }
     ]
   },
@@ -147827,6 +151270,17 @@
           "strength": 11,
           "weakness": 7,
           "opportunity": 9,
+          "threat": 6
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 32,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 11,
+          "weakness": 7,
+          "opportunity": 8,
           "threat": 6
         }
       }
@@ -147975,6 +151429,17 @@
           "strength": 8,
           "weakness": 11,
           "opportunity": 10,
+          "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 44,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 8,
+          "weakness": 11,
+          "opportunity": 8,
           "threat": 17
         }
       }
@@ -148147,6 +151612,17 @@
           "opportunity": 19,
           "threat": 24
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 65,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 10,
+          "weakness": 15,
+          "opportunity": 16,
+          "threat": 24
+        }
       }
     ]
   },
@@ -148304,6 +151780,17 @@
           "strength": 10,
           "weakness": 12,
           "opportunity": 10,
+          "threat": 12
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 42,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 10,
+          "weakness": 12,
+          "opportunity": 8,
           "threat": 12
         }
       }
@@ -148761,6 +152248,17 @@
           "opportunity": 10,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 63,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 15,
+          "weakness": 22,
+          "opportunity": 9,
+          "threat": 17
+        }
       }
     ]
   },
@@ -149057,6 +152555,17 @@
           "opportunity": 6,
           "threat": 20
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 50,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 4,
+          "weakness": 20,
+          "opportunity": 6,
+          "threat": 20
+        }
       }
     ]
   },
@@ -149194,6 +152703,17 @@
           "opportunity": 12,
           "threat": 19
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 56,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 10,
+          "weakness": 19,
+          "opportunity": 11,
+          "threat": 16
+        }
       }
     ]
   },
@@ -149329,6 +152849,17 @@
           "strength": 11,
           "weakness": 9,
           "opportunity": 9,
+          "threat": 17
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 45,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 11,
+          "weakness": 9,
+          "opportunity": 8,
           "threat": 17
         }
       }
@@ -149638,6 +153169,17 @@
           "opportunity": 11,
           "threat": 15
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 61,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 26,
+          "weakness": 11,
+          "opportunity": 9,
+          "threat": 15
+        }
       }
     ]
   },
@@ -149778,6 +153320,17 @@
       },
       {
         "date": "2026-12-26",
+        "total_score": 68,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 10,
+          "weakness": 11,
+          "opportunity": 32,
+          "threat": 15
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 68,
         "rating_code": "AVOID",
         "breakdown": {
@@ -150082,6 +153635,17 @@
           "opportunity": 16,
           "threat": 22
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 80,
+        "rating_code": "STRONG_BUY",
+        "breakdown": {
+          "strength": 18,
+          "weakness": 22,
+          "opportunity": 18,
+          "threat": 22
+        }
       }
     ]
   },
@@ -150219,6 +153783,17 @@
           "opportunity": 10,
           "threat": 20
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 42,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 2,
+          "weakness": 12,
+          "opportunity": 8,
+          "threat": 20
+        }
       }
     ]
   },
@@ -150354,6 +153929,17 @@
           "strength": 17,
           "weakness": 7,
           "opportunity": 13,
+          "threat": 15
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 55,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 17,
+          "weakness": 7,
+          "opportunity": 16,
           "threat": 15
         }
       }
@@ -150502,6 +154088,17 @@
           "strength": 15,
           "weakness": 16,
           "opportunity": 13,
+          "threat": 25
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 71,
+        "rating_code": "BUY",
+        "breakdown": {
+          "strength": 15,
+          "weakness": 16,
+          "opportunity": 15,
           "threat": 25
         }
       }
@@ -150833,6 +154430,17 @@
           "opportunity": 16,
           "threat": 17
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 63,
+        "rating_code": "HOLD",
+        "breakdown": {
+          "strength": 14,
+          "weakness": 16,
+          "opportunity": 16,
+          "threat": 17
+        }
       }
     ]
   },
@@ -151116,6 +154724,17 @@
           "strength": 15,
           "weakness": 5,
           "opportunity": 13,
+          "threat": 19
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 53,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 15,
+          "weakness": 5,
+          "opportunity": 14,
           "threat": 19
         }
       }
@@ -151414,6 +155033,17 @@
           "opportunity": 8,
           "threat": 20
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 54,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 19,
+          "weakness": 5,
+          "opportunity": 10,
+          "threat": 20
+        }
       }
     ]
   },
@@ -151550,6 +155180,17 @@
           "weakness": 5,
           "opportunity": 10,
           "threat": 10
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "total_score": 21,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 3,
+          "weakness": 5,
+          "opportunity": 6,
+          "threat": 7
         }
       }
     ]
@@ -151784,6 +155425,17 @@
       },
       {
         "date": "2026-12-30",
+        "total_score": 22,
+        "rating_code": "AVOID",
+        "breakdown": {
+          "strength": 4,
+          "weakness": 0,
+          "opportunity": 8,
+          "threat": 10
+        }
+      },
+      {
+        "date": "2027-01-02",
         "total_score": 22,
         "rating_code": "AVOID",
         "breakdown": {
