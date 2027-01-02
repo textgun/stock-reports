@@ -26692,5 +26692,26 @@
     "hope_pts": 23,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "323410_카카오뱅크/2027-01-02_카카오뱅크_323410.html",
+    "company": "카카오뱅크",
+    "ticker": "323410",
+    "score": 60,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 24,
+      "weakness": 15,
+      "opportunity": 10,
+      "threat": 11
+    },
+    "reality_score": 39,
+    "hope_score": 20,
+    "reality_pts": 42,
+    "hope_pts": 18,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
