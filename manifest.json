@@ -26398,5 +26398,26 @@
     "hope_pts": 21,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "300080_플리토/2027-01-02_플리토_300080.html",
+    "company": "플리토",
+    "ticker": "300080",
+    "score": 60,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 20,
+      "weakness": 9,
+      "opportunity": 14,
+      "threat": 17
+    },
+    "reality_score": 42,
+    "hope_score": 22,
+    "reality_pts": 34,
+    "hope_pts": 26,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
