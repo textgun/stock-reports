@@ -25747,5 +25747,26 @@
     "hope_pts": 25,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "247540_에코프로비엠/2027-01-02_에코프로비엠_247540.html",
+    "company": "에코프로비엠",
+    "ticker": "247540",
+    "score": 21,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 7/20)",
+    "breakdown": {
+      "strength": 0,
+      "weakness": 7,
+      "opportunity": 8,
+      "threat": 6
+    },
+    "reality_score": 10,
+    "hope_score": 12,
+    "reality_pts": 7,
+    "hope_pts": 14,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 불량  ⚫"
   }
 ]
