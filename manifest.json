@@ -26965,5 +26965,26 @@
     "hope_pts": 16,
     "residual_pts": 0,
     "quadrant": "현실·기대 약함  🔴"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "356860_티엘비/2027-01-02_티엘비_356860.html",
+    "company": "티엘비",
+    "ticker": "356860",
+    "score": 68,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 24,
+      "weakness": 14,
+      "opportunity": 12,
+      "threat": 18
+    },
+    "reality_score": 38,
+    "hope_score": 29,
+    "reality_pts": 42,
+    "hope_pts": 26,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
