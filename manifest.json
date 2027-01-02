@@ -25768,5 +25768,26 @@
     "hope_pts": 14,
     "residual_pts": 0,
     "quadrant": "현실·기대 불량  ⚫"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "249420_일동제약/2027-01-02_일동제약_249420.html",
+    "company": "일동제약",
+    "ticker": "249420",
+    "score": 51,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 16/18)",
+    "breakdown": {
+      "strength": 5,
+      "weakness": 11,
+      "opportunity": 18,
+      "threat": 17
+    },
+    "reality_score": 24,
+    "hope_score": 27,
+    "reality_pts": 17,
+    "hope_pts": 34,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
