@@ -27721,5 +27721,26 @@
     "hope_pts": 30,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "489790_한화비전/2027-01-02_한화비전_489790.html",
+    "company": "한화비전",
+    "ticker": "489790",
+    "score": 64,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 24,
+      "weakness": 8,
+      "opportunity": 13,
+      "threat": 19
+    },
+    "reality_score": 33,
+    "hope_score": 31,
+    "reality_pts": 36,
+    "hope_pts": 28,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
