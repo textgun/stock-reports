@@ -26209,5 +26209,26 @@
     "hope_pts": 20,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "282330_BGF리테일/2027-01-02_BGF리테일_282330.html",
+    "company": "BGF리테일",
+    "ticker": "282330",
+    "score": 74,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 14,
+      "weakness": 25,
+      "opportunity": 13,
+      "threat": 22
+    },
+    "reality_score": 40,
+    "hope_score": 33,
+    "reality_pts": 44,
+    "hope_pts": 30,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 모두 강함  🟢🟢"
   }
 ]
