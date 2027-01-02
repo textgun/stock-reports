@@ -26944,5 +26944,26 @@
     "hope_pts": 24,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "355150_코스텍시스/2027-01-02_코스텍시스_355150.html",
+    "company": "코스텍시스",
+    "ticker": "355150",
+    "score": 44,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 23/30)",
+    "breakdown": {
+      "strength": 18,
+      "weakness": 5,
+      "opportunity": 4,
+      "threat": 17
+    },
+    "reality_score": 25,
+    "hope_score": 18,
+    "reality_pts": 28,
+    "hope_pts": 16,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 약함  🔴"
   }
 ]
