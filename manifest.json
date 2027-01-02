@@ -26083,5 +26083,26 @@
     "hope_pts": 30,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "274090_켄코아에어로스페이스/2027-01-02_켄코아에어로스페이스_274090.html",
+    "company": "켄코아에어로스페이스",
+    "ticker": "274090",
+    "score": 49,
+    "rating": "WATCH",
+    "rating_label": "관찰",
+    "breakdown": {
+      "strength": 10,
+      "weakness": 25,
+      "opportunity": 8,
+      "threat": 6
+    },
+    "reality_score": 35,
+    "hope_score": 12,
+    "reality_pts": 38,
+    "hope_pts": 11,
+    "residual_pts": 0,
+    "quadrant": "현실 강함 / 기대 약함  🟡"
   }
 ]
