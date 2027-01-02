@@ -26671,5 +26671,26 @@
     "hope_pts": 13,
     "residual_pts": 0,
     "quadrant": "현실 강함 / 기대 약함  🟡"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "322000_HD현대에너지솔루션/2027-01-02_HD현대에너지솔루션_322000.html",
+    "company": "HD현대에너지솔루션",
+    "ticker": "322000",
+    "score": 56,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 29/30)",
+    "breakdown": {
+      "strength": 26,
+      "weakness": 3,
+      "opportunity": 7,
+      "threat": 20
+    },
+    "reality_score": 29,
+    "hope_score": 26,
+    "reality_pts": 33,
+    "hope_pts": 23,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
