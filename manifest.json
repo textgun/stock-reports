@@ -26734,5 +26734,26 @@
     "hope_pts": 35,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "327260_RF머트리얼즈/2027-01-02_RF머트리얼즈_327260.html",
+    "company": "RF머트리얼즈",
+    "ticker": "327260",
+    "score": 58,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 29/30)",
+    "breakdown": {
+      "strength": 24,
+      "weakness": 5,
+      "opportunity": 12,
+      "threat": 17
+    },
+    "reality_score": 26,
+    "hope_score": 32,
+    "reality_pts": 29,
+    "hope_pts": 29,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
