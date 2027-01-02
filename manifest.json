@@ -24508,5 +24508,26 @@
     "hope_pts": 36,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "129920_대성하이텍/2027-01-02_대성하이텍_129920.html",
+    "company": "대성하이텍",
+    "ticker": "129920",
+    "score": 57,
+    "rating": "AVOID",
+    "rating_label": "회피 ✗ (재무 필터 미통과 21/30)",
+    "breakdown": {
+      "strength": 7,
+      "weakness": 14,
+      "opportunity": 18,
+      "threat": 18
+    },
+    "reality_score": 19,
+    "hope_score": 39,
+    "reality_pts": 21,
+    "hope_pts": 36,
+    "residual_pts": 0,
+    "quadrant": "기대 중심 (현실 약함)  🟠"
   }
 ]
