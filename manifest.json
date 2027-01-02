@@ -27280,5 +27280,26 @@
     "hope_pts": 18,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "402340_SK스퀘어/2027-01-02_SK스퀘어_402340.html",
+    "company": "SK스퀘어",
+    "ticker": "402340",
+    "score": 71,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 24,
+      "weakness": 25,
+      "opportunity": 5,
+      "threat": 17
+    },
+    "reality_score": 49,
+    "hope_score": 19,
+    "reality_pts": 54,
+    "hope_pts": 17,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
