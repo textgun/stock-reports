@@ -25411,5 +25411,26 @@
     "hope_pts": 25,
     "residual_pts": 0,
     "quadrant": "현실 강함  🟢"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "218410_RFHIC/2027-01-02_RFHIC_218410.html",
+    "company": "RFHIC",
+    "ticker": "218410",
+    "score": 60,
+    "rating": "HOLD",
+    "rating_label": "보유 ★",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 7,
+      "opportunity": 17,
+      "threat": 11
+    },
+    "reality_score": 29,
+    "hope_score": 31,
+    "reality_pts": 32,
+    "hope_pts": 28,
+    "residual_pts": 0,
+    "quadrant": "현실·기대 중립  🔵"
   }
 ]
