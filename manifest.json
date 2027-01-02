@@ -27238,5 +27238,26 @@
     "hope_pts": 21,
     "residual_pts": 0,
     "quadrant": "현실·기대 중립  🔵"
+  },
+  {
+    "date": "2027-01-02",
+    "filename": "396470_워트/2027-01-02_워트_396470.html",
+    "company": "워트",
+    "ticker": "396470",
+    "score": 68,
+    "rating": "BUY",
+    "rating_label": "매수 ★★",
+    "breakdown": {
+      "strength": 25,
+      "weakness": 17,
+      "opportunity": 6,
+      "threat": 20
+    },
+    "reality_score": 43,
+    "hope_score": 23,
+    "reality_pts": 47,
+    "hope_pts": 21,
+    "residual_pts": 0,
+    "quadrant": "현실 강함  🟢"
   }
 ]
